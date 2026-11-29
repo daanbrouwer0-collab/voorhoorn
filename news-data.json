@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T16:08:02.091Z",
+  "updated": "2026-11-29T00:33:33.323Z",
   "failedSources": [
     {
       "id": "hoornactueel",
@@ -119,6 +119,27 @@
       "label": "Hoornsdagblad",
       "items": [
         {
+          "title": "Hollandia laat kansen liggen en verliest van Excelsior '31",
+          "link": "https://www.hoornsdagblad.nl/sport/hollandia-laat-kansen-liggen-en-verliest-van-excelsior-31",
+          "pubDate": "Sun, 29 Nov 2026 00:10:45 +0100",
+          "description": "HOORN – Hollandia is zaterdag in de Derde Divisie met 1-2 onderuitgegaan tegen Excelsior '31. De ploeg van trainer Lanting kreeg meerdere kansen op de gelijkmaker, maar kwam pas in de slotfase tot scoren. Door de nederlaag blijft Hollandia in de onderste regionen van de Derde Divisie.De Jong kopt [...]",
+          "categories": []
+        },
+        {
+          "title": "Containerbrand opgeschaald naar middelbrand na explosie aan Patio in Hoorn; geen gewonden",
+          "link": "https://www.hoornsdagblad.nl/112-hoorn/containerbrand-opgeschaald-naar-middelbrand-na-explosie-aan-patio-in-hoorn-geen-gewonden",
+          "pubDate": "Sat, 28 Nov 2026 20:50:15 +0100",
+          "description": "HOORN – Aan de Patio in Hoorn is zaterdagavond omstreeks 20.25 uur een containerbrand uitgebroken. De brandweer werd met spoed gealarmeerd om het vuur te bestrijden. Korte tijd na de eerste melding werd het incident opgeschaald naar het sein 'middelbrand'.Op de container stonden verschillende [...]",
+          "categories": []
+        },
+        {
+          "title": "Man aangehouden na onderzoek op sociale media naar vuurwerk in Hoorn",
+          "link": "https://www.hoornsdagblad.nl/112-hoorn/man-aangehouden-na-onderzoek-op-sociale-media-naar-vuurwerk-in-hoorn",
+          "pubDate": "Sat, 28 Nov 2026 19:00:57 +0100",
+          "description": "HOORN - De politie heeft op zaterdag een 25-jarige man uit Hoorn aangehouden. In zijn woning lag illegaal categorie 4 (F4) knalvuurwerk.De politie kwam de verdachte op het spoor via sociale media. De man bood daar online vuurwerk te koop aan. Na onderzoek kwam de politie bij de verdachte uit. De [...]",
+          "categories": []
+        },
+        {
           "title": "Opvang Blauwe Berg en Middelweg dinsdag in Hoornse commissie",
           "link": "https://www.hoornsdagblad.nl/gemeente/opvang-blauwe-berg-en-middelweg-dinsdag-in-hoornse-commissie",
           "pubDate": "Sat, 28 Nov 2026 11:31:35 +0100",
@@ -236,27 +257,6 @@
           "pubDate": "Thu, 26 Nov 2026 07:13:35 +0100",
           "description": "Als ouder wil je eigenlijk maar één ding: dat je kinderen met glinsterende ogen terugdenken aan pakjesavond, en het liefst zonder dat jij er weken van tevoren je avonden en je energie in kwijt bent.Misschien ben je iemand die stiekem net zo hard meeleeft met de spanning als je kinderen zelf, [...]",
           "categories": []
-        },
-        {
-          "title": "Inloopavond over het Stationsgebied Poort van Hoorn op 15 december",
-          "link": "https://www.hoornsdagblad.nl/gemeente/inloopavond-over-het-stationsgebied-poort-van-hoorn-op-15-december",
-          "pubDate": "Wed, 25 Nov 2026 16:13:25 +0100",
-          "description": "HOORN - Op dinsdag 15 december organiseren de gemeente en gebiedspartner De Nieuwe Golf (Ballast Nedam Development en Blauwhoed) een inloopavond over het stationsgebied in de Poort van Hoorn. De komende jaren verandert dit gebied in een levendig nieuw stuk stad. De bouw van de eerste nieuwe [...]",
-          "categories": []
-        },
-        {
-          "title": "Kerstmarkt Soli Deo Gloria in de Oosterkerk Hoorn",
-          "link": "https://www.hoornsdagblad.nl/regio/kerstmarkt-soli-deo-gloria-in-de-oosterkerk-hoorn",
-          "pubDate": "Wed, 25 Nov 2026 15:52:47 +0100",
-          "description": "HOORN - Op zaterdag 12 december organiseert Oratoriumvereniging Soli Deo Gloria de jaarlijkse, sfeervolle kerstmarkt in de Oosterkerk Hoorn, vanaf 10.30 uur tot 15.00 uur.Voor de 29ste keer staat de markt garant voor sfeer en kwaliteit. Bij binnenkomst is de inrichting van de prachtig opgemaakte [...]",
-          "categories": []
-        },
-        {
-          "title": "LAKSHMI maakt van haar nieuwe show een intieme totaalbeleving",
-          "link": "https://www.hoornsdagblad.nl/uitgaan/lakshmi-maakt-van-haar-nieuwe-show-een-intieme-totaalbeleving",
-          "pubDate": "Wed, 25 Nov 2026 14:56:55 +0100",
-          "description": "HOORN - Ze is eigenzinnig, compromisloos en laat zich niet makkelijk in een hokje stoppen. De Nederlandse zangeres, songwriter en performer LAKSHMI heeft zich de afgelopen jaren ontwikkeld tot een van de meest intrigerende talenten van Nederland. Dit najaar komt haar nieuwe album Here I am alone [...]",
-          "categories": []
         }
       ]
     },
@@ -264,6 +264,13 @@
       "id": "hoornsdagblad-sport",
       "label": "Hoornsdagblad",
       "items": [
+        {
+          "title": "Hollandia laat kansen liggen en verliest van Excelsior '31",
+          "link": "https://www.hoornsdagblad.nl/sport/hollandia-laat-kansen-liggen-en-verliest-van-excelsior-31",
+          "pubDate": "Sun, 29 Nov 2026 00:10:45 +0100",
+          "description": "HOORN – Hollandia is zaterdag in de Derde Divisie met 1-2 onderuitgegaan tegen Excelsior '31. De ploeg van trainer Lanting kreeg meerdere kansen op de gelijkmaker, maar kwam pas in de slotfase tot scoren. Door de nederlaag blijft Hollandia in de onderste regionen van de Derde Divisie.De Jong kopt [...]",
+          "categories": []
+        },
         {
           "title": "Invallers helpen AZ langs Sparta Praag",
           "link": "https://www.hoornsdagblad.nl/sport/invallers-helpen-az-langs-sparta-praag",
@@ -395,13 +402,6 @@
           "link": "https://www.hoornsdagblad.nl/sport/verdiende-overwinning-voor-westfriezen",
           "pubDate": "Mon, 09 Nov 2026 18:43:24 +0100",
           "description": "ZWAAG - Westfriezen blijft bovenin meedraaien in de Tweede Klasse A. Zondag wist de ploeg van trainer Stephan Kaaij op 't Krijt een verdiende overwinning te behalen op FC Abcoude: 2-1.De thuisploeg begon voortvarend en wist al in de 11e minuut de score te openen middels een fraaie treffer van [...]",
-          "categories": []
-        },
-        {
-          "title": "Always Forward boekt eerste zege, ZAP blijft in zwaar weer",
-          "link": "https://www.hoornsdagblad.nl/sport/always-forward-boekt-eerste-zege-zap-blijft-in-zwaar-weer",
-          "pubDate": "Mon, 09 Nov 2026 17:42:43 +0100",
-          "description": "BREEZAND - Always Forward heeft de eerste overwinning van het seizoen behaald. In een duel tussen twee moeizaam gestarte ploegen wonnen de bezoekers uit Hoorn met 2-3 van ZAP. De beslissing viel diep in blessuretijd, kort nadat de thuisploeg op gelijke hoogte was gekomen.Vroege voorsprong voor [...]",
           "categories": []
         }
       ]
@@ -679,6 +679,16 @@
           ]
         },
         {
+          "title": "Duizenden euro's voor lessen betaald, maar rijschool op randje faillissement: wat nu?",
+          "link": "https://www.streekomroepwestfriesland.nl/duizenden-euros-voor-lessen-betaald-maar-rijschool-op-randje-faillissement-wat-nu-2/",
+          "pubDate": "Fri, 27 Nov 2026 18:33:50 +0000",
+          "description": "Cursisten die ruim tweeduizend euro hebben betaald voor een lespakket bij rijschoolketen West-Friesland vrezen dat ze aan het kortste eind trekken. De rijopleider uit Wognum balanceert op het randje van faillissement. Wat kan je doen als je rijlessen hebt betaald, maar die niet meer krijgt? Eigenaar Yilgör Mavru runt rijscholen in Hoorn, Wognum, Schagen/Den Helder en Amsterdam. Hij liet in een recent bericht aan zijn personeel weten dat maandag alles op het spel staat tijdens een spoedbijeenkomst. Hij wijt de problemen onder meer aan \"hoog ziekteverzuim\" en eist \"volledige betrokkenheid\" om het bedrijf te redden. NH kreeg na meerdere verzoeken enkel een out-of-office bericht als antwoord. Ho",
+          "categories": [
+            "Kunst & cultuur",
+            "Verkeer & wonen"
+          ]
+        },
+        {
           "title": "‘Nieuwe’ burgemeester voor Koggenland huppelt de raadszaal in",
           "link": "https://www.streekomroepwestfriesland.nl/nieuwe-burgemeester-voor-koggenland-huppelt-de-raadszaal-in/",
           "pubDate": "Fri, 27 Nov 2026 18:16:03 +0000",
@@ -722,16 +732,6 @@
           "description": "De gemeente Koggenland heeft Pieter van Maaren voorgedragen als nieuwe burgemeester. Van Maaren was sinds april 2025 al waarnemend burgemeester in de gemeente. De vertrouwenscommissie – een afvaardiging van de raad die zich bezighield met de sollicitatieprocedure – nodigde Van Maaren al op voorhand uit om te solliciteren. Toch was het niet vanzelfsprekend dat de waarnemer nu ook is voorgedragen als kroonbenoemd burgemeester. Van de dertien kandidaten die solliciteerden, bleven er twee kandidaten over. Vanavond koos de raad in een besloten raadsvergadering uit die kandidaten voor Van Maaren. In maart 2027 zal de officiële benoeming plaatsvinden. De 63-jarige Van Maaren was eerder van 2019 tot",
           "categories": [
             "Politiek"
-          ]
-        },
-        {
-          "title": "Vrees voor verlies duizenden euro’s bij rijschooldebacle: \"Diefstal van kinderen\"",
-          "link": "https://www.streekomroepwestfriesland.nl/vrees-voor-verlies-duizenden-euros-bij-rijschooldebacle-diefstal-van-kinderen/",
-          "pubDate": "Thu, 26 Nov 2026 17:00:00 +0000",
-          "description": "Duizenden leerlingen van de Noord-Hollandse rijschoolketen van Rijschool West-Friesland verkeren in grote onzekerheid, nu het bedrijf op het randje van faillissement balanceert. Cursisten of hun ouders hebben duizenden euro's aan lespakketten betaald, maar het is de vraag of ze ooit hun rijbewijs halen. Verschillende ouders van leerlingen overwegen om aangifte te doen vanwege oplichting. De problemen bij Rijschool West-Friesland stapelen zich op. Lesauto's en motoren worden teruggehaald door schuldeisers, instructeurs vertrekken en rijlessen worden gecanceld. \"De vraag is niet of ze failliet gaan, maar wanneer\", zei een betrokkene bij het bedrijf die anoniem wil blijven eerder tegen NH. Eige",
-          "categories": [
-            "Verkeer & wonen",
-            "Werk & economie"
           ]
         }
       ]
