@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T00:33:33.323Z",
+  "updated": "2026-11-29T16:12:21.671Z",
   "failedSources": [
     {
       "id": "hoornactueel",
@@ -168,6 +168,13 @@
           "categories": []
         },
         {
+          "title": "Persoonlijk slaapadvies op maat bij slaapkenner Theo Bot",
+          "link": "https://www.hoornsdagblad.nl/wonen/persoonlijk-slaapadvies-op-maat-bij-slaapkenner-theo-bot",
+          "pubDate": "Fri, 27 Nov 2026 19:33:05 +0100",
+          "description": "Geen mens slaapt hetzelfde, en dus geeft geen enkel bed hetzelfde resultaat. Bij Slaapkenner Theo Bot te Zwaag, nemen we de tijd om echt naar je te luisteren. En je van een persoonlijk slaapadvies te voorzien, voor de perfecte nachtrust. Zo kom je niet alleen met een goed gevoel de winkel uit, [...]",
+          "categories": []
+        },
+        {
           "title": "Eerste warmtegidsen in Hoorn uitgereikt",
           "link": "https://www.hoornsdagblad.nl/gemeente/eerste-warmtegidsen-in-hoorn-uitgereikt",
           "pubDate": "Fri, 27 Nov 2026 19:33:04 +0100",
@@ -249,13 +256,6 @@
           "link": "https://www.hoornsdagblad.nl/regio/december-bij-mak-blokweer-kerstmarkt-winteractiviteiten-en-samen-aan-tafel",
           "pubDate": "Thu, 26 Nov 2026 09:07:30 +0100",
           "description": "BLOKKER – Bij MAK Blokweer staat de decembermaand in het teken van gezelligheid, creativiteit, natuur en ontmoeting. Van pepernoten bakken en kaarsen maken tot de allereerste MAK Kerstmarkt en een bijzonder kerstdiner op kerstavond. Voor jong en oud is er van alles te beleven. Eerste editie MAK [...]",
-          "categories": []
-        },
-        {
-          "title": "3 simpele & originele Sinterklaastips",
-          "link": "https://www.hoornsdagblad.nl/feestdagen/a3-simpele-originele-sinterklaastips",
-          "pubDate": "Thu, 26 Nov 2026 07:13:35 +0100",
-          "description": "Als ouder wil je eigenlijk maar één ding: dat je kinderen met glinsterende ogen terugdenken aan pakjesavond, en het liefst zonder dat jij er weken van tevoren je avonden en je energie in kwijt bent.Misschien ben je iemand die stiekem net zo hard meeleeft met de spanning als je kinderen zelf, [...]",
           "categories": []
         }
       ]
@@ -410,6 +410,33 @@
       "id": "rodi",
       "label": "Rodi Hoorn",
       "items": [
+        {
+          "title": "25-jarige man uit Hoorn aangehouden na vondst zwaar illegaal vuurwerk in woning",
+          "link": "https://www.rodi.nl/hoorn/112-nieuws/513926/25-jarige-man-uit-hoorn-aangehouden-na-vondst-zwaar-illegaal-vuurwerk-in-woning",
+          "pubDate": "Sun, 29 Nov 2026 16:34:01 Z",
+          "description": "HOORN - De politie heeft zaterdag een 25-jarige man uit Hoorn aangehouden. In zijn woning werd illegaal knalvuurwerk gevonden.",
+          "categories": [
+            "112-nieuws"
+          ]
+        },
+        {
+          "title": "Schouwburg Het Park schenkt 150 musicalkaarten aan Voedselbank Hoorn",
+          "link": "https://www.rodi.nl/hoorn/nieuws/513915/schouwburg-het-park-schenkt-150-musicalkaarten-aan-voedselbank-hoorn",
+          "pubDate": "Sun, 29 Nov 2026 13:33:38 Z",
+          "description": "HOORN - Schouwburg Het Park heeft 150 kaarten voor de familiemusical 101 Dalmatiërs gebracht naar de Voedselbank. De kaarten gaan mee in de voedselpakketten, zodat klanten naast hun boodschappen ook een uitje cadeau krijgen.",
+          "categories": [
+            "Nieuws"
+          ]
+        },
+        {
+          "title": "Explosie veroorzaakt brand bij ondergrondse container aan Patio in Hoorn",
+          "link": "https://www.rodi.nl/hoorn/112-nieuws/513910/explosie-veroorzaakt-brand-bij-ondergrondse-container-aan-patio-in-hoorn",
+          "pubDate": "Sun, 29 Nov 2026 10:55:28 Z",
+          "description": "HOORN - Aan de Patio in Hoorn is zaterdagavond rond 20.25 uur brand uitgebroken. De brand ontstond bij een ondergrondse container.",
+          "categories": [
+            "112-nieuws"
+          ]
+        },
         {
           "title": "Fietser met spoed naar ziekenhuis na ongeluk met auto aan Westerblokker in Blokker",
           "link": "https://www.rodi.nl/hoorn/112-nieuws/513897/fietser-met-spoed-naar-ziekenhuis-na-ongeluk-met-auto-aan-westerblokker-in-blokker",
@@ -607,33 +634,6 @@
           "categories": [
             "Politiek"
           ]
-        },
-        {
-          "title": "Aantal verkeersongelukken in Hoorn stijgt met veertien procent: ook meer slachtoffers",
-          "link": "https://www.rodi.nl/hoorn/nieuws/513468/aantal-verkeersongelukken-in-hoorn-stijgt-met-veertien-procent-ook-meer-slachtoffers",
-          "pubDate": "Tue, 24 Nov 2026 11:39:21 Z",
-          "description": "HOORN - Het aantal geregistreerde verkeersongelukken in Hoorn is vorig jaar flink gestegen. In 2025 werden binnen de gemeentegrenzen 444 ongelukken geregistreerd, 54 meer dan een jaar eerder. Dat is een toename van bijna veertien procent. Ook het aantal ongelukken waarbij slachtoffers vielen nam toe.",
-          "categories": [
-            "Nieuws"
-          ]
-        },
-        {
-          "title": "Fietsschouw in Hoorn: inwoners wijzen onveilige plekken aan",
-          "link": "https://www.rodi.nl/hoorn/gemeentenieuws/513461/fietsschouw-in-hoorn-inwoners-wijzen-onveilige-plekken-aan",
-          "pubDate": "Tue, 24 Nov 2026 11:19:14 Z",
-          "description": "HOORN - De gemeente Hoorn en Raadkrachtige Vrouwen organiseren donderdag 3 december een fietsschouw in vier gebieden van de stad. Raadsleden en ambtenaren bekijken plekken waar inwoners zich onveilig voelen. Inwoners kunnen tot 1 december locaties aandragen.",
-          "categories": [
-            "Gemeentenieuws"
-          ]
-        },
-        {
-          "title": "WIN! Los de Sinterklaas puzzel(s) op en maak kans op te gekke prijzen!",
-          "link": "https://www.rodi.nl/hoorn/speel-mee/504432/win-los-de-sinterklaas-puzzel-s-op-en-maak-kans-op-te-gekke-prijzen-winactie-",
-          "pubDate": "Tue, 24 Nov 2026 08:00:00 Z",
-          "description": "REGIO - De Sint is weer in het land en dat vieren we met een winactie! Tussen alle voorbereidingen voor pakjesavond door is het tijd om de hersenen even aan het werk te zetten. In de Rodi-nieuwsbladen staan deze week twee Sinterklaas-puzzels. Weet jij de oplossingen te vinden?",
-          "categories": [
-            "Speel mee"
-          ]
         }
       ]
     },
@@ -641,6 +641,34 @@
       "id": "streekomroep",
       "label": "Streekomroep",
       "items": [
+        {
+          "title": "Facebookgroep voor oud-medewerkers DEEN houdt herinneringen aan supermarkt levend",
+          "link": "https://www.streekomroepwestfriesland.nl/facebookgroep-voor-oud-medewerkers-deen-houdt-herinneringen-aan-supermarkt-levend/",
+          "pubDate": "Sun, 29 Nov 2026 10:51:00 +0000",
+          "description": "Supermarktketen DEEN is vijf jaar nadat de laatste winkels hun deuren sloten nog altijd onderwerp van gesprek. In een Facebookgroep voor oud-medewerkers worden regelmatig foto's, producten en herinneringen gedeeld. De groep, opgericht door oud-chauffeur Maarten van den Akker, telt inmiddels bijna 2.500 leden. Maarten begon op 29 juni 1998 bij de supermarktketen en maakte ook de periode rond de sluiting mee. Hij herinnert zich vooral de korte lijnen binnen het bedrijf en de manier waarop de winkels en distributiecentra samenwerkten. \"Het was een leuke tijd. Ik hoor veel om mij heen dat we een goede werkgever kwijt zijn geraakt.\" Ook andere oud-collega's wilden aansluiten Het idee voor de Face",
+          "categories": [
+            "Kunst & cultuur"
+          ]
+        },
+        {
+          "title": "Zo kwam deze Noord-Hollandse rijschoolketen in zwaar weer: \"Zijn wil is wet\"",
+          "link": "https://www.streekomroepwestfriesland.nl/zo-kwam-deze-noord-hollandse-rijschoolketen-in-zwaar-weer-zijn-wil-is-wet/",
+          "pubDate": "Sun, 29 Nov 2026 06:34:00 +0000",
+          "description": "De 'Action onder de rijscholen', zo noemt Yilgör Mavru zijn rijscholen met locaties in Wognum, Den Helder, Schagen en Amsterdam. Maar de Noord-Hollandse onderneming van Rijschool West-Friesland kent grote financiële problemen, niet in de laatste plaats door het gedrag van de eigenaar zelf. Duizenden leerlingen of hun ouders dreigen gedupeerd te raken en voor meer dan honderd man personeel dreigt bij een faillissement ontslag. Er staat een ronkende introductie van Mavru op de website van Rijschool West-Friesland. Hij schrijft dat het zijn droom was om rijschoolhouder te worden. \"Als je een goed plan hebt, keihard werkt en positief blijft, ook als het tegenzit, dan kun je ver komen. Daarvan be",
+          "categories": [
+            "Kunst & cultuur",
+            "Verkeer & wonen"
+          ]
+        },
+        {
+          "title": "Anderhalve week geen treinen tussen Hoorn en Zaandam door spoorwerkzaamheden",
+          "link": "https://www.streekomroepwestfriesland.nl/anderhalve-week-geen-treinen-tussen-hoorn-en-zaandam-door-spoorwerkzaamheden/",
+          "pubDate": "Sun, 29 Nov 2026 06:15:00 +0000",
+          "description": "Spoorwegbeheerder ProRail vernieuwt vanaf maandag 30 november tot en met 9 december ongeveer dertig kilometer spoor tussen Hoorn en Zaandam. Daarbij worden onder meer spoorstaven, dwarsliggers en spoorgrind vervangen. De werkzaamheden vinden dag en nacht plaats en verplaatsen zich over het traject. Van maandag 30 november 04.00 uur tot woensdag 9 december 02.00 uur rijden er geen treinen tussen Zaandam en Hoorn. NS zet vervangende bussen in. Treinreizigers moeten rekening houden met extra reistijd. NS adviseert om kort voor vertrek de reisplanner of een reisapp te controleren. The post Anderhalve week geen treinen tussen Hoorn en Zaandam door spoorwerkzaamheden appeared first on Streekomroep",
+          "categories": [
+            "Verkeer & wonen"
+          ]
+        },
         {
           "title": "Thom Meendering nieuwe fractievoorzitter Hart voor Medemblik",
           "link": "https://www.streekomroepwestfriesland.nl/thom-meendering-nieuwe-fractievoorzitter-hart-voor-medemblik/",
@@ -704,34 +732,6 @@
           "description": "Een sinterklaasfeest van een Medemblikse stichting wordt ook dit jaar weer gevierd met zwart geschminkte Pieten. De Sint en zijn gevolg gaan ook pepernoten uitdelen in het centrum. De gemeente staat dat toe. \"Wie in 2026 nog willens en wetens zijn gezicht zwart verft, is bewust een racist\", reageert de West-Friese anti-discriminatie stichting We Promise. Het sinterklaasfeest wordt georganiseerd door 'Marly's & Macy's Bieb'. Een stichting die zich in Medemblik met een weggeefkast en 'ruilbieb' inzet voor mensen met een kleine beurs. Dit weekend viert de stichting Sinterklaas, mét zo'n vijftig zwart geschminkte pieten. Op zaterdagmiddag maken ze ook een ronde door het centrum van Medemblik. 'T",
           "categories": [
             "Kunst & cultuur"
-          ]
-        },
-        {
-          "title": "Docent Bram deed mee aan eerste marathon op natuurijs in Winterswijk",
-          "link": "https://www.streekomroepwestfriesland.nl/docent-bram-deed-mee-aan-eerste-marathon-op-natuurijs-in-winterswijk/",
-          "pubDate": "Fri, 27 Nov 2026 15:09:54 +0000",
-          "description": "Na een rit van bijna drie uur komt de West-Friese schaatsploeg Wokke Vastgoed aan bij de schaatsbaan in Winterswijk. Daar in de Achterhoek vindt donderdagavond de eerste marathon op natuurijs plaats. Alle topschaatsers zijn daarbij aanwezig. Ook Bram Kras is van de partij, al ziet de 26-jarige Horinees zich meer als een hobbyist. Waar veel rijders uit het peloton zich volledig richten op de schaatssport, daar combineert Bram Kras het schaatsen met zijn werk als docent. \"Ik werk vier dagen in de week in het onderwijs.\" Dat betekent een druk bestaan voor de schaatser uit Hoorn, maar dat heeft hij er graag voor over. Zeker als er geschaatst kan worden op natuurijs. \"Dit zijn voor mij hele leuke",
-          "categories": [
-            "Kunst & cultuur"
-          ]
-        },
-        {
-          "title": "Treinverkeer tussen Purmerend Overwhere en Hoorn hervat na brand op spoor",
-          "link": "https://www.streekomroepwestfriesland.nl/treinverkeer-tussen-purmerend-overwhere-en-hoorn-hervat-na-brand-op-spoor/",
-          "pubDate": "Fri, 27 Nov 2026 05:50:00 +0000",
-          "description": "Het treinverkeer tussen Purmerend Overwhere en Hoorn lag sinds gisteravond stil vanwege brand op het spoor. Pas vanochtend reden de treinen weer volgens de normale dienstregeling. Update om 7.33 uur: De NS laat weten dat de beperkingen voorbij zijn en dat de treinen weer volgens de normale dienstregeling rijden. De brandmelding kwam rond 20.15 uur binnen bij de hulpdiensten. De brandweer wist het vuur, dat op het spoor woedde, snel te blussen. Uit voorzorg werd het treinverkeer tussen Purmerend Overwhere en Hoorn tot vanochtend stilgelegd. Wat de brand heeft veroorzaakt, is nog niet duidelijk. Snelbussen ingezet Vooral op de trajecten Hoofddorp-Kersenboogerd en Amsterdam-Enkhuizen moesten re",
-          "categories": [
-            "112",
-            "Verkeer & wonen"
-          ]
-        },
-        {
-          "title": "Waarnemer Pieter van Maaren voorgedragen als nieuwe burgemeester van Koggenland",
-          "link": "https://www.streekomroepwestfriesland.nl/waarnemer-pieter-van-maaren-voorgedragen-als-nieuwe-burgemeester-van-koggenland/",
-          "pubDate": "Thu, 26 Nov 2026 20:53:23 +0000",
-          "description": "De gemeente Koggenland heeft Pieter van Maaren voorgedragen als nieuwe burgemeester. Van Maaren was sinds april 2025 al waarnemend burgemeester in de gemeente. De vertrouwenscommissie – een afvaardiging van de raad die zich bezighield met de sollicitatieprocedure – nodigde Van Maaren al op voorhand uit om te solliciteren. Toch was het niet vanzelfsprekend dat de waarnemer nu ook is voorgedragen als kroonbenoemd burgemeester. Van de dertien kandidaten die solliciteerden, bleven er twee kandidaten over. Vanavond koos de raad in een besloten raadsvergadering uit die kandidaten voor Van Maaren. In maart 2027 zal de officiële benoeming plaatsvinden. De 63-jarige Van Maaren was eerder van 2019 tot",
-          "categories": [
-            "Politiek"
           ]
         }
       ]
