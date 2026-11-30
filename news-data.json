@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-30T01:17:44.082Z",
+  "updated": "2026-11-30T20:11:08.740Z",
   "failedSources": [
     {
       "id": "hoornactueel",
       "label": "HoornActueel",
-      "error": "fetch failed"
+      "error": "HTTP 403"
     },
     {
       "id": "onswestfriesland",
@@ -120,6 +120,55 @@
       "label": "Hoornsdagblad",
       "items": [
         {
+          "title": "Pokerkalender van de maand december bij ONK Poker",
+          "link": "https://www.hoornsdagblad.nl/regio/pokerkalender-van-de-maand-december-bij-onk-poker",
+          "pubDate": "Mon, 30 Nov 2026 19:00:00 +0100",
+          "description": "In deze pokerkalender vind je alle live toernooien van de maand december. Het ONK Poker gaat het hele land door. Naast de live toernooien, kun je ook dagelijks online poker spelen bij het ONK Poker. Je eerste online deelname is gratis en kan een goede oefening zijn voordat jij je eerste live [...]",
+          "categories": []
+        },
+        {
+          "title": "Ambulance kan hartschade al in ambulance onderzoeken",
+          "link": "https://www.hoornsdagblad.nl/zorg-en-gezondheid/ambulance-kan-hartschade-al-in-ambulance-onderzoeken",
+          "pubDate": "Mon, 30 Nov 2026 16:25:07 +0100",
+          "description": "NOORD-HOLLAND - Patiënten met pijn op de borst kunnen in Kennemerland en Noord-Holland Noord binnenkort al in de ambulance worden onderzocht op mogelijke schade aan de hartspier. Ambulancezorgprofessionals krijgen daarvoor de mogelijkheid om troponine in het bloed te bepalen. Hierdoor kan sneller [...]",
+          "categories": []
+        },
+        {
+          "title": "Een must voor iedere artiest die muziek wil uitbrengen",
+          "link": "https://www.hoornsdagblad.nl/regio/een-must-voor-iedere-artiest-die-muziek-wil-uitbrengen",
+          "pubDate": "Mon, 30 Nov 2026 13:37:11 +0100",
+          "description": "HOORN - Je bent muzikant en je hebt een of meer nummers opgenomen die je de wereld in wilt sturen. Hoe doe je dat en waar begin je? Tijdens de derde MUSIC MASTERCLASS van POPstation Hoorn krijg je antwoord op deze en andere vragen rond het releasen van je werk. Op donderdagavond 17 december zit er [...]",
+          "categories": []
+        },
+        {
+          "title": "Voor koppels die van verrassingen houden in Amersfoort",
+          "link": "https://www.hoornsdagblad.nl/algemeen/voor-koppels-die-van-verrassingen-houden-in-amersfoort",
+          "pubDate": "Mon, 30 Nov 2026 11:41:02 +0100",
+          "description": "Je zoekt geen standaard dagje weg, maar iets met een verhaal. Amersfoort leent zich daar perfect voor: smalle straatjes, verborgen pleintjes en een skyline die al eeuwenlang wordt gedomineerd door de Onze Lieve Vrouwetoren. Het is een stad waar je samen kunt dwalen zonder vast plan, en waar elke [...]",
+          "categories": []
+        },
+        {
+          "title": "Nieuwe drinkwatertarieven PWN in 2027",
+          "link": "https://www.hoornsdagblad.nl/regio/nieuwe-drinkwatertarieven-pwn-in-2027",
+          "pubDate": "Mon, 30 Nov 2026 10:25:07 +0100",
+          "description": "PWN heeft de prijs voor drinkwater voor 2027 vastgesteld. Vanaf 1 januari is de prijs voor 1.000 liter (1 m3) drinkwater € 2,04 en het vastrecht wordt € 100,30 per jaar (inclusief 9% btw en exclusief belasting op leidingwater). Voor een gemiddeld huishouden van twee personen wordt de [...]",
+          "categories": []
+        },
+        {
+          "title": "Verlichte boerderijen rond Wognum vragen aandacht voor Stichting Muk",
+          "link": "https://www.hoornsdagblad.nl/regio/verlichte-boerderijen-rond-wognum-vragen-aandacht-voor-stichting-muk",
+          "pubDate": "Mon, 30 Nov 2026 09:07:14 +0100",
+          "description": "WOGNUM - Op zaterdag 19 december verandert het buitengebied rond Wognum in een verlichte kerst&shy;route. Tijdens de Lichtjesroute Rondje Wognum doen zo'n dertig lokale ondernemers mee op zestien locaties. Bezoekers kunnen tussen 16.00 en 21.00 uur langs verlichte boerderijen, erven en kerstkraampjes [...]",
+          "categories": []
+        },
+        {
+          "title": "Night At The Museum bij Oorlogsmuseum Medemblik",
+          "link": "https://www.hoornsdagblad.nl/regio/night-at-the-museum-bij-oorlogsmuseum-medemblik",
+          "pubDate": "Mon, 30 Nov 2026 09:05:09 +0100",
+          "description": "MEDEMBLIK - Oorlogsmuseum Medemblik Komt tot leven! Beleef het museum op een compleet andere manier dan je gewend bent. Zodra de avond valt, verandert het museum in een sfeervolle kerstwereld uit de jaren '40. Hoe vierden burgers en militairen kerst in oorlogstijd? Ontdek het op zaterdag 19 [...]",
+          "categories": []
+        },
+        {
           "title": "HV Hoorn boekt terechte zege op ZVV Eindhoven",
           "link": "https://www.hoornsdagblad.nl/hv-hoorn/hv-hoorn-boekt-terechte-zege-op-zvv-eindhoven",
           "pubDate": "Sun, 29 Nov 2026 19:30:29 +0100",
@@ -208,55 +257,6 @@
           "link": "https://www.hoornsdagblad.nl/algemeen/wanneer-kan-je-een-photobooth-inzetten-op-je-bruiloft",
           "pubDate": "Fri, 27 Nov 2026 19:06:26 +0100",
           "description": "Ga je trouwen? Gefeliciteerd! Een photobooth op je bruiloft is inmiddels een onmiskenbaar onderdeel op bruiloften. Je bruiloft is een enorm lange dag, met verschillende geschikte momenten. Dus wanneer kan je een fotobooth het best inzetten? In dit artikel lopen we de hele dag door: van vóór de [...]",
-          "categories": []
-        },
-        {
-          "title": "Voorverkoop van TIMES WERE WHEN over The Cats van start",
-          "link": "https://www.hoornsdagblad.nl/regio/voorverkoop-van-times-were-when-over-the-cats-van-start",
-          "pubDate": "Fri, 27 Nov 2026 16:30:21 +0100",
-          "description": "VOLENDAM - Pophistoricus Leo Weijers vertelt het verhaal van The Cats aan de hand van de mensen, opnamen en gebeurtenissen die hun loopbaan bepaalden. Zijn rijk geïllustreerde boek verschijnt op 20 maart 2027 bij Uitgeverij Doornwater. Wie tijdens de voorverkoop bestelt en betaalt, krijgt het boek [...]",
-          "categories": []
-        },
-        {
-          "title": "18-jarige man aangehouden na vondst verboden vuurwerk in Blokker",
-          "link": "https://www.hoornsdagblad.nl/112-hoorn/a18-jarige-man-aangehouden-na-vondst-verboden-vuurwerk-in-blokker",
-          "pubDate": "Fri, 27 Nov 2026 15:51:15 +0100",
-          "description": "BLOKKER - Agenten vonden op 26 november 2026 illegaal vuurwerk en een niet toegestaan airsoftwapen in een woning in Blokker. De politie heeft een 18-jarige man uit Hoorn aangehouden.Binnentreden woningDe politie is voor onderzoek met een machtiging een huis in Blokker ingegaan. In de woning lagen [...]",
-          "categories": []
-        },
-        {
-          "title": "OM stelt onderzoek in naar aanleiding van de uitzending Zembla De neonazi-files",
-          "link": "https://www.hoornsdagblad.nl/112-hoorn/om-stelt-onderzoek-in-naar-aanleiding-van-de-uitzending-zembla-de-neonazi-files",
-          "pubDate": "Fri, 27 Nov 2026 10:05:32 +0100",
-          "description": "NEDERLAND - Het Openbaar Ministerie (OM) heeft kennis genomen van de uitzending van Zembla en is naar aanleiding daarvan een onderzoek gestart. Dit onderzoek vindt plaats bij verschillende arrondissementsparketten.Het Landelijk Expertisecentrum Discriminatie van het OM ondersteunt de onderzoeken. [...]",
-          "categories": []
-        },
-        {
-          "title": "Provincie Noord-Holland blijft werken aan minder grondstoffengebruik",
-          "link": "https://www.hoornsdagblad.nl/algemeen/provincie-noord-holland-blijft-werken-aan-minder-grondstoffengebruik",
-          "pubDate": "Fri, 27 Nov 2026 09:43:42 +0100",
-          "description": "NOORD-HOLLAND - De provincie Noord-Holland boekt vooruitgang richting een circulaire economie. Volgens de Monitor en Voortgangsrapportage Circulaire Economie Noord-Holland 2026 is er groei in het ondersteunen van circulaire ondernemers, circulair inkopen en het aanleggen van circulaire [...]",
-          "categories": []
-        },
-        {
-          "title": "Beauty en wellness voor de feestdagen: zes cadeautips voor elk budget",
-          "link": "https://www.hoornsdagblad.nl/beauty-wellness/beauty-en-wellness-voor-de-feestdagen-zes-cadeautips-voor-elk-budget",
-          "pubDate": "Fri, 27 Nov 2026 05:07:39 +0100",
-          "description": "Een kleine handverzorgingsset voor pakjesavond, een parfumproeverij onder de kerstboom of samen een dag naar de sauna. Wie tijdens de feestdagen een beauty- of wellnesscadeau zoekt, kan in Nederland alle kanten op. De beste keuze hangt af van wat de ontvanger graag gebruikt of graag eens zou [...]",
-          "categories": []
-        },
-        {
-          "title": "Invallers helpen AZ langs Sparta Praag",
-          "link": "https://www.hoornsdagblad.nl/sport/invallers-helpen-az-langs-sparta-praag",
-          "pubDate": "Thu, 26 Nov 2026 23:13:52 +0100",
-          "description": "PRAAG - AZ heeft donderdag in de Europa League een 2-0 achterstand omgebogen in een 2-4 zege op Sparta Praag. Invaller Ro-Zangelo Daal maakte de gelijkmaker, waarna Ayoub Oufkir met twee doelpunten de wedstrijd besliste. De ploeg van Leeroy Echteld staat na vijf duels op negen punten.Sparta Praag [...]",
-          "categories": []
-        },
-        {
-          "title": "Zo bouw je een rustige avond routine",
-          "link": "https://www.hoornsdagblad.nl/algemeen/zo-bouw-je-een-rustige-avond-routine",
-          "pubDate": "Thu, 26 Nov 2026 17:37:37 +0100",
-          "description": "Veel mensen liggen 's avonds langer wakker dan ze zouden willen. De oorzaak zit vaak niet in de nacht zelf, maar in de uren ervoor. Wie tot laat doorwerkt of op de bank nog even door zijn telefoon scrolt, kruipt met een vol hoofd onder de dekens. Met een paar vaste gewoontes kun je daar al veel aan [...]",
           "categories": []
         }
       ]
@@ -412,21 +412,48 @@
       "label": "Rodi Hoorn",
       "items": [
         {
+          "title": "Hoorn Lokaal en Hart van Hoorn stellen vragen over volle Bigbelly’s",
+          "link": "https://www.rodi.nl/hoorn/politiek/514080/hoorn-lokaal-en-hart-van-hoorn-stellen-vragen-over-volle-bigbellys",
+          "pubDate": "Mon, 30 Nov 2026 18:04:55 Z",
+          "description": "HOORN - Hoorn Lokaal en Hart van Hoorn maken zich zorgen over volle en vervuilde Bigbelly-afvalbakken in Hoorn. Volgens de fracties zorgen de inworpverkleiners, die afgelopen voorjaar zijn geplaatst, ervoor dat afval in de openingen blijft steken. Ze hebben hierover schriftelijke vragen gesteld aan het college.",
+          "categories": [
+            "Politiek"
+          ]
+        },
+        {
+          "title": "Kerstconcert Hoorns Vocaal Ensemble: carols en meezingen in Martinuskerk Westwoud",
+          "link": "https://www.rodi.nl/hoorn/uit/514074/kerstconcert-hoorns-vocaal-ensemble-carols-en-meezingen-in-martinuskerk-westwoud",
+          "pubDate": "Mon, 30 Nov 2026 17:09:21 Z",
+          "description": "WESTWOUD - Het Hoorns Vocaal Ensemble geeft zondag 13 december een kerstconcert in de Martinuskerk aan de Doctor Nuijensstraat 78 in Westwoud. Het concert begint om 20.00 uur en duurt ongeveer een uur.",
+          "categories": [
+            "Uit"
+          ]
+        },
+        {
+          "title": "Eerste kerstmarkt en kerstdiner bij MAK Blokweer in Blokker",
+          "link": "https://www.rodi.nl/hoorn/nieuws/514062/eerste-kerstmarkt-en-kerstdiner-bij-mak-blokweer-in-blokker",
+          "pubDate": "Mon, 30 Nov 2026 16:40:47 Z",
+          "description": "BLOKKER - MAK Blokweer organiseert in december voor het eerst een kerstmarkt en op kerstavond een kerstdiner voor mensen die alleen zijn. Ook staan er winterse kinderactiviteiten op het programma, van pepernoten bakken tot kaarsen maken.",
+          "categories": [
+            "Nieuws"
+          ]
+        },
+        {
+          "title": "Na drie jaar succes mikt Westfriese band Oôs Joôs opnieuw op plek in de landelijke Top 2000",
+          "link": "https://www.rodi.nl/hoorn/nieuws/513979/na-drie-jaar-succes-mikt-westfriese-band-oos-joos-opnieuw-op-plek-in-de-landelijke-top-2000",
+          "pubDate": "Mon, 30 Nov 2026 11:10:40 Z",
+          "description": "BERKHOUT - De Westfriese band Oôs Joôs wil met Bloemkôle voor de vierde keer op rij in de Top 2000 van NPO Radio 2 komen. De band maakte zich vrijdag op Facebook klaar voor de stemweek, die vandaag begint. De Westfriezen vroeg ze op Facebook of Westfriesland in 2026 weer tussen de grootste hits aller tijden staat.",
+          "categories": [
+            "Nieuws"
+          ]
+        },
+        {
           "title": "25-jarige man uit Hoorn aangehouden na vondst zwaar illegaal vuurwerk in woning",
           "link": "https://www.rodi.nl/hoorn/112-nieuws/513926/25-jarige-man-uit-hoorn-aangehouden-na-vondst-zwaar-illegaal-vuurwerk-in-woning",
           "pubDate": "Sun, 29 Nov 2026 16:34:01 Z",
           "description": "HOORN - De politie heeft zaterdag een 25-jarige man uit Hoorn aangehouden. In zijn woning werd illegaal knalvuurwerk gevonden.",
           "categories": [
             "112-nieuws"
-          ]
-        },
-        {
-          "title": "Schouwburg Het Park schenkt 150 musicalkaarten aan Voedselbank Hoorn",
-          "link": "https://www.rodi.nl/hoorn/nieuws/513915/schouwburg-het-park-schenkt-150-musicalkaarten-aan-voedselbank-hoorn",
-          "pubDate": "Sun, 29 Nov 2026 13:33:38 Z",
-          "description": "HOORN - Schouwburg Het Park heeft 150 kaarten voor de familiemusical 101 Dalmatiërs gebracht naar de Voedselbank. De kaarten gaan mee in de voedselpakketten, zodat klanten naast hun boodschappen ook een uitje cadeau krijgen.",
-          "categories": [
-            "Nieuws"
           ]
         },
         {
@@ -608,33 +635,6 @@
           "categories": [
             "Nieuws"
           ]
-        },
-        {
-          "title": "Gratis workshops voor jongeren in De Blauwe Schuit in Hoorn",
-          "link": "https://www.rodi.nl/hoorn/nieuws/513553/gratis-workshops-voor-jongeren-in-de-blauwe-schuit-in-hoorn",
-          "pubDate": "Tue, 24 Nov 2026 16:20:25 Z",
-          "description": "HOORN - Jongeren van 12 tot en met 21 jaar kunnen zaterdag 28 november gratis meedoen aan creatieve workshops in De Blauwe Schuit aan de Vredehofstraat 7a in Hoorn. Kunstbende Noord-Holland organiseert dit Open SPOT Atelier samen met De Blauwe Schuit. Aanmelden is nodig.",
-          "categories": [
-            "Nieuws"
-          ]
-        },
-        {
-          "title": "Peter Haisma is prins van carnavalsvereniging Ospylac in Hoorn",
-          "link": "https://www.rodi.nl/hoorn/nieuws/513533/peter-haisma-is-prins-van-carnavalsvereniging-ospylac-in-hoorn",
-          "pubDate": "Tue, 24 Nov 2026 15:00:44 Z",
-          "description": "HOORN - Peter Haisma is dit carnavalsseizoen prins van carnavalsvereniging Ospylac in Hoorn. Dat maakte de carnavalsvereniging bekend tijdens een feestavond in Huis Verloren. Adjudant Daan Burger en de hofdames Chella, Pascha en Barbara vormen samen met hem het nieuwe decorum.",
-          "categories": [
-            "Nieuws"
-          ]
-        },
-        {
-          "title": "Effect maatregelen tegen wachttijden Veilig Thuis in Hoorn nog onzeker",
-          "link": "https://www.rodi.nl/hoorn/politiek/513489/effect-maatregelen-tegen-wachttijden-veilig-thuis-in-hoorn-nog-onzeker",
-          "pubDate": "Tue, 24 Nov 2026 13:16:34 Z",
-          "description": "HOORN - Het is nog te vroeg om vast te stellen welk effect de maatregelen bij Veilig Thuis Noord-Holland Noord hebben op de ontwikkeling van de wachttijden en het naleven van wettelijke termijnen. Dat schrijft het Hoornse college in antwoord op schriftelijke vragen van Hoorn Centraal. Veilig Thuis heeft tegelijkertijd te maken met een autonome en onregelmatige groei van het aantal meldingen.",
-          "categories": [
-            "Politiek"
-          ]
         }
       ]
     },
@@ -642,6 +642,52 @@
       "id": "streekomroep",
       "label": "Streekomroep",
       "items": [
+        {
+          "title": "Middelvingers en briefjes onder de ruitenwisser: personeel rijscholen bedreigd",
+          "link": "https://www.streekomroepwestfriesland.nl/middelvingers-en-briefjes-onder-de-ruitenwisser-personeel-rijscholen-bedreigd/",
+          "pubDate": "Mon, 30 Nov 2026 17:00:00 +0000",
+          "description": "De problemen voor de rijschoolketen van Rijschool West-Friesland worden groter en groter. De sleutels van bijna alle lesauto's zijn in beslag genomen, waardoor de meeste autorijlessen vervallen. Ondertussen wordt het aangeslagen personeel bedreigd door gedupeerde klanten en overwegen zij aangifte te doen tegen eigenaar Yilgör Mavru. De toekomst van het bedrijf is hoogst onzeker door grote financiële problemen . \"Het is op dit moment eigenlijk afwachten totdat wij failliet gaan\", schrijft een medewerker van verkeersschool Van Vugt aan een leerling. Bij de rijscholen werken in totaal zo'n 120 mensen en duizenden mensen hebben lespakketten afgenomen. Maandagochtend kwam een groot deel van het p",
+          "categories": [
+            "Werk & economie"
+          ]
+        },
+        {
+          "title": "Oostwoudse Kerkhoff staat dit weekend wél aan de start van wereldbeker in Heerenveen",
+          "link": "https://www.streekomroepwestfriesland.nl/oostwoudse-kerkhoff-staat-dit-weekend-wel-aan-de-start-van-wereldbeker-in-heerenveen/",
+          "pubDate": "Mon, 30 Nov 2026 15:14:09 +0000",
+          "description": "Bente Kerkhoff doet dit weekend mee aan de wereldbeker in Heerenveen. De 24-jarige schaatsster uit Oostwoud ontbrak tijdens de eerdere wereldbekerwedstrijden in Peking en Obihiro. Kerkhoff komt in actie op de 5.000 meter in Friesland. Een woordvoerder van Royal A-ware laat weten dat de eerdere wereldbekers in Azië niet in het schema van Kerkhoff waren opgenomen. Een verschil met die eerdere wereldbekers is dat komend weekend (in Heerenveen) de 5.000 meter in plaats van de 3.000 meter op het programma staat. Voor de 5.000 meter is Kerkhoff geselecteerd en het past in haar schema. \"Daarom staat ze komend weekend dus wel aan de start, hopelijk met een goed resultaat\", aldus de woordvoerder. Dru",
+          "categories": [
+            "Sport"
+          ]
+        },
+        {
+          "title": "45 kilo vuurwerk gevonden in woning Enkhuizen",
+          "link": "https://www.streekomroepwestfriesland.nl/45-kilo-vuurwerk-gevonden-in-woning-enkhuizen/",
+          "pubDate": "Mon, 30 Nov 2026 14:32:48 +0000",
+          "description": "Een 27-jarige man uit is Enkhuizen is op 28 november 2026 aangehouden voor het bezit van illegaal vuurwerk. De politie meldt dat er in de woning 45 kilo vuurwerk is gevonden. Waaronder zelfgemaakt vuurwerk. Een explosievenverkenner van de politie bezocht het huis om het vuurwerk te onderzoeken. Een speciaal bedrijf heeft het vuurwerk daarna afgevoerd. De recherche in Hoorn doet verder onderzoek. The post 45 kilo vuurwerk gevonden in woning Enkhuizen appeared first on Streekomroep West-Friesland .",
+          "categories": [
+            "112"
+          ]
+        },
+        {
+          "title": "Column: Sint in Hoorn",
+          "link": "https://www.streekomroepwestfriesland.nl/column-sint-in-hoorn-3/",
+          "pubDate": "Mon, 30 Nov 2026 08:26:33 +0000",
+          "description": "De aankomst van sint voor alle kleintjes Verliep ook dit jaar weer heel fijntjes. Zonder geschreeuw bij J.P. Coen, Waar ook iets anders viel te doen. Want zoals al eerder ook dit jaar Komen daar mensen bij elkaar Die evenals de vorige keren Met overtuiging staan te demonstreren. Het beeld moet weg wordt er gevonden Terwijl weer anderen onomwonden Vinden: nee dat beeld blijft staan. Blijf in godsnaam daar vandaan. Coen wordt dan wel ervan verdacht Veel moorden te hebben laten plegen Ons land heeft hij veel geld gebracht. Hoorns welvaart is toenmaals gestegen. Veel mensen voelen nu geen spijt, Zij hebben zelf geen bloed aan handen. Hen past geen schuld en geen verwijt Zij voelen niks voor toes",
+          "categories": [
+            "Kunst & cultuur",
+            "Politiek"
+          ]
+        },
+        {
+          "title": "Overvaller doet greep uit kassa in cafetaria Grootebroek",
+          "link": "https://www.streekomroepwestfriesland.nl/overvaller-doet-greep-uit-kassa-in-cafetaria-grootebroek/",
+          "pubDate": "Sun, 29 Nov 2026 14:26:22 +0000",
+          "description": "Een cafetaria in Grootebroek is vanmiddag overvallen. De politie kon kort na de melding een verdachte aanhouden, er zijn geen gewonden gevallen. Update 30 november: De politie heeft meer details bekendgemaakt over de verdachte. Het zou gaan om een 45-jarige man die woont in de gemeente (Stede Broec). De verdachte werd achtervolgd door omstanders die hem de cafétaria uit zagen rennen. Samen met agenten wisten zij de man staande te houden. De melding van de overval aan de Inlaat in Grootebroek kwam om 15.21 uur binnen bij de hulpdiensten. Volgens een woordvoerder deed een overvaller een greep uit de kassa, waarna hij op de vlucht sloeg. Er vielen geen gewonden. In de buurt aangehouden De polit",
+          "categories": [
+            "112"
+          ]
+        },
         {
           "title": "Facebookgroep voor oud-medewerkers DEEN houdt herinneringen aan supermarkt levend",
           "link": "https://www.streekomroepwestfriesland.nl/facebookgroep-voor-oud-medewerkers-deen-houdt-herinneringen-aan-supermarkt-levend/",
@@ -684,53 +730,6 @@
           "link": "https://www.streekomroepwestfriesland.nl/gemeentes-vragen-aandacht-voor-geweld-tegen-vrouwen-met-orange-the-world/",
           "pubDate": "Sat, 28 Nov 2026 07:32:27 +0000",
           "description": "West-Friese gemeentes doen tot en met 10 december mee aan de campagne Orange the World. Daarmee vragen zij aandacht voor het stoppen van geweld tegen vrouwen en meisjes. De boodschap van de campagne is: kijk niet weg, geweld is nooit normaal. Wereldwijd krijgt één op de drie vrouwen te maken met geweld. Dat gebeurt ook in Nederland en mogelijk in de eigen omgeving. Omdat geweld vaak achter gesloten deuren plaatsvindt, blijft het regelmatig buiten het zicht van anderen. De campagne wil mensen aansporen om erover te praten en elkaar te helpen. Vlag en oranje speldjes Burgemeesters hebben woensdag 25 november de speciale Orange the World-vlag gehesen bij het gemeentehuis. Ook dragen wethouders ",
-          "categories": [
-            "Kunst & cultuur"
-          ]
-        },
-        {
-          "title": "\"In je hoofd ben je je huis al kwijt\": angst bij bewoners chaletpark door kilometerslange rij hoogspanningsmasten",
-          "link": "https://www.streekomroepwestfriesland.nl/in-je-hoofd-ben-je-je-huis-al-kwijt-angst-bij-bewoners-chaletpark-door-kilometerslange-rij-hoogspanningsmasten/",
-          "pubDate": "Sat, 28 Nov 2026 06:30:00 +0000",
-          "description": "Grote onrust op het Holland Chalet Park in het West-Friese Hensbroek. De geplande kilometerslange hoogspanningslijn dwars door de provincie raakt ook dit chaletpark. Waar de ruim 50 meter hoge masten precies komen te staan, wordt pas komende zomer duidelijk. Dat zorgt voor grote onzekerheid onder de ruim 150 bewoners die hier permanent wonen. \"Ik zou echt niet weten waar ik anders naartoe moet.\" Dat het chaletpark geraakt zal worden, staat volgens de bewoners buiten kijf. De onzekerheid heeft grote impact op hun dagelijks leven. Bewoners zeggen stil te staan, klusjes te laten liggen, slecht te slapen en te vrezen dat ze straks hun vertrouwde plek moeten verlaten en op straat komen te staan. ",
-          "categories": [
-            "Politiek",
-            "Verkeer & wonen"
-          ]
-        },
-        {
-          "title": "WEEFF Top Favoriet komende week in handen van MEAU",
-          "link": "https://www.streekomroepwestfriesland.nl/weeff-top-favoriet-komende-week-in-handen-van-meau/",
-          "pubDate": "Fri, 27 Nov 2026 18:48:00 +0000",
-          "description": "Zangeres Meau heeft een nieuw nummer: 'Karma'. Komende week hoor je het extra vaak op de radio, want we roepen het uit tot WEEFF Top Favoriet. De 26-jarige Meau Hewitt uit Blaricum brak in 2021 door met haar eerste single 'Dat heb jij gedaan'. Hierna ging het snel met de carrière van de zangeres. Het nummer stond meerdere weken op nummer 1 in de Nederlandse Top40, ze mocht optreden op diverse festivals waaronder Dijkpop in Andijk, en won ook een Edison-prijs voor 'Beste Nieuwkomer'. Een jaar later verscheen haar eerste album, dat eveneens een Edison-prijs in de wacht sleepte. Morgen, 28 november, speelt de zangeres een show in Apeldoorn, waarna een Belgische toernee volgt. Wil je alle WEEFF ",
-          "categories": [
-            "Kunst & cultuur"
-          ]
-        },
-        {
-          "title": "Duizenden euro's voor lessen betaald, maar rijschool op randje faillissement: wat nu?",
-          "link": "https://www.streekomroepwestfriesland.nl/duizenden-euros-voor-lessen-betaald-maar-rijschool-op-randje-faillissement-wat-nu-2/",
-          "pubDate": "Fri, 27 Nov 2026 18:33:50 +0000",
-          "description": "Cursisten die ruim tweeduizend euro hebben betaald voor een lespakket bij rijschoolketen West-Friesland vrezen dat ze aan het kortste eind trekken. De rijopleider uit Wognum balanceert op het randje van faillissement. Wat kan je doen als je rijlessen hebt betaald, maar die niet meer krijgt? Eigenaar Yilgör Mavru runt rijscholen in Hoorn, Wognum, Schagen/Den Helder en Amsterdam. Hij liet in een recent bericht aan zijn personeel weten dat maandag alles op het spel staat tijdens een spoedbijeenkomst. Hij wijt de problemen onder meer aan \"hoog ziekteverzuim\" en eist \"volledige betrokkenheid\" om het bedrijf te redden. NH kreeg na meerdere verzoeken enkel een out-of-office bericht als antwoord. Ho",
-          "categories": [
-            "Kunst & cultuur",
-            "Verkeer & wonen"
-          ]
-        },
-        {
-          "title": "‘Nieuwe’ burgemeester voor Koggenland huppelt de raadszaal in",
-          "link": "https://www.streekomroepwestfriesland.nl/nieuwe-burgemeester-voor-koggenland-huppelt-de-raadszaal-in/",
-          "pubDate": "Fri, 27 Nov 2026 18:16:03 +0000",
-          "description": "Waarnemend burgemeester Pieter van Maaren werd deze week in Koggenland voorgedragen voor de rol van kroonbenoemde burgemeester van de gemeente. Dit is meteen de seizoensfinale van de serie ‘Een Nieuwe Burgemeester voor Koggenland’ die voor de zomer bij Streekomroep West-Friesland te zien was. In de nieuwste aflevering van de serie is te zien hoe de laatste stappen van het proces eruit zien. Verder is er een eerste reactie van burgemeester Van Maaren, die huppelend de raadszaal binnenkwam na de bekendmaking. Bij afwezigheid van vaste presentatrice Monique Dekker was het André de Reus die naast presentator Sander Huisman getuige was van de ontknoping van de zoektocht. Bekijk de hele serie teru",
-          "categories": [
-            "Politiek"
-          ]
-        },
-        {
-          "title": "Ondanks kritiek vieren Medemblikkers feest met zwart geschminkte Pieten",
-          "link": "https://www.streekomroepwestfriesland.nl/ondanks-kritiek-vieren-medemblikkers-feest-met-zwart-geschminkte-pieten/",
-          "pubDate": "Fri, 27 Nov 2026 17:00:00 +0000",
-          "description": "Een sinterklaasfeest van een Medemblikse stichting wordt ook dit jaar weer gevierd met zwart geschminkte Pieten. De Sint en zijn gevolg gaan ook pepernoten uitdelen in het centrum. De gemeente staat dat toe. \"Wie in 2026 nog willens en wetens zijn gezicht zwart verft, is bewust een racist\", reageert de West-Friese anti-discriminatie stichting We Promise. Het sinterklaasfeest wordt georganiseerd door 'Marly's & Macy's Bieb'. Een stichting die zich in Medemblik met een weggeefkast en 'ruilbieb' inzet voor mensen met een kleine beurs. Dit weekend viert de stichting Sinterklaas, mét zo'n vijftig zwart geschminkte pieten. Op zaterdagmiddag maken ze ook een ronde door het centrum van Medemblik. 'T",
           "categories": [
             "Kunst & cultuur"
           ]
