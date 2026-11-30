@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-29T16:12:21.671Z",
+  "updated": "2026-11-30T01:17:44.082Z",
   "failedSources": [
     {
       "id": "hoornactueel",
       "label": "HoornActueel",
-      "error": "HTTP 403"
+      "error": "fetch failed"
     },
     {
       "id": "onswestfriesland",
@@ -17,6 +17,25 @@
       "id": "hoornnieuws",
       "label": "Hoornnieuws",
       "items": [
+        {
+          "title": "Sportweekend Hoorn: Westfriezen DA2 wint ruim, rugbyers verliezen uit",
+          "link": "https://hoornnieuws.nl/2026/11/29/de-zouaven-winnen-in-grootebroek-met-4-2-van-flevo/",
+          "pubDate": "Sun, 29 Nov 2026 20:19:32 +0000",
+          "description": "De handbalsters van Westfriezen DA2 boekten zondag 29 november een ruime uitzege: bij SSD DA2 werd het 12–23. Ook DB1 won zondag, terwijl de rugbyers van RC West-Friesland in Nieuwegein met 17–7 verloren. Een overzicht van bevestigde resultaten uit het weekend van 28 en 29 november. Handbal: twee zondagse uitzeges voor Westfriezen-jeugd Westfriezen DA2 hield bij SSD DA2 elf doelpunten over. DB1 won op dezelfde zondag met 18–20 bij KRAS/Volendam DB1. Een dag eerder versloeg DB3 Graftdijk DB1 met 21–29 en speelde DC2 bij Graftdijk DC1 met 17–17 gelijk. Bij de senioren liep het anders. DS1 verloor zaterdag 28 november met 32–18 bij KRAS/Volendam DS2. DS2 kwam zondag bij Victoria O DS2 net tekor",
+          "categories": [
+            "Hoorn",
+            "Sport"
+          ]
+        },
+        {
+          "title": "Hoorn bespreekt dinsdag twee mogelijke plekken voor opvang en woonruimte",
+          "link": "https://hoornnieuws.nl/2026/11/29/hoorn-bespreekt-dinsdag-twee-mogelijke-plekken-voor-opvang-en-woonruimte/",
+          "pubDate": "Sun, 29 Nov 2026 19:56:22 +0000",
+          "description": "De Hoornse raadscommissie bespreekt dinsdag 1 december twee mogelijke locaties voor tijdelijke opvang en woonruimte. Het gaat om het voormalige rugbyveld aan de Blauwe Berg en een terrein bij de Middelweg en Venneweg. De vergadering begint om 18.00 uur in het stadhuis aan de Nieuwe Steen 1. Volgens het locatieonderzoek zijn beide plekken geschikt. Het advies is om de terreinen beperkt te bebouwen en er verschillende groepen te huisvesten. Het gaat bijvoorbeeld om asielzoekers, mensen die snel woonruimte nodig hebben, studenten en starters. Het college wil daarnaast twee andere plekken verder onderzoeken. Dat zijn een stuk grond naast hotel Van der Valk en het leegstaande gebouw van Vonk bij ",
+          "categories": [
+            "Uncategorized"
+          ]
+        },
         {
           "title": "Kerstmarkten in Noord-Holland 2026: van winterfair in De Noord tot kerstkramen op Texel",
           "link": "https://hoornnieuws.nl/2026/11/26/kerstmarkten-in-noord-holland-2026-van-winterfair-in-de-noord-tot-kerstkramen-op-texel/",
@@ -93,24 +112,6 @@
           "categories": [
             "Nieuws"
           ]
-        },
-        {
-          "title": "Sportweekend Hoorn: Westfriezen wint met 2–0 bij VV Egmond",
-          "link": "https://hoornnieuws.nl/2026/11/15/sportweekend-hoorn-14-15-november-2026/",
-          "pubDate": "Sun, 15 Nov 2026 21:02:17 +0000",
-          "description": "Westfriezen nam zondag 15 november drie punten mee uit Egmond-Binnen. De ploeg uit Zwaag won in de tweede klasse A met 2–0 van VV Egmond en hield op Sportpark De Lange Plas het doel schoon. Uitslagen bij VV Egmond . Ook Westfriezen Vrouwen 2 boekte een overwinning. Op Sportpark ’t Krijt won de ploeg met 3–1 van Dirkshorn Vrouwen 1. Uitslagen bij VV Dirkshorn . Voor Rugbyclub West-Friesland 1 staat op zondag 29 november een uitwedstrijd tegen RC Nieuwegein 1 op het programma. De aftrap is om 13.00 uur op Sportpark Galecop. Competitieprogramma Rugby Nederland . Beeld: AI-illustratie voor Sportweekend Hoorn. Always Forward en VV Bergen delen de punten Always Forward speelde zondag 15 november i",
-          "categories": [
-            "Sport"
-          ]
-        },
-        {
-          "title": "Rioolwerk aan Appelhaven start maandag, verkeer via Korenmarkt",
-          "link": "https://hoornnieuws.nl/2026/11/14/appelhaven-rioolwerk-omleiding-korenmarkt/",
-          "pubDate": "Sat, 14 Nov 2026 15:11:09 +0000",
-          "description": "HOORN – Aan de Appelhaven begint maandag 16 november rioolwerk ter hoogte van nummer 26. Dat gedeelte van de straat is volgens de gemeente tot en met vrijdag 11 december afgesloten. Verkeer wordt omgeleid via de Korenmarkt. Daarna volgt werk aan de kruising bij de Wijdebrugsteeg, van maandag 14 tot en met woensdag 23 december. Tijdens die tweede fase is de omleiding via de Roode Steen. De gemeente houdt de planning bij op haar verkeerspagina. Bron en praktische informatie Archieffoto van de Hoornse haven. Gouwenaar / Wikimedia Commons , CC0.",
-          "categories": [
-            "Lokaal Nieuws"
-          ]
         }
       ]
     },
@@ -118,6 +119,27 @@
       "id": "hoornsdagblad",
       "label": "Hoornsdagblad",
       "items": [
+        {
+          "title": "HV Hoorn boekt terechte zege op ZVV Eindhoven",
+          "link": "https://www.hoornsdagblad.nl/hv-hoorn/hv-hoorn-boekt-terechte-zege-op-zvv-eindhoven",
+          "pubDate": "Sun, 29 Nov 2026 19:30:29 +0100",
+          "description": "EINDHOVEN - Ondanks dat de stand in de Eredivisie Futsal een vertekend beeld geeft is HV Hoorn opgeklommen naar de tweede plaats. Men deed na een terechte zege op ZVV Eindhoven: 1-5.De ploeg van trainer/coach Khalid lbaz kwam in de lichtstad na vijf minuten weliswaar op achterstand door een treffer [...]",
+          "categories": []
+        },
+        {
+          "title": "Clasie redt punt voor matig AZ bij PEC Zwolle",
+          "link": "https://www.hoornsdagblad.nl/sport/clasie-redt-punt-voor-matig-az-bij-pec-zwolle",
+          "pubDate": "Sun, 29 Nov 2026 18:43:58 +0100",
+          "description": "ZWOLLE – AZ is na de Europese uitzege op Sparta Praag (2-4) in de Eredivisie blijven steken op een 1-1 gelijkspel bij PEC Zwolle. De Alkmaarders speelden een moeizame wedstrijd en kwamen vlak voor rust op achterstand. Aanvoerder Jordy Clasie zorgde tien minuten voor tijd voor de gelijkmaker.Van [...]",
+          "categories": []
+        },
+        {
+          "title": "Fjoertoer Egmond neemt duizenden wandelaars mee op spectaculaire wereldreis",
+          "link": "https://www.hoornsdagblad.nl/sport/fjoertoer-egmond-neemt-duizenden-wandelaars-mee-op-spectaculaire-wereldreis",
+          "pubDate": "Sun, 29 Nov 2026 12:33:06 +0100",
+          "description": "De Egmonden en Heiloo vormden vrijdag 27 en zaterdag 28 november het decor voor een bijzondere wereldreis tijdens de 12e editie van de Fjoertoer Egmond. Ruim 15.500 wandelaars genoten tijdens het populaire avondwandelevenement van spectaculaire licht- en vuurkunstwerken en verrassend straattheater. [...]",
+          "categories": []
+        },
         {
           "title": "Hollandia laat kansen liggen en verliest van Excelsior '31",
           "link": "https://www.hoornsdagblad.nl/sport/hollandia-laat-kansen-liggen-en-verliest-van-excelsior-31",
@@ -236,27 +258,6 @@
           "pubDate": "Thu, 26 Nov 2026 17:37:37 +0100",
           "description": "Veel mensen liggen 's avonds langer wakker dan ze zouden willen. De oorzaak zit vaak niet in de nacht zelf, maar in de uren ervoor. Wie tot laat doorwerkt of op de bank nog even door zijn telefoon scrolt, kruipt met een vol hoofd onder de dekens. Met een paar vaste gewoontes kun je daar al veel aan [...]",
           "categories": []
-        },
-        {
-          "title": "Indische Kerstpulan brengt warmte en gezelligheid naar Bovenkarspel",
-          "link": "https://www.hoornsdagblad.nl/uitgaan/indische-kerstpulan-brengt-warmte-en-gezelligheid-naar-bovenkarspel",
-          "pubDate": "Thu, 26 Nov 2026 12:11:51 +0100",
-          "description": "BOVENKARSPEL – Terwijl de winterdagen steeds korter en kouder worden, kunnen liefhebbers van de Indische cultuur zich verheugen op een warme en gezellige middag in Bovenkarspel. Op zondag 6 december staat Sociaal-Cultureel Centrum 't Stadsplein, beter bekend als Het Postkantoor, in het teken van de [...]",
-          "categories": []
-        },
-        {
-          "title": "Gezond tandvlees: een stevige basis voor uw tanden én implantaten",
-          "link": "https://www.hoornsdagblad.nl/zorg-en-gezondheid/gezond-tandvlees-een-stevige-basis-voor-uw-tanden-en-implantaten",
-          "pubDate": "Thu, 26 Nov 2026 09:29:49 +0100",
-          "description": "Gezond tandvlees fungeert als een sterke barrière tegen schadelijke bacteriën in de mond. Wanneer u uw mondhygiëne verwaarloost, kunnen de gevolgen verder gaan dan alleen een vervelend gevoel in uw mond. Ontstoken tandvlees merkt u niet altijd Tandvleesontsteking begint vaak ongemerkt. Bloedend [...]",
-          "categories": []
-        },
-        {
-          "title": "December bij MAK Blokweer: kerstmarkt, winteractiviteiten en samen aan tafel",
-          "link": "https://www.hoornsdagblad.nl/regio/december-bij-mak-blokweer-kerstmarkt-winteractiviteiten-en-samen-aan-tafel",
-          "pubDate": "Thu, 26 Nov 2026 09:07:30 +0100",
-          "description": "BLOKKER – Bij MAK Blokweer staat de decembermaand in het teken van gezelligheid, creativiteit, natuur en ontmoeting. Van pepernoten bakken en kaarsen maken tot de allereerste MAK Kerstmarkt en een bijzonder kerstdiner op kerstavond. Voor jong en oud is er van alles te beleven. Eerste editie MAK [...]",
-          "categories": []
         }
       ]
     },
@@ -264,6 +265,20 @@
       "id": "hoornsdagblad-sport",
       "label": "Hoornsdagblad",
       "items": [
+        {
+          "title": "Clasie redt punt voor matig AZ bij PEC Zwolle",
+          "link": "https://www.hoornsdagblad.nl/sport/clasie-redt-punt-voor-matig-az-bij-pec-zwolle",
+          "pubDate": "Sun, 29 Nov 2026 18:43:58 +0100",
+          "description": "ZWOLLE – AZ is na de Europese uitzege op Sparta Praag (2-4) in de Eredivisie blijven steken op een 1-1 gelijkspel bij PEC Zwolle. De Alkmaarders speelden een moeizame wedstrijd en kwamen vlak voor rust op achterstand. Aanvoerder Jordy Clasie zorgde tien minuten voor tijd voor de gelijkmaker.Van [...]",
+          "categories": []
+        },
+        {
+          "title": "Fjoertoer Egmond neemt duizenden wandelaars mee op spectaculaire wereldreis",
+          "link": "https://www.hoornsdagblad.nl/sport/fjoertoer-egmond-neemt-duizenden-wandelaars-mee-op-spectaculaire-wereldreis",
+          "pubDate": "Sun, 29 Nov 2026 12:33:06 +0100",
+          "description": "De Egmonden en Heiloo vormden vrijdag 27 en zaterdag 28 november het decor voor een bijzondere wereldreis tijdens de 12e editie van de Fjoertoer Egmond. Ruim 15.500 wandelaars genoten tijdens het populaire avondwandelevenement van spectaculaire licht- en vuurkunstwerken en verrassend straattheater. [...]",
+          "categories": []
+        },
         {
           "title": "Hollandia laat kansen liggen en verliest van Excelsior '31",
           "link": "https://www.hoornsdagblad.nl/sport/hollandia-laat-kansen-liggen-en-verliest-van-excelsior-31",
@@ -388,20 +403,6 @@
           "link": "https://www.hoornsdagblad.nl/sport/heel-noord-holland-gaat-weer-schaatsen",
           "pubDate": "Thu, 12 Nov 2026 11:24:05 +0100",
           "description": "NOORD-HOLLAND - In november en december kunnen jong en oud weer terecht voor verschillende leuke schaatsactiviteiten op de vier kunstijsbanen van Noord-Holland. Daarnaast zullen de Topdivisies Mannen en Vrouwen voor de derde keer op rij de bekende 4-daagse marathon gaan schaatsen, van 10 tot en met [...]",
-          "categories": []
-        },
-        {
-          "title": "Provincie sponsort ook in 2027 verschillende sportevenementen",
-          "link": "https://www.hoornsdagblad.nl/sport/provincie-sponsort-ook-in-2027-verschillende-sportevenementen",
-          "pubDate": "Wed, 11 Nov 2026 13:47:37 +0100",
-          "description": "NOORD-HOLLAND - Na het succes in 2026, stelt de provincie Noord-Holland ook in 2027 weer 100.000 euro sponsorgeld beschikbaar voor nationale kampioenschappen en internationale topsporttoernooien. Hiermee kunnen niet alleen grote topsportevenementen in aanmerking komen, ook kleinere en minder [...]",
-          "categories": []
-        },
-        {
-          "title": "Verdiende overwinning voor Westfriezen",
-          "link": "https://www.hoornsdagblad.nl/sport/verdiende-overwinning-voor-westfriezen",
-          "pubDate": "Mon, 09 Nov 2026 18:43:24 +0100",
-          "description": "ZWAAG - Westfriezen blijft bovenin meedraaien in de Tweede Klasse A. Zondag wist de ploeg van trainer Stephan Kaaij op 't Krijt een verdiende overwinning te behalen op FC Abcoude: 2-1.De thuisploeg begon voortvarend en wist al in de 11e minuut de score te openen middels een fraaie treffer van [...]",
           "categories": []
         }
       ]
