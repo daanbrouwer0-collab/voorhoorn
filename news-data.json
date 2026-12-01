@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-30T20:11:08.740Z",
+  "updated": "2026-12-01T11:45:15.293Z",
   "failedSources": [
     {
       "id": "hoornactueel",
       "label": "HoornActueel",
-      "error": "HTTP 403"
+      "error": "The operation was aborted due to timeout"
     },
     {
       "id": "onswestfriesland",
@@ -120,6 +120,34 @@
       "label": "Hoornsdagblad",
       "items": [
         {
+          "title": "'De artsen noemen Du&acirc; een wonderbaby'",
+          "link": "https://www.hoornsdagblad.nl/goededoelen/de-artsen-noemen-dua-een-wonderbaby",
+          "pubDate": "Tue, 01 Dec 2026 11:38:56 +0100",
+          "description": "Boven Leiden licht de donkere lucht op door het vuurwerk. Vanaf het dak van het ziekenhuis kijken Mehtap en Hasret uit over de stad. Hun gedachten zijn bij hun zes weken oude dochter Du&acirc;, een paar verdiepingen onder hen op de intensive care. Ze is net geopereerd aan haar hart.\"Normaal vieren we [...]",
+          "categories": []
+        },
+        {
+          "title": "Stookkosten omlaag in Hoorn: verwarming optimaliseren in vijf stappen",
+          "link": "https://www.hoornsdagblad.nl/algemeen/stookkosten-omlaag-in-hoorn-verwarming-optimaliseren-in-vijf-stappen",
+          "pubDate": "Tue, 01 Dec 2026 11:21:29 +0100",
+          "description": "Je verwarming optimaliseren hoeft geen grote verbouwing of kostbare investering te zijn. Met een lagere aanvoertemperatuur, goed ingeregelde radiatoren en slimme thermostaatknoppen kun je het gasverbruik verminderen en tegelijkertijd het wooncomfort verbeteren. Ook voor huishoudens in Hoorn die [...]",
+          "categories": []
+        },
+        {
+          "title": "Hybride warmtepomp verplicht vanaf 2029: in Noord-Holland 18.300 cv-ketels aan vervanging toe",
+          "link": "https://www.hoornsdagblad.nl/wonen/hybride-warmtepomp-verplicht-vanaf-2029-in-noord-holland-18300-cv-ketels-aan-vervanging-toe",
+          "pubDate": "Tue, 01 Dec 2026 09:47:01 +0100",
+          "description": "Denk je erover om je cv-ketel te vervangen? Houd er dan rekening mee dat je vanaf 2029 moet overstappen op een (hybride) warmtepomp. Naar verwachting maken dat jaar ruim achttienduizend Noord-Hollandse huishoudens de overstap naar dit duurzame alternatief, dat al snel duizenden euro's duurder is [...]",
+          "categories": []
+        },
+        {
+          "title": "Het Westfries Museum organiseert de lezing 'Wat doen die os en ezel daar?'",
+          "link": "https://www.hoornsdagblad.nl/regio/het-westfries-museum-organiseert-de-lezing-wat-doen-die-os-en-ezel-daar",
+          "pubDate": "Tue, 01 Dec 2026 08:49:07 +0100",
+          "description": "HOORN - Het Westfries Museum organiseert op dinsdagavond 8 december een lezing over de herkomst en symboliek van het kerstverhaal. Spreker Wout Oosterkamp neemt de bezoekers mee langs de verschillende onderdelen van het bekende kerstverhaal. Want waar komen de os en de ezel vandaan? En wat is [...]",
+          "categories": []
+        },
+        {
           "title": "Pokerkalender van de maand december bij ONK Poker",
           "link": "https://www.hoornsdagblad.nl/regio/pokerkalender-van-de-maand-december-bij-onk-poker",
           "pubDate": "Mon, 30 Nov 2026 19:00:00 +0100",
@@ -166,6 +194,13 @@
           "link": "https://www.hoornsdagblad.nl/regio/night-at-the-museum-bij-oorlogsmuseum-medemblik",
           "pubDate": "Mon, 30 Nov 2026 09:05:09 +0100",
           "description": "MEDEMBLIK - Oorlogsmuseum Medemblik Komt tot leven! Beleef het museum op een compleet andere manier dan je gewend bent. Zodra de avond valt, verandert het museum in een sfeervolle kerstwereld uit de jaren '40. Hoe vierden burgers en militairen kerst in oorlogstijd? Ontdek het op zaterdag 19 [...]",
+          "categories": []
+        },
+        {
+          "title": "Wil je verkering met me?",
+          "link": "https://www.hoornsdagblad.nl/zorg-en-gezondheid/wil-je-verkering-met-me",
+          "pubDate": "Mon, 30 Nov 2026 06:33:57 +0100",
+          "description": "Vroeger, toen alles beter was, had je na één eenvoudige vraag verkering. Afhankelijk van je leeftijd zei je alleen 'hoi' en 'doei', hield je handjes vast, gaf je elkaar een kus of werd het langzaam iets meer. Veel ingewikkelder hoefde het niet te zijn. Nu zijn we volwassen. We noemen het geen [...]",
           "categories": []
         },
         {
@@ -222,41 +257,6 @@
           "link": "https://www.hoornsdagblad.nl/regio/hoorn-tien-dagen-zonder-trein-naar-zaandam-dit-moet-je-weten",
           "pubDate": "Sat, 28 Nov 2026 10:00:57 +0100",
           "description": "HOORN - Wie vanuit Hoorn met de trein wil, moet de komende weken flink puzzelen. Dit weekend rijden er geen treinen tussen Hoorn en Enkhuizen en is de spoorwegovergang Liornestraat dicht. Vanaf maandag 30 november ligt bovendien het spoor richting Zaandam ruim een week stil.Dit weekend: overgang [...]",
-          "categories": []
-        },
-        {
-          "title": "Waterkoud weekend met kans op gladheid, december begint zachter",
-          "link": "https://www.hoornsdagblad.nl/regio/waterkoud-weekend-met-kans-op-gladheid-december-begint-zachter",
-          "pubDate": "Sat, 28 Nov 2026 06:58:04 +0100",
-          "description": "NEDERLAND – Na een week met vorst blijft het dit weekend waterkoud. Op zaterdag ligt de temperatuur nog lange tijd onder het vriespunt. In de nacht naar zondag kan regen plaatselijk voor gladheid zorgen. Begin december loopt de temperatuur enkele graden op. Vanaf woensdag wordt het ook [...]",
-          "categories": []
-        },
-        {
-          "title": "Auto aangetroffen in sloot langs Vredemakersweg in Berkhout; politie zoekt bestuurder",
-          "link": "https://www.hoornsdagblad.nl/112-hoorn/auto-aangetroffen-in-sloot-langs-vredemakersweg-in-berkhout-politie-zoekt-bestuurder",
-          "pubDate": "Sat, 28 Nov 2026 01:48:09 +0100",
-          "description": "​BERKHOUT - Langs de Vredemakersweg in Berkhout is in de nacht van vrijdag op zaterdag omstreeks 01.10 uur een personenauto in een sloot aangetroffen. Het ongeval is mogelijk ontstaan door gladheid.​Een passerende automobilist zag het voertuig in het water liggen en waarschuwde direct de [...]",
-          "categories": []
-        },
-        {
-          "title": "Persoonlijk slaapadvies op maat bij slaapkenner Theo Bot",
-          "link": "https://www.hoornsdagblad.nl/wonen/persoonlijk-slaapadvies-op-maat-bij-slaapkenner-theo-bot",
-          "pubDate": "Fri, 27 Nov 2026 19:33:05 +0100",
-          "description": "Geen mens slaapt hetzelfde, en dus geeft geen enkel bed hetzelfde resultaat. Bij Slaapkenner Theo Bot te Zwaag, nemen we de tijd om echt naar je te luisteren. En je van een persoonlijk slaapadvies te voorzien, voor de perfecte nachtrust. Zo kom je niet alleen met een goed gevoel de winkel uit, [...]",
-          "categories": []
-        },
-        {
-          "title": "Eerste warmtegidsen in Hoorn uitgereikt",
-          "link": "https://www.hoornsdagblad.nl/gemeente/eerste-warmtegidsen-in-hoorn-uitgereikt",
-          "pubDate": "Fri, 27 Nov 2026 19:33:04 +0100",
-          "description": "HOORN - De gemeente Hoorn heeft een warmteplan opgesteld en vertaald naar een praktische gids voor de bewoners van de Streektuinen. Het is het eerste warmteplan in Hoorn.Op vrijdagmiddag 27 november ontvingen uitgenodigde buurtbewoners hun warmtegids tijdens een feestelijke uitreiking in [...]",
-          "categories": []
-        },
-        {
-          "title": "Wanneer kan je een photobooth inzetten op je bruiloft?",
-          "link": "https://www.hoornsdagblad.nl/algemeen/wanneer-kan-je-een-photobooth-inzetten-op-je-bruiloft",
-          "pubDate": "Fri, 27 Nov 2026 19:06:26 +0100",
-          "description": "Ga je trouwen? Gefeliciteerd! Een photobooth op je bruiloft is inmiddels een onmiskenbaar onderdeel op bruiloften. Je bruiloft is een enorm lange dag, met verschillende geschikte momenten. Dus wanneer kan je een fotobooth het best inzetten? In dit artikel lopen we de hele dag door: van vóór de [...]",
           "categories": []
         }
       ]
@@ -411,6 +411,33 @@
       "id": "rodi",
       "label": "Rodi Hoorn",
       "items": [
+        {
+          "title": "Hart van Hoorn stelt vragen over minder parkeerplaatsen in Kersenboogerd",
+          "link": "https://www.rodi.nl/hoorn/politiek/514138/hart-van-hoorn-stelt-vragen-over-minder-parkeerplaatsen-in-kersenboogerd",
+          "pubDate": "Tue, 01 Dec 2026 11:59:32 Z",
+          "description": "HOORN - Hart van Hoorn maakt zich zorgen over het aantal parkeerplaatsen in de toekomstige inrichting van een deel van de Kersenboogerd. In een voorlopig ontwerp van de openbare ruimte staan 355 parkeerplaatsen ingetekend, tegenover 465 in de huidige situatie. De fractie heeft hierover schriftelijke vragen gesteld aan het college.",
+          "categories": [
+            "Politiek"
+          ]
+        },
+        {
+          "title": "Soli Deo Gloria houdt 29e kerstmarkt in Oosterkerk Hoorn",
+          "link": "https://www.rodi.nl/hoorn/uit/514084/soli-deo-gloria-houdt-29e-kerstmarkt-in-oosterkerk-hoorn",
+          "pubDate": "Tue, 01 Dec 2026 09:30:00 Z",
+          "description": "HOORN - Oratoriumvereniging Soli Deo Gloria organiseert zaterdag 12 december de jaarlijkse kerstmarkt in de Oosterkerk aan het Grote Oost 58 in Hoorn. De markt duurt van 10.30 tot 15.00 uur en de toegang is gratis.",
+          "categories": [
+            "Uit"
+          ]
+        },
+        {
+          "title": "Lions en Voedselbank West-Friesland starten grote december-inzameling van DE-punten",
+          "link": "https://www.rodi.nl/hoorn/nieuws/513609/lions-en-voedselbank-west-friesland-starten-grote-december-inzameling-van-de-punten",
+          "pubDate": "Tue, 01 Dec 2026 08:00:00 Z",
+          "description": "WESTFRIESLAND - De Lionsclubs en Voedselbank West-Friesland slaan vanaf 1 december tot aan Kerst opnieuw de handen ineen voor de jaarlijkse Douwe Egberts-waardepuntenactie. Inwoners van de regio worden opgeroepen om hun opgespaarde DE-punten te doneren. Douwe Egberts verzilvert de ingezamelde punten vervolgens in pakken Aroma Rood-koffie, die rechtstreeks via de voedselbank worden uitgedeeld aan gezinnen die dit goed kunnen gebruiken.",
+          "categories": [
+            "Nieuws"
+          ]
+        },
         {
           "title": "Hoorn Lokaal en Hart van Hoorn stellen vragen over volle Bigbelly’s",
           "link": "https://www.rodi.nl/hoorn/politiek/514080/hoorn-lokaal-en-hart-van-hoorn-stellen-vragen-over-volle-bigbellys",
@@ -608,33 +635,6 @@
           "categories": [
             "Gemeentenieuws"
           ]
-        },
-        {
-          "title": "Arriva krijgt Noord-Hollandse buslijnen in handen: meer ritten en volledig elektrisch",
-          "link": "https://www.rodi.nl/hoorn/nieuws/513603/arriva-krijgt-noord-hollandse-buslijnen-in-handen-meer-ritten-en-volledig-elektrisch",
-          "pubDate": "Wed, 25 Nov 2026 11:33:00 Z",
-          "description": "HAARLEM - Arriva wordt vanaf 16 juli 2028 de nieuwe busvervoerder in het noorden en westen van Noord-Holland. De provincie heeft het bedrijf de concessie gegund. Reizigers kunnen na een overgangsperiode rekenen op een uitgebreidere dienstregeling, betere aansluitingen en ruimere reistijden. Bovendien belooft Arriva vanaf de eerste dag uitsluitend elektrische bussen in te zetten.",
-          "categories": [
-            "Nieuws"
-          ]
-        },
-        {
-          "title": "Mannen uit Hoornse politiek spreken zich uit tegen vrouwengeweld",
-          "link": "https://www.rodi.nl/hoorn/gemeentenieuws/513598/mannen-uit-hoornse-politiek-spreken-zich-uit-tegen-vrouwengeweld",
-          "pubDate": "Wed, 25 Nov 2026 11:13:40 Z",
-          "description": "HOORN - De mannelijke raads- en commissieleden van de gemeente Hoorn spreken zich uit tegen geweld tegen vrouwen en meisjes. Tijdens Orange the World 2026 ondertekenen ze de landelijke #Medestander-pledge, over politieke verschillen heen.",
-          "categories": [
-            "Gemeentenieuws"
-          ]
-        },
-        {
-          "title": "Geen duurdere treinkaartjes tot juni, daarna is prijs onzeker",
-          "link": "https://www.rodi.nl/hoorn/nieuws/513576/geen-duurdere-treinkaartjes-tot-juni-daarna-is-prijs-onzeker",
-          "pubDate": "Wed, 25 Nov 2026 09:40:31 Z",
-          "description": "REGIO - Reizigers die met de trein op pad gaan, hoeven voorlopig niet te vrezen voor duurdere kaartjes. De tarieven van treinkaartjes blijven in ieder geval tot en met mei volgend jaar ongewijzigd. Of die maatregel ook in de tweede helft van het jaar kan worden voortgezet, is nog onzeker. Daarvoor ontbreekt op dit moment voldoende budget.",
-          "categories": [
-            "Nieuws"
-          ]
         }
       ]
     },
@@ -643,8 +643,18 @@
       "label": "Streekomroep",
       "items": [
         {
-          "title": "Middelvingers en briefjes onder de ruitenwisser: personeel rijscholen bedreigd",
-          "link": "https://www.streekomroepwestfriesland.nl/middelvingers-en-briefjes-onder-de-ruitenwisser-personeel-rijscholen-bedreigd/",
+          "title": "Vader Mark maakt spelletjes-app voor kinderen",
+          "link": "https://www.streekomroepwestfriesland.nl/vader-mark-maakt-spelletjes-app-voor-kinderen/",
+          "pubDate": "Tue, 01 Dec 2026 10:29:05 +0000",
+          "description": "Mark Westerweel uit Hoogkarspel heeft een eigen spelletjes-app gemaakt voor zijn zoon. Westerweel zag op de huidige apps die zijn zoon speelden, continu gewelddadige en ongepaste reclames. Mede door zijn achtergrond in programmeren met behulp van kunstmatige intelligentie, heeft hij de app in een weekend gebouwd. De app Bazibo biedt kinderen dezelfde spelletjes die zij anders spelen, maar zonder verslavende componenten. De kleuren zijn neutraal en er geen zijn beloningsfuncties waardoor gebruikers dagelijks terug moeten komen. Daarnaast worden gegevens op het apparaat zelf opgeslagen, zodat die niet in handen komen van grote techbedrijven. \"Ik vind het belangrijk dat ouders weten wat kindere",
+          "categories": [
+            "Kunst & cultuur",
+            "Technologie & wetenschap"
+          ]
+        },
+        {
+          "title": "Geen salaris, maar wel middelvingers en bedreigingen: rijschoolpersoneel in het nauw",
+          "link": "https://www.streekomroepwestfriesland.nl/geen-salaris-maar-wel-middelvingers-en-bedreigingen-rijschoolpersoneel-in-het-nauw/",
           "pubDate": "Mon, 30 Nov 2026 17:00:00 +0000",
           "description": "De problemen voor de rijschoolketen van Rijschool West-Friesland worden groter en groter. De sleutels van bijna alle lesauto's zijn in beslag genomen, waardoor de meeste autorijlessen vervallen. Ondertussen wordt het aangeslagen personeel bedreigd door gedupeerde klanten en overwegen zij aangifte te doen tegen eigenaar Yilgör Mavru. De toekomst van het bedrijf is hoogst onzeker door grote financiële problemen . \"Het is op dit moment eigenlijk afwachten totdat wij failliet gaan\", schrijft een medewerker van verkeersschool Van Vugt aan een leerling. Bij de rijscholen werken in totaal zo'n 120 mensen en duizenden mensen hebben lespakketten afgenomen. Maandagochtend kwam een groot deel van het p",
           "categories": [
@@ -664,7 +674,7 @@
           "title": "45 kilo vuurwerk gevonden in woning Enkhuizen",
           "link": "https://www.streekomroepwestfriesland.nl/45-kilo-vuurwerk-gevonden-in-woning-enkhuizen/",
           "pubDate": "Mon, 30 Nov 2026 14:32:48 +0000",
-          "description": "Een 27-jarige man uit is Enkhuizen is op 28 november 2026 aangehouden voor het bezit van illegaal vuurwerk. De politie meldt dat er in de woning 45 kilo vuurwerk is gevonden. Waaronder zelfgemaakt vuurwerk. Een explosievenverkenner van de politie bezocht het huis om het vuurwerk te onderzoeken. Een speciaal bedrijf heeft het vuurwerk daarna afgevoerd. De recherche in Hoorn doet verder onderzoek. The post 45 kilo vuurwerk gevonden in woning Enkhuizen appeared first on Streekomroep West-Friesland .",
+          "description": "Een 27-jarige man uit Enkhuizen is op 28 november 2026 aangehouden voor het bezit van illegaal vuurwerk. De politie meldt dat er in de woning 45 kilo vuurwerk is gevonden. Waaronder zelfgemaakt vuurwerk. Een explosievenverkenner van de politie bezocht het huis om het vuurwerk te onderzoeken. Een speciaal bedrijf heeft het vuurwerk daarna afgevoerd. De recherche in Hoorn doet verder onderzoek. The post 45 kilo vuurwerk gevonden in woning Enkhuizen appeared first on Streekomroep West-Friesland .",
           "categories": [
             "112"
           ]
@@ -723,15 +733,6 @@
           "description": "Thom Meendering wordt de nieuwe fractievoorzitter van Hart voor Medemblik. Dat maakte de lokale partij vanmorgen bekend. Naast hem zal Rick Mensink de rol van vice-fractievoorzitter vervullen. De jonge Meendering volgt daarmee Tjeu Berlijn op, die eerder dit jaar bekend maakte de partij te verlaten om naar Rotterdam te verhuizen. “Het is geen makkelijke beslissing, maar wel een met een heel mooie reden: de liefde”, meldde hij begin oktober. Berlijn richtte in 2020, samen met Mark Hoogewerf en Hans Verschoor, Hart voor Medemblik op en behaalde afgelopen verkiezingen acht zetels. Hiermee werden zij de grootste partij in de gemeenteraad. Meendering is sinds de oprichting van de partij betrokken",
           "categories": [
             "Politiek"
-          ]
-        },
-        {
-          "title": "Gemeentes vragen aandacht voor geweld tegen vrouwen met campagne Orange the World",
-          "link": "https://www.streekomroepwestfriesland.nl/gemeentes-vragen-aandacht-voor-geweld-tegen-vrouwen-met-orange-the-world/",
-          "pubDate": "Sat, 28 Nov 2026 07:32:27 +0000",
-          "description": "West-Friese gemeentes doen tot en met 10 december mee aan de campagne Orange the World. Daarmee vragen zij aandacht voor het stoppen van geweld tegen vrouwen en meisjes. De boodschap van de campagne is: kijk niet weg, geweld is nooit normaal. Wereldwijd krijgt één op de drie vrouwen te maken met geweld. Dat gebeurt ook in Nederland en mogelijk in de eigen omgeving. Omdat geweld vaak achter gesloten deuren plaatsvindt, blijft het regelmatig buiten het zicht van anderen. De campagne wil mensen aansporen om erover te praten en elkaar te helpen. Vlag en oranje speldjes Burgemeesters hebben woensdag 25 november de speciale Orange the World-vlag gehesen bij het gemeentehuis. Ook dragen wethouders ",
-          "categories": [
-            "Kunst & cultuur"
           ]
         }
       ]
