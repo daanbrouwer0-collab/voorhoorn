@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-04T19:41:51.951Z",
+  "updated": "2026-12-05T04:16:53.560Z",
   "failedSources": [
     {
       "id": "hoornactueel",
       "label": "HoornActueel",
-      "error": "HTTP 403"
+      "error": "The operation was aborted due to timeout"
     },
     {
       "id": "onswestfriesland",
@@ -17,6 +17,52 @@
       "id": "hoornnieuws",
       "label": "Hoornnieuws",
       "items": [
+        {
+          "title": "Hoorn wil de meeste gemeentelijke belastingtarieven met 3,1 procent verhogen",
+          "link": "https://hoornnieuws.nl/2026/12/05/hoorn-raad-belastingverordeningen-2027-10-december-2026/",
+          "pubDate": "Sat, 05 Dec 2026 03:20:02 +0000",
+          "description": "HOORN – De gemeenteraad van Hoorn beslist donderdag 10 december over de gemeentelijke belastingtarieven voor 2027. Volgens het voorstel gaan de meeste tarieven met 3,1 procent omhoog. De gemeente sluit daarmee aan bij de prijsontwikkeling die het Centraal Planbureau raamt. De riool- en waterzorgheffing zou met 2,8 procent stijgen, volgens de afspraken in het gemeentelijk rioleringsplan. In de raadsstukken staan ook de voorstellen voor onder meer de onroerendezaakbelasting, het havengeld, de toeristenbelasting en het betaald parkeren. Voor de afvalstoffenheffing ligt er een apart voorstel. Die staat dus los van de voorgestelde verhoging van de meeste tarieven. De vergadering begint volgens de",
+          "categories": [
+            "Gemeentenieuws",
+            "Hoorn"
+          ]
+        },
+        {
+          "title": "Wat doen de os en de ezel in de kerststal? Lezing in Hoorn zoekt het uit",
+          "link": "https://hoornnieuws.nl/2026/12/05/lezing-kersttradities-westfries-museum-hoorn-8-december-2026/",
+          "pubDate": "Sat, 05 Dec 2026 01:05:03 +0000",
+          "description": "HOORN – In het Statenlogement gaat het dinsdag 8 december over twee bekende figuren uit de kerststal. Spreker Wout Oosterkamp onderzoekt tijdens een lezing van het Westfries Museum hoe de os en de ezel hun plek kregen naast de kribbe. Hij neemt ook andere onderdelen van het kerstverhaal onder de loep. Oosterkamp vertelt welke elementen in de Bijbel terug te vinden zijn en welke in de loop der eeuwen aan het verhaal zijn toegevoegd. Daarmee gaat de avond ook over hoe mensen het verhaal zijn gaan uitbeelden en doorvertellen. De lezing is in de Schepenenkamer van het Statenlogement, aan de Nieuwstraat 23. De deuren gaan om 19.30 uur open, de lezing duurt van 20.00 tot 21.15 uur. Leden van Bibli",
+          "categories": [
+            "Cultuur"
+          ]
+        },
+        {
+          "title": "Cinema Oostereiland haalt drie Bergman-films terug naar het grote doek",
+          "link": "https://hoornnieuws.nl/2026/12/04/persona-ingmar-bergman-cinema-oostereiland-hoorn-december-2026/",
+          "pubDate": "Fri, 04 Dec 2026 23:15:02 +0000",
+          "description": "HOORN – Cinema Oostereiland begint zondag 13 december aan een reeks oude films van de Zweedse regisseur Ingmar Bergman. De eerste vertoning is om 11.00 uur. Bezoekers krijgen dan een inleiding bij Persona , een zwart-witfilm uit 1966 met Liv Ullmann en Bibi Andersson. In Persona houdt een actrice plotseling op met spreken. Ze trekt zich terug in een huis aan zee, waar ze wordt verzorgd door een verpleegkundige. In de afzondering komen de twee vrouwen steeds dichter bij elkaar en vervaagt het onderscheid tussen hen. Het filmhuis vertoont daarnaast Wild Strawberries , over een oudere professor die terugkijkt op zijn leven, en Scenes from a Marriage , over een huwelijk dat uit elkaar valt. Voor",
+          "categories": [
+            "Cultuur"
+          ]
+        },
+        {
+          "title": "Filmclub in Hoorn kijkt samen naar The Debut",
+          "link": "https://hoornnieuws.nl/2026/12/04/filmclub-the-debut-cinema-oostereiland-hoorn-9-december-2026/",
+          "pubDate": "Fri, 04 Dec 2026 21:15:03 +0000",
+          "description": "HOORN – Bij Cinema Oostereiland kun je op woensdag 9 december samen naar The Debut kijken en er daarna over doorpraten. De vertoning begint om 10.00 uur in zaal 1. Marie van der Gaag leidt de film in en begeleidt na de aftiteling het gesprek met bezoekers. In de muzikale komedie van Jesse Eisenberg speelt Julianne Moore een huisvrouw die een rol krijgt bij een amateurgezelschap. Op het toneel ontdekt ze hoe ver ze wil gaan voor die rol. Ze krijgt het aan de stok met de regisseur van het stuk, gespeeld door Paul Giamatti. Ook Halle Bailey speelt mee. De vertoning is onderdeel van de maandelijkse Filmclub van het Hoornse filmhuis. De Engelstalige film duurt volgens de bioscoop 106 minuten. Cin",
+          "categories": [
+            "Cultuur"
+          ]
+        },
+        {
+          "title": "Waarom stond Wadway bekend als republiek? Het Westfries Archief zoekt het uit",
+          "link": "https://hoornnieuws.nl/2026/12/04/lezing-historie-wadway-mark-raat-westfries-archief-hoorn-10-december-2026/",
+          "pubDate": "Fri, 04 Dec 2026 21:10:03 +0000",
+          "description": "Het Westfries Archief in Hoorn houdt donderdag 10 december een lezing over de geschiedenis van Wadway. Historicus Mark Raat vertelt waarom het dorp bekend kwam te staan als ‘republiek’ en wat er gebeurde toen Wadway van 1795 tot 1803 een eigen stede was. Ook het dorpswapen komt aan bod. De lezing gaat verder over waar de grenzen van Wadway vroeger lagen en hoe die zich verhouden tot de grenzen van nu. Deze zomer erkende Medemblik een deel van Wadway als officiële kern. Daar hoort ook een eigen kombord bij. De lezing is van 15.00 tot 16.00 uur in het Westfries Archief aan de Blauwe Berg 5C. De toegang is gratis. Het archief vraagt bezoekers zich aan te melden. Dat kan via de agenda van het We",
+          "categories": [
+            "Cultuur"
+          ]
+        },
         {
           "title": "Drie bibliotheken in Hoorn lezen woensdag voor aan jonge kinderen",
           "link": "https://hoornnieuws.nl/2026/12/04/voorleeskwartiertje-drie-bibliotheken-hoorn-9-december-2026/",
@@ -61,51 +107,6 @@
           "categories": [
             "Cultuur"
           ]
-        },
-        {
-          "title": "Hoornse raad beslist donderdag over verlichting langs route naar stadsstrand",
-          "link": "https://hoornnieuws.nl/2026/12/04/hoorn-verlichting-badhuisweg-stadsstrand-koepelkerk-10-december-2026/",
-          "pubDate": "Fri, 04 Dec 2026 15:10:02 +0000",
-          "description": "De Hoornse gemeenteraad beslist donderdag 10 december over verlichting langs de route naar het stadsstrand. Het college wil lichten plaatsen langs de fiets- en wandelroute aan de Badhuisweg. Zo moeten fietsers en voetgangers ook na zonsondergang veilig van en naar het strand kunnen. In hetzelfde voorstel staat dat de Koepelkerk in het centrum wordt verlicht. De raad krijgt beide plannen donderdag voorgelegd. Het gaat om een voorstel van het college, waarover de raadsleden nog moeten stemmen. De vergadering is openbaar en staat gepland om 19.30 uur in de raadzaal van het stadhuis aan de Nieuwe Steen 1. Wie de bespreking thuis wil volgen, kan de livestream gebruiken. Inwoners die willen inspre",
-          "categories": [
-            "Gemeentenieuws"
-          ]
-        },
-        {
-          "title": "Cinema Oostereiland toont Spaanse film La Bola Negra met inleiding",
-          "link": "https://hoornnieuws.nl/2026/12/04/la-bola-negra-voorpremiere-cinema-oostereiland-hoorn-11-december-2026/",
-          "pubDate": "Fri, 04 Dec 2026 13:15:03 +0000",
-          "description": "Cinema Oostereiland in Hoorn vertoont vrijdag 11 december de Spaanse film La Bola Negra als voorpremière. Vooraf geeft Connie Dhauw van de Spaanse taalschool La Academia een inleiding. De avond begint volgens de bioscoopagenda om 19.45 uur. De film volgt drie mannen in verschillende periodes in Spanje. Het ene verhaal speelt zich af in 1932, het volgende in 1937 en het derde in 2017. De mannen ontmoeten elkaar nooit. Toch raken hun levens met elkaar verweven. Zo laat de film zien hoe gebeurtenissen uit het verleden nog lang kunnen doorwerken, ook in het leven van volgende generaties. Javier Calvo en Javier Ambrossi regisseerden het historische drama. Onder anderen Penélope Cruz en Lola Dueña",
-          "categories": [
-            "Cultuur"
-          ]
-        },
-        {
-          "title": "Waarom staan de os en de ezel in de kerststal? Hoorn zoekt het uit",
-          "link": "https://hoornnieuws.nl/2026/12/04/kerststal-os-ezel-lezing-westfries-museum-hoorn-8-december-2026/",
-          "pubDate": "Fri, 04 Dec 2026 13:15:02 +0000",
-          "description": "HOORN – In veel kerststallen staan een os en een ezel naast de kribbe. Hoe zijn die dieren daar eigenlijk terechtgekomen? Wout Oosterkamp gaat daar dinsdag 8 december op in tijdens een lezing van het Westfries Museum in het Statenlogement in Hoorn. De spreker kijkt naar de verschillen tussen de Bijbelse vertellingen en de details die er in de loop van de eeuwen bij zijn gekomen. Ook legt hij uit welke betekenissen mensen aan die bekende onderdelen van de kerststal hebben gegeven. Oosterkamp trad jarenlang op als zanger en gaf les aan het Koninklijk Conservatorium in Den Haag. Na zijn zangloopbaan verdiepte hij zich in Franciscus en de franciscaanse traditie. De lezing is in de Schepenenkamer",
-          "categories": [
-            "Cultuur"
-          ]
-        },
-        {
-          "title": "Musical 101 Dalmatiërs komt naar schouwburg Het Park in Hoorn",
-          "link": "https://hoornnieuws.nl/2026/12/04/musical-101-dalmatiers-het-park-hoorn-12-13-december-2026/",
-          "pubDate": "Fri, 04 Dec 2026 11:10:03 +0000",
-          "description": "HOORN – In schouwburg Het Park staat op 12 en 13 december de musical 101 Dalmatiërs op het programma. De voorstelling is zaterdag 12 december om 19.30 uur te zien en zondag 13 december om 16.00 uur. Beide voorstellingen zijn in de grote zaal aan de Westerdijk. Het verhaal draait om twee dalmatiërs en hun puppy’s, die in handen dreigen te vallen van Cruella. Op het toneel komen de honden tot leven met poppenspel. Het Park geeft de voorstelling een leeftijdsadvies vanaf acht jaar. De schouwburg meldt ook dat er tijdens de musical flitsende lichten en theatrale rook worden gebruikt. De reguliere kaartprijs is 69,50 euro. In de agenda van Het Park staan de details voor zaterdagavond en zondagmid",
-          "categories": [
-            "Cultuur"
-          ]
-        },
-        {
-          "title": "Daan van der Hoeven vraagt in Het Park hoe je gelukkig wordt",
-          "link": "https://hoornnieuws.nl/2026/12/04/daan-van-der-hoeven-mensenmens-het-park-hoorn-12-december-2026/",
-          "pubDate": "Fri, 04 Dec 2026 11:05:03 +0000",
-          "description": "HOORN – Cabaretier Daan van der Hoeven komt zaterdag 12 december naar Schouwburg Het Park met zijn voorstelling Mensenmens. In de kleine zaal vertelt hij hoe het is om je leven steeds opnieuw op de rails te krijgen. Daarbij stelt hij een simpele vraag met een lastig antwoord. Hoe word je eigenlijk gelukkig? Van der Hoeven put uit eigen ervaringen. Hij vertelt over momenten waarop hij dacht zichzelf te begrijpen en vervolgens merkte dat hij toch weer met dezelfde vragen zat. De cabaretier maakt deel uit van Comedy Club Haug en won het Groninger Studenten Cabaret Festival. Hij werkt ook achter de schermen bij het programma Lubach. Stand-upcomedian Finn Visser speelt het voorprogramma. De avond",
-          "categories": [
-            "Cultuur"
-          ]
         }
       ]
     },
@@ -115,7 +116,7 @@
       "items": [
         {
           "title": "De Blokkers ontvangt € 6.000 voor blessurepreventie bij groeiend meidenvoetbal",
-          "link": "https://www.hoornsdagblad.nl/regio/de-blokkers-ontvangt-6000-voor-blessurepreventie-bij-groeiend-meidenvoetbal",
+          "link": "https://www.hoornsdagblad.nl/sport/de-blokkers-ontvangt-6000-voor-blessurepreventie-bij-groeiend-meidenvoetbal",
           "pubDate": "Fri, 04 Dec 2026 14:18:02 +0100",
           "description": "BLOKKER - Dankzij bijdragen van het Rabo Coöperatiefonds en het Univé Ledenfonds kunnen trainers en coaches aan de slag met praktische kennis en hulpmiddelen om blessures bij speelsters te helpen voorkomen. Het meidenvoetbal bij voetbalvereniging De Blokkers groeit. Om ervoor te zorgen dat steeds [...]",
           "categories": []
@@ -260,6 +261,13 @@
       "label": "Hoornsdagblad",
       "items": [
         {
+          "title": "De Blokkers ontvangt € 6.000 voor blessurepreventie bij groeiend meidenvoetbal",
+          "link": "https://www.hoornsdagblad.nl/sport/de-blokkers-ontvangt-6000-voor-blessurepreventie-bij-groeiend-meidenvoetbal",
+          "pubDate": "Fri, 04 Dec 2026 14:18:02 +0100",
+          "description": "BLOKKER - Dankzij bijdragen van het Rabo Coöperatiefonds en het Univé Ledenfonds kunnen trainers en coaches aan de slag met praktische kennis en hulpmiddelen om blessures bij speelsters te helpen voorkomen. Het meidenvoetbal bij voetbalvereniging De Blokkers groeit. Om ervoor te zorgen dat steeds [...]",
+          "categories": []
+        },
+        {
           "title": "Veiling voor West-Friese sporttalenten",
           "link": "https://www.hoornsdagblad.nl/sport/veiling-voor-west-friese-sporttalenten",
           "pubDate": "Wed, 02 Dec 2026 13:14:46 +0100",
@@ -390,13 +398,6 @@
           "link": "https://www.hoornsdagblad.nl/sport/egmond-en-omgeving-maakt-zich-klaar-voor-de-fjoertoer-egmond",
           "pubDate": "Thu, 12 Nov 2026 13:30:33 +0100",
           "description": "EGMOND AAN ZEE - Met Sint-Maarten net achter de rug blijven de Egmonden en Heiloo nog even in de lichtjesstemming. Op vrijdag 27 en zaterdag 28 november staat de regio volledig in het teken van de Fjoertoer Egmond. De 12e editie neemt naar verwachting ruim 16.000 wandelaars mee op een bijzondere [...]",
-          "categories": []
-        },
-        {
-          "title": "Eerste ouder en kind wintereditie Feeling Fit Festival",
-          "link": "https://www.hoornsdagblad.nl/sport/eerste-ouder-en-kind-wintereditie-feeling-fit-festival",
-          "pubDate": "Thu, 12 Nov 2026 13:29:40 +0100",
-          "description": "HOORN - Op zondag 24 januari 2027 vindt de allereerste wintereditie van het Feeling Fit Festival plaats in Hoorn. In samenwerking met Optisport wordt ijsbaan De Westfries omgetoverd tot een inspirerende plek waar beweging, ontspanning en gezonde leefstijl centraal staan. Van 11.00 uur tot 16.00 uur [...]",
           "categories": []
         }
       ]
