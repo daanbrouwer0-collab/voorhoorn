@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-05T04:16:53.560Z",
+  "updated": "2026-12-05T16:18:55.202Z",
   "failedSources": [
     {
       "id": "hoornactueel",
       "label": "HoornActueel",
-      "error": "The operation was aborted due to timeout"
+      "error": "HTTP 403"
     },
     {
       "id": "onswestfriesland",
@@ -18,94 +18,103 @@
       "label": "Hoornnieuws",
       "items": [
         {
-          "title": "Hoorn wil de meeste gemeentelijke belastingtarieven met 3,1 procent verhogen",
-          "link": "https://hoornnieuws.nl/2026/12/05/hoorn-raad-belastingverordeningen-2027-10-december-2026/",
-          "pubDate": "Sat, 05 Dec 2026 03:20:02 +0000",
-          "description": "HOORN – De gemeenteraad van Hoorn beslist donderdag 10 december over de gemeentelijke belastingtarieven voor 2027. Volgens het voorstel gaan de meeste tarieven met 3,1 procent omhoog. De gemeente sluit daarmee aan bij de prijsontwikkeling die het Centraal Planbureau raamt. De riool- en waterzorgheffing zou met 2,8 procent stijgen, volgens de afspraken in het gemeentelijk rioleringsplan. In de raadsstukken staan ook de voorstellen voor onder meer de onroerendezaakbelasting, het havengeld, de toeristenbelasting en het betaald parkeren. Voor de afvalstoffenheffing ligt er een apart voorstel. Die staat dus los van de voorgestelde verhoging van de meeste tarieven. De vergadering begint volgens de",
+          "title": "Kinderen maken in de kerstvakantie hun eigen musical in Hoorn",
+          "link": "https://hoornnieuws.nl/2026/12/05/musical4daagse-kerstvakantie-hoorn-december-2026/",
+          "pubDate": "Sat, 05 Dec 2026 15:15:02 +0000",
+          "description": "Kinderen van zes tot en met twaalf jaar kunnen in de kerstvakantie vier dagen repeteren in Schouwburg Het Park in Hoorn. Van zondag 20 tot en met woensdag 23 december werken ze tijdens de Musical4daagse toe naar een eigen voorstelling. Ervaring met zingen, dansen of toneelspelen is volgens de organisatie niet nodig. De deelnemers krijgen elk een rol met tekst en een stukje solozang. Een docent helpt hen oefenen met de liedjes, de dans en het spel. Op de laatste dag spelen de kinderen de musical voor familie en vrienden. Dan komen ook de kostuums, grime en theatertechniek erbij. De dagen duren van 09.00 tot 14.00 uur in Het Park aan de Westerdijk 4. Meedoen kost 195 euro. Voor gezinnen voor w",
+          "categories": [
+            "Agenda / Evenementen",
+            "Hoorn"
+          ]
+        },
+        {
+          "title": "Jeugd van Westfriezen speelt voetbal en handbal op verlicht veld",
+          "link": "https://hoornnieuws.nl/2026/12/05/westfriezen-led-jeugdtoernooi-voetbal-handbal-zwaag-19-december-2026/",
+          "pubDate": "Sat, 05 Dec 2026 15:10:02 +0000",
+          "description": "ZWAAG – Jeugdleden van voetbal en handbal bij S.V. Westfriezen spelen zaterdag 19 december op een verlicht veld in het donker. Het is de eerste keer dat de club zo’n toernooi houdt. De wedstrijden zijn tussen 17.00 en 21.00 uur op sportpark ’t Krijt aan de Wilhelminastraat 11. In de voorlopige indeling begint de jongste jeugd om 17.00 uur. Het gaat dan onder meer om de voetballers onder acht en negen jaar en de jongste handballers. De oudere groepen spelen later op de avond. De club trekt per groep ongeveer een uur uit voor de wedstrijden. Wie mee wil doen, kan zich uiterlijk zaterdag 12 december aanmelden. Dat kan met de QR-code bij de aankondiging op de website van Westfriezen. De tijden p",
+          "categories": [
+            "Hoorn",
+            "Sport"
+          ]
+        },
+        {
+          "title": "Richard Groenendijk komt met nieuwe soloshow naar Het Park in Hoorn",
+          "link": "https://hoornnieuws.nl/2026/12/05/richard-groenendijk-hoorn-18-december-2026/",
+          "pubDate": "Sat, 05 Dec 2026 13:10:03 +0000",
+          "description": "Richard Groenendijk staat vrijdag 18 december in Schouwburg Het Park in Hoorn. Zijn nieuwe cabaretprogramma heet Gelukkig heb je mij nog . De voorstelling begint om 20.15 uur in de grote zaal aan de Westerdijk 4. Groenendijk stond het afgelopen seizoen in de musical Hairspray als Edna Turnblad. In Hoorn staat hij weer alleen op het podium. In zijn nieuwe show vertelt hij over zijn eigen leven. Volgens de schouwburg is er, net als in zijn eerdere werk, naast scherpe grappen ook ruimte voor persoonlijke verhalen. Met zijn vorige voorstelling Voor iedereen beter won Groenendijk de Poelifinario, een Nederlandse cabaretprijs. Het was de tweede keer dat hij die prijs kreeg. Een kaartje voor de voo",
+          "categories": [
+            "Agenda / Evenementen",
+            "Hoorn"
+          ]
+        },
+        {
+          "title": "De Blokkers krijgt 6.000 euro om blessures bij meidenteams te helpen voorkomen",
+          "link": "https://hoornnieuws.nl/2026/12/05/de-blokkers-meidenvoetbal-6000-euro-blessurepreventie-blokker-december-2026/",
+          "pubDate": "Sat, 05 Dec 2026 13:10:03 +0000",
+          "description": "BLOKKER – Voetbalvereniging De Blokkers krijgt in totaal 6.000 euro voor een project om blessures bij het meidenvoetbal te helpen voorkomen. Het Rabo Coöperatiefonds draagt 4.000 euro bij en het Univé Ledenfonds 2.000 euro. Het voorstel komt van twee moeders die betrokken zijn bij de club. De vereniging wil de warming-up bij de meidenteams uitbreiden met oefeningen voor kracht, balans en coördinatie. De speelsters oefenen bijvoorbeeld met springen en landen, maar ook met draaien, versnellen en afremmen. De club wil daarvoor onder meer loopladders, kleine hordes en weerstandsbanden aanschaffen. Ook komen er workshops voor trainers en coaches. Zij leren hoe ze de oefeningen kunnen voordoen en ",
+          "categories": [
+            "Hoorn",
+            "Sport"
+          ]
+        },
+        {
+          "title": "Franse operazangeres staat centraal in musical in Hoorn",
+          "link": "https://hoornnieuws.nl/2026/12/05/aqueerius-beyond-the-ball-hoorn-11-december-2026/",
+          "pubDate": "Sat, 05 Dec 2026 11:10:04 +0000",
+          "description": "Collectief Aqueerius brengt vrijdag 11 december de musical Beyond the Ball naar Schouwburg Het Park in Hoorn. De voorstelling begint om 20.30 uur. Het gezelschap neemt het publiek mee naar het Frankrijk van Lodewijk XIV, met operazangeres Julie d’Aubigny in de hoofdrol. D’Aubigny stond ook bekend als Madame de Maupin. Op het toneel gebruikt ze haar stem én haar zwaard om zich te verzetten tegen de regels van haar tijd. Het gezelschap baseert het verhaal op haar leven en geeft het hof van Versailles een eigen draai. De Franse koning duikt ook op, maar krijgt van de makers een bijrol. Sanne den Besten, Seppe Salomé en Jip Warmerdam spelen in de musical. Het Park presenteert de avond in de reek",
+          "categories": [
+            "Agenda / Evenementen",
+            "Hoorn"
+          ]
+        },
+        {
+          "title": "Twee Hoornse fracties willen ’t Zevenhuis laten onderzoeken voor asielopvang",
+          "link": "https://hoornnieuws.nl/2026/12/05/hoorn-fracties-onderzoek-asielopvang-george-marshallweg-zevenhuis-8-december-2026/",
+          "pubDate": "Sat, 05 Dec 2026 11:10:03 +0000",
+          "description": "HOORN – Hoorn Centraal en ÉénHoorn willen dat het college de George Marshallweg op bedrijventerrein ’t Zevenhuis onderzoekt als mogelijke plek voor asielopvang. De fracties hebben daarvoor een wijzigingsvoorstel ingediend voor de raadsvergadering van dinsdag 8 december. De raad moet er nog over beslissen. Het college heeft twee voorkeurslocaties voorgesteld: het voormalige rugbyveld aan de Blauwe Berg en de plek bij de Middelweg en Venneweg. De twee fracties willen ook weten hoeveel opvangplaatsen er aan de George Marshallweg mogelijk zijn en welke voorzieningen daarvoor nodig zijn. Ze vragen om omwonenden, ondernemers en buurgemeente Medemblik daarbij te betrekken. Volgens het wijzigingsvoo",
           "categories": [
             "Gemeentenieuws",
             "Hoorn"
           ]
         },
         {
-          "title": "Wat doen de os en de ezel in de kerststal? Lezing in Hoorn zoekt het uit",
-          "link": "https://hoornnieuws.nl/2026/12/05/lezing-kersttradities-westfries-museum-hoorn-8-december-2026/",
-          "pubDate": "Sat, 05 Dec 2026 01:05:03 +0000",
-          "description": "HOORN – In het Statenlogement gaat het dinsdag 8 december over twee bekende figuren uit de kerststal. Spreker Wout Oosterkamp onderzoekt tijdens een lezing van het Westfries Museum hoe de os en de ezel hun plek kregen naast de kribbe. Hij neemt ook andere onderdelen van het kerstverhaal onder de loep. Oosterkamp vertelt welke elementen in de Bijbel terug te vinden zijn en welke in de loop der eeuwen aan het verhaal zijn toegevoegd. Daarmee gaat de avond ook over hoe mensen het verhaal zijn gaan uitbeelden en doorvertellen. De lezing is in de Schepenenkamer van het Statenlogement, aan de Nieuwstraat 23. De deuren gaan om 19.30 uur open, de lezing duurt van 20.00 tot 21.15 uur. Leden van Bibli",
+          "title": "Kerstbingo vervangt televisiemiddag in wijkcentrum De Huesmolen",
+          "link": "https://hoornnieuws.nl/2026/12/05/december-kerstbingo-wijkcentrum-hoorn-9-december-2026/",
+          "pubDate": "Sat, 05 Dec 2026 09:15:03 +0000",
+          "description": "Wie woensdag 9 december voor de televisiemiddag naar De Huesmolen in Hoorn wilde, kan op hetzelfde tijdstip aanschuiven voor een kerstbingo. De bijeenkomst over 75 jaar Nederlandse televisie gaat niet door. Het Seniorencircuit heeft voor de laatste middag van het seizoen een ander programma gemaakt. De bingo duurt van 14.00 tot 16.00 uur in het wijkcentrum aan De Huesmolen 60. Bij de entree van 6 euro zitten één bingokaart en een kop koffie of thee. De organisatie vraagt bezoekers om als het kan contant te betalen. Tijdens het spel zijn er prijzen met een kersttintje te winnen. De wijziging is vooral van belang voor bezoekers die de oorspronkelijke middag al in hun agenda hadden staan. De lo",
           "categories": [
-            "Cultuur"
+            "Agenda / Evenementen",
+            "Hoorn"
           ]
         },
         {
-          "title": "Cinema Oostereiland haalt drie Bergman-films terug naar het grote doek",
-          "link": "https://hoornnieuws.nl/2026/12/04/persona-ingmar-bergman-cinema-oostereiland-hoorn-december-2026/",
-          "pubDate": "Fri, 04 Dec 2026 23:15:02 +0000",
-          "description": "HOORN – Cinema Oostereiland begint zondag 13 december aan een reeks oude films van de Zweedse regisseur Ingmar Bergman. De eerste vertoning is om 11.00 uur. Bezoekers krijgen dan een inleiding bij Persona , een zwart-witfilm uit 1966 met Liv Ullmann en Bibi Andersson. In Persona houdt een actrice plotseling op met spreken. Ze trekt zich terug in een huis aan zee, waar ze wordt verzorgd door een verpleegkundige. In de afzondering komen de twee vrouwen steeds dichter bij elkaar en vervaagt het onderscheid tussen hen. Het filmhuis vertoont daarnaast Wild Strawberries , over een oudere professor die terugkijkt op zijn leven, en Scenes from a Marriage , over een huwelijk dat uit elkaar valt. Voor",
+          "title": "Tieners kunnen vrijdag 18 december naar de disco in Manifesto",
+          "link": "https://hoornnieuws.nl/2026/12/05/club-festo-tienerdisco-manifesto-hoorn-18-december-2026/",
+          "pubDate": "Sat, 05 Dec 2026 09:15:02 +0000",
+          "description": "HOORN – Kinderen van tien tot en met veertien jaar kunnen vrijdag 18 december naar de tienerdisco in Manifesto. Club Festo begint om 19.30 uur en duurt tot 22.00 uur. De avond is in het poppodium aan de Holenweg 14c in Hoorn. Een dj draait de muziek. Wie graag een bepaald liedje wil horen, kan het tijdens de avond aanvragen. De leeftijdsgrens staat bij het programma vermeld. Plan je de avond met vrienden of moet je afspreken hoe laat je wordt opgehaald, dan kun je uitgaan van de eindtijd van 22.00 uur. Ook na de kerstvakantie komt de tienerdisco terug. In de agenda van Manifesto staat vrijdag 29 januari als eerstvolgende editie, opnieuw vanaf 19.30 uur. Voor vragen over de avond in december ",
           "categories": [
-            "Cultuur"
+            "Agenda / Evenementen",
+            "Hoorn"
           ]
         },
         {
-          "title": "Filmclub in Hoorn kijkt samen naar The Debut",
-          "link": "https://hoornnieuws.nl/2026/12/04/filmclub-the-debut-cinema-oostereiland-hoorn-9-december-2026/",
-          "pubDate": "Fri, 04 Dec 2026 21:15:03 +0000",
-          "description": "HOORN – Bij Cinema Oostereiland kun je op woensdag 9 december samen naar The Debut kijken en er daarna over doorpraten. De vertoning begint om 10.00 uur in zaal 1. Marie van der Gaag leidt de film in en begeleidt na de aftiteling het gesprek met bezoekers. In de muzikale komedie van Jesse Eisenberg speelt Julianne Moore een huisvrouw die een rol krijgt bij een amateurgezelschap. Op het toneel ontdekt ze hoe ver ze wil gaan voor die rol. Ze krijgt het aan de stok met de regisseur van het stuk, gespeeld door Paul Giamatti. Ook Halle Bailey speelt mee. De vertoning is onderdeel van de maandelijkse Filmclub van het Hoornse filmhuis. De Engelstalige film duurt volgens de bioscoop 106 minuten. Cin",
+          "title": "Dorpskerk in Blokker zet in het weekend de deur open voor een gesprek",
+          "link": "https://hoornnieuws.nl/2026/12/05/open-kerk-blokker-inloop-12-13-december-2026/",
+          "pubDate": "Sat, 05 Dec 2026 07:15:03 +0000",
+          "description": "BLOKKER – Wie graag eens met andere mensen in de buurt in gesprek komt, kan komend weekend binnenlopen bij de dorpskerk in Blokker. In de agenda van BinnensteBuiten West-Friesland staat een Open Kerk op zaterdag 12 en zondag 13 december. Op beide dagen is de inloop van 14.00 tot 16.00 uur aan de Westerblokker 105. De Open Kerk is volgens de agenda bedoeld voor mensen die anderen willen ontmoeten. Ook wie contact zoekt met hulpverlening, kan er binnenlopen. De beide middagen vallen onder hetzelfde inloopprogramma. Zo kunnen bezoekers kiezen welke dag hun het beste uitkomt. De inloop staat als terugkerende activiteit in de agenda van BinnensteBuiten West-Friesland. De dorpskerk vermeldt daarvo",
           "categories": [
-            "Cultuur"
+            "Agenda / Evenementen",
+            "Hoorn"
           ]
         },
         {
-          "title": "Waarom stond Wadway bekend als republiek? Het Westfries Archief zoekt het uit",
-          "link": "https://hoornnieuws.nl/2026/12/04/lezing-historie-wadway-mark-raat-westfries-archief-hoorn-10-december-2026/",
-          "pubDate": "Fri, 04 Dec 2026 21:10:03 +0000",
-          "description": "Het Westfries Archief in Hoorn houdt donderdag 10 december een lezing over de geschiedenis van Wadway. Historicus Mark Raat vertelt waarom het dorp bekend kwam te staan als ‘republiek’ en wat er gebeurde toen Wadway van 1795 tot 1803 een eigen stede was. Ook het dorpswapen komt aan bod. De lezing gaat verder over waar de grenzen van Wadway vroeger lagen en hoe die zich verhouden tot de grenzen van nu. Deze zomer erkende Medemblik een deel van Wadway als officiële kern. Daar hoort ook een eigen kombord bij. De lezing is van 15.00 tot 16.00 uur in het Westfries Archief aan de Blauwe Berg 5C. De toegang is gratis. Het archief vraagt bezoekers zich aan te melden. Dat kan via de agenda van het We",
+          "title": "Sleeën en spelen op het ijs bij De Westfries in Hoorn",
+          "link": "https://hoornnieuws.nl/2026/12/05/family-fun-xl-ijsbaan-de-westfries-hoorn-6-december-2026/",
+          "pubDate": "Sat, 05 Dec 2026 07:15:03 +0000",
+          "description": "HOORN – Op de binnenbaan van De Westfries kun je zondag 6 december ook op het ijs terecht zonder schaatsen. De ijsbaan houdt die middag Family Fun XL, met sleeën, buikschuiven en spelletjes voor het hele gezin. Tijdens deze activiteit mogen bezoekers ook met hun schoenen op het ijs. De ijsbaan legt extra speelmateriaal klaar. Kinderen kunnen sneeuwballen gooien en onderweg een stempel halen, zoals bij de Elfstedentocht. Ook ouders kunnen meedoen. En wie een rolstoel gebruikt, mag daarmee tijdens Family Fun het ijs op. De activiteiten vinden plaats op de binnenbaan. De ijsbaan ligt aan de Westfriese Parkweg 5 in Hoorn. De XL-middag komt elke eerste zondag van de maand terug. Ook op woensdagen",
           "categories": [
-            "Cultuur"
-          ]
-        },
-        {
-          "title": "Drie bibliotheken in Hoorn lezen woensdag voor aan jonge kinderen",
-          "link": "https://hoornnieuws.nl/2026/12/04/voorleeskwartiertje-drie-bibliotheken-hoorn-9-december-2026/",
-          "pubDate": "Fri, 04 Dec 2026 19:10:02 +0000",
-          "description": "Een verhaal luisteren met andere kinderen kan woensdag 9 december op drie plekken in Hoorn. De bibliotheek houdt het Voorleeskwartiertje in de vestigingen Centrum, Risdam en Kersenboogerd. Het is bedoeld voor kinderen van twee tot vijf jaar en deelname is gratis. De drie vestigingen beginnen tegelijk. In de agenda staat voor deze editie een tijdvak van 15.00 tot 15.30 uur. Ouders en verzorgers kunnen dus kiezen welke bibliotheek het handigst is. Wie wil weten waar een vestiging precies zit, vindt de adressen en openingstijden in de gids van Bibliotheek Hoorn. De bibliotheek organiseert het voorlezen elke woensdagmiddag. Voor peuters en kleuters is het een manier om samen naar een verhaal te ",
-          "categories": [
-            "Agenda / Evenementen"
-          ]
-        },
-        {
-          "title": "Publiek kan zaterdag bij opname van De Tafel van Knook in Hoorn zijn",
-          "link": "https://hoornnieuws.nl/2026/12/04/tafel-van-knook-opname-bibliotheek-hoorn-12-december-2026/",
-          "pubDate": "Fri, 04 Dec 2026 19:05:02 +0000",
-          "description": "De centrale bibliotheek van Hoorn maakt zaterdag 12 december plaats voor de camera’s van De Tafel van Knook . Bezoekers kunnen gratis meekijken bij de opname van de West-Friese talkshow. Die begint om 11.00 uur in het Leescafé aan de Wisselstraat 8. Presentator Robert-Jan Knook ontvangt gasten die aanschuiven om over actuele onderwerpen uit West-Friesland te praten. De bibliotheek kondigt een nieuwe aflevering aan. De namen van de gasten en de onderwerpen staan nog niet in haar agenda. Bij eerdere afleveringen nam de streekomroep het programma ook op in deze bibliotheek. Zaterdag kunnen bezoekers opnieuw in de zaal zitten terwijl het gesprek wordt opgenomen. De opname staat gepland tot 11.35",
-          "categories": [
-            "Cultuur"
-          ]
-        },
-        {
-          "title": "Herken jij het kerstliedje in dertig seconden? Muziekbingo in Hoorn",
-          "link": "https://hoornnieuws.nl/2026/12/04/kerst-muziekbingo-van-der-valk-hoorn-12-december-2026/",
-          "pubDate": "Fri, 04 Dec 2026 17:10:03 +0000",
-          "description": "Hoe snel herken jij een kersthit? Bij de muziekbingo in Hoorn krijgen deelnemers op zaterdag 12 december steeds een stukje van een videoclip te zien. Wie het liedje herkent en het op de bingokaart heeft staan, kan het afstrepen. De avond begint om 19.30 uur bij Van der Valk Hotel Hoorn aan Westfriese Parkweg 1. Op de kaarten staan liedjes. De clip duurt een halve minuut en geeft spelers de kans het nummer samen te raden. Het hotel kondigt een mix aan van bekende kerstnummers en meezingers. Jeroen Citroen en IQuizzen presenteren de avond. Er zijn drie rondes en per avond zijn er prijzen te winnen. Je kunt met minimaal twee mensen een team vormen. Volgens het hotel geldt er geen maximumaantal ",
-          "categories": [
-            "Agenda / Evenementen"
-          ]
-        },
-        {
-          "title": "Ensemble van Boedijn speelt zaterdag in het Leescafé van Bibliotheek Hoorn",
-          "link": "https://hoornnieuws.nl/2026/12/04/leescafe-live-ensemble-boedijn-bibliotheek-hoorn-12-december-2026/",
-          "pubDate": "Fri, 04 Dec 2026 17:10:02 +0000",
-          "description": "In de centrale bibliotheek van Hoorn is zaterdag 12 december live muziek te horen. Een ensemble van ongeveer elf muzikanten geeft van 13.30 tot 14.30 uur een gratis optreden in het Leescafé. Fluitdocent Saskia van der Hall leidt de groep. Het optreden is een samenwerking tussen Bibliotheek Hoorn en Muziekschool Boedijn. Met Leescafé Live brengen ze muziek naar de plek waar bezoekers normaal een boek lezen of een tijdschrift openslaan. Je kunt komen luisteren en je bezoek meteen combineren met het lenen van boeken. Het Leescafé zit in Bibliotheek Centrum aan de Wisselstraat 8. Het optreden is er ook voor wie zaterdag toevallig binnenloopt om boeken te zoeken. Wie speciaal voor de muziek komt,",
-          "categories": [
-            "Cultuur"
-          ]
-        },
-        {
-          "title": "Peuters en kleuters mogen zelf een viool proberen in Het Park",
-          "link": "https://hoornnieuws.nl/2026/12/04/klassiek-voor-kleintjes-schouwburg-het-park-hoorn-13-december-2026/",
-          "pubDate": "Fri, 04 Dec 2026 15:15:03 +0000",
-          "description": "Peuters en kleuters kunnen zondag 13 december in Hoorn van dichtbij horen hoe een viool en een cello klinken. Schouwburg Het Park houdt om 11.15 uur een concert voor kinderen vanaf tweeënhalf jaar. Na afloop mogen ze zelf proberen geluid uit een van de instrumenten te krijgen. De muzikanten spelen in de kleine zaal Othello. De kinderen zitten dichtbij, op een groot kleed, waar ze bij de muziek mogen bewegen en met muzikaal speelgoed kunnen meedoen. Op het programma staat onder meer muziek van Vivaldi, Strauss en Dvořák. Zo kunnen jonge bezoekers meteen zien hoe de spelers met hun strijkstok de klanken maken die ze horen. De voorstelling maakt deel uit van Klassiek voor Kleintjes . Het theate",
-          "categories": [
-            "Cultuur"
+            "Hoorn",
+            "Sport"
           ]
         }
       ]
@@ -114,6 +123,27 @@
       "id": "hoornsdagblad",
       "label": "Hoornsdagblad",
       "items": [
+        {
+          "title": "Automobilist botst tegen lantaarnpaal op Kernweg in Hoorn; bestuurder ongedeerd",
+          "link": "https://www.hoornsdagblad.nl/112-hoorn/automobilist-botst-tegen-lantaarnpaal-op-kernweg-in-hoorn-bestuurder-ongedeerd",
+          "pubDate": "Sat, 05 Dec 2026 09:18:26 +0100",
+          "description": "HOORN - Op de Kernweg in Hoorn is zaterdagochtend omstreeks 08.20 uur een automobilist tegen een lantaarnpaal gebotst. Bij het ongeval raakte de bestuurder niet gewond, maar ontstond er wel veel schade.Diverse hulpdiensten kwamen met spoed ter plaatse. Het ongeval ontstond toen de bestuurder [...]",
+          "categories": []
+        },
+        {
+          "title": "Hoornse raad stemt dinsdag over opvang na verdeeld debat",
+          "link": "https://www.hoornsdagblad.nl/gemeente/hoornse-raad-stemt-dinsdag-over-opvang-na-verdeeld-debat",
+          "pubDate": "Sat, 05 Dec 2026 09:15:47 +0100",
+          "description": "HOORN - De gemeenteraad van Hoorn neemt dinsdag 8 december een besluit over de plekken waar asielzoekers en Hoornse woningzoekenden de komende tien jaar tijdelijk kunnen wonen. In de raadscommissie bleek vorige week hoe ver de partijen nog uit elkaar liggen, terwijl omwonenden van de Blauwe Berg en [...]",
+          "categories": []
+        },
+        {
+          "title": "December begint grijs en wordt vanaf woensdag wisselvallig",
+          "link": "https://www.hoornsdagblad.nl/regio/december-begint-grijs-en-wordt-vanaf-woensdag-wisselvallig",
+          "pubDate": "Sat, 05 Dec 2026 06:48:47 +0100",
+          "description": "NEDERLAND – De meteorologische winter is begonnen met grijs en rustig weer. Tot en met maandag is het op veel plaatsen bewolkt en kan mist het zicht beperken. Dinsdag neemt de kans op regen toe en vanaf woensdag gaat het ook harder waaien. Later in de week wordt het wat zachter en blijven de [...]",
+          "categories": []
+        },
         {
           "title": "De Blokkers ontvangt € 6.000 voor blessurepreventie bij groeiend meidenvoetbal",
           "link": "https://www.hoornsdagblad.nl/sport/de-blokkers-ontvangt-6000-voor-blessurepreventie-bij-groeiend-meidenvoetbal",
@@ -126,6 +156,13 @@
           "link": "https://www.hoornsdagblad.nl/algemeen/van-muizen-in-de-herfst-tot-wespen-in-de-zomer-ongedierte-in-hoorn",
           "pubDate": "Fri, 04 Dec 2026 13:08:18 +0100",
           "description": "De historische binnenstad van Hoorn, met zijn oude pakhuizen en smalle grachtenpanden, is prachtig om in te wonen. Maar oude panden hebben ook een keerzijde: er zijn veel kieren en holtes waar ongedierte zich thuis voelt. Elk seizoen heeft zijn eigen ongenode gasten. Een overzicht van waar Hoornse [...]",
+          "categories": []
+        },
+        {
+          "title": "Politie kiest voor gerichte controles op rijden onder invloed",
+          "link": "https://www.hoornsdagblad.nl/112-hoorn/politie-kiest-voor-gerichte-controles-op-rijden-onder-invloed",
+          "pubDate": "Fri, 04 Dec 2026 10:47:32 +0100",
+          "description": "NEDERLAND - De politie kiest bij de aanpak van rijden onder invloed steeds vaker voor kleinschalige, gerichte controles in plaats van grootschalige alcoholfuiken. Die werkwijze is volgens de politie effectiever. De ANWB pleit juist voor meer zichtbare handhaving omdat veel weggebruikers de kans om [...]",
           "categories": []
         },
         {
@@ -224,34 +261,6 @@
           "link": "https://www.hoornsdagblad.nl/algemeen/noord-hollandse-gemeenten-bieden-samen-95-procent-van-gevraagde-opvangplekken-voor-de-spreidingswet-aan",
           "pubDate": "Wed, 02 Dec 2026 06:11:40 +0100",
           "description": "NOORD-HOLLAND - De 44 Noord-Hollandse gemeenten bieden samen 14.142 opvangplekken voor asielzoekers aan voor de periode 2027 en 2028. Dat is 95 procent van de provinciale opgave van 14.905 plekken. Commissaris van de Koning Arthur van Dijk heeft het provinciaal verslag met deze gezamenlijke inzet [...]",
-          "categories": []
-        },
-        {
-          "title": "Wakuna Casino-bonussen en inzetvoorwaarden",
-          "link": "https://www.hoornsdagblad.nl/algemeen/wakuna-casino-bonussen-en-inzetvoorwaarden",
-          "pubDate": "Tue, 01 Dec 2026 13:23:40 +0100",
-          "description": "Wakuna Casino-bonussen: waar let je op bij de inzetvoorwaarden?Een casinobonus kan aantrekkelijk lijken, maar het geadverteerde bedrag vertelt slechts een deel van het verhaal. De bijbehorende inzetvoorwaarden bepalen hoeveel er moet worden gespeeld voordat bonusgeld of winst opneembaar wordt. [...]",
-          "categories": []
-        },
-        {
-          "title": "'De artsen noemen Du&acirc; een wonderbaby'",
-          "link": "https://www.hoornsdagblad.nl/goededoelen/de-artsen-noemen-dua-een-wonderbaby",
-          "pubDate": "Tue, 01 Dec 2026 11:38:56 +0100",
-          "description": "Boven Leiden licht de donkere lucht op door het vuurwerk. Vanaf het dak van het ziekenhuis kijken Mehtap en Hasret uit over de stad. Hun gedachten zijn bij hun zes weken oude dochter Du&acirc;, een paar verdiepingen onder hen op de intensive care. Ze is net geopereerd aan haar hart.\"Normaal vieren we [...]",
-          "categories": []
-        },
-        {
-          "title": "Stookkosten omlaag in Hoorn: verwarming optimaliseren in vijf stappen",
-          "link": "https://www.hoornsdagblad.nl/algemeen/stookkosten-omlaag-in-hoorn-verwarming-optimaliseren-in-vijf-stappen",
-          "pubDate": "Tue, 01 Dec 2026 11:21:29 +0100",
-          "description": "Je verwarming optimaliseren hoeft geen grote verbouwing of kostbare investering te zijn. Met een lagere aanvoertemperatuur, goed ingeregelde radiatoren en slimme thermostaatknoppen kun je het gasverbruik verminderen en tegelijkertijd het wooncomfort verbeteren. Ook voor huishoudens in Hoorn die [...]",
-          "categories": []
-        },
-        {
-          "title": "Hybride warmtepomp verplicht vanaf 2029: in Noord-Holland 18.300 cv-ketels aan vervanging toe",
-          "link": "https://www.hoornsdagblad.nl/wonen/hybride-warmtepomp-verplicht-vanaf-2029-in-noord-holland-18300-cv-ketels-aan-vervanging-toe",
-          "pubDate": "Tue, 01 Dec 2026 09:47:01 +0100",
-          "description": "Denk je erover om je cv-ketel te vervangen? Houd er dan rekening mee dat je vanaf 2029 moet overstappen op een (hybride) warmtepomp. Naar verwachting maken dat jaar ruim achttienduizend Noord-Hollandse huishoudens de overstap naar dit duurzame alternatief, dat al snel duizenden euro's duurder is [...]",
           "categories": []
         }
       ]
@@ -638,6 +647,15 @@
       "label": "Streekomroep",
       "items": [
         {
+          "title": "Met bloemkoolhit mikt Oôs Joôs op vierde Top 2000 notering",
+          "link": "https://www.streekomroepwestfriesland.nl/met-bloemkoolhit-mikt-oos-joos-op-vierde-top-2000-notering/",
+          "pubDate": "Sat, 05 Dec 2026 12:34:00 +0000",
+          "description": "Een parachutesprong met een landing in een bloemkoolveld, ondersteboven een bloemkool uit de sloot vissen en op het ijs springen om te testen hoe dik het is. De West-Friese dialectband Oôs Joôs trekt weer alles uit de kast om zoveel mogelijk stemmen binnen te halen voor een plek in de Top 2000. Met een opvallende AI-campagne proberen de mannen van Oôs Joôs hun nummer 'Bloemkôle' zo hoog mogelijk op de lijst te krijgen. Mocht dat lukken, dan is het alweer de vierde keer dat de bloemkoolhit in de Top 2000 staat. Ludieke acties rondom Top 2000 Eigenlijk werd zanger Edwin de Weerd, beter bekend als Kloine Gertje, verrast dat de stemweek voor de 'lijst der lijsten' al deze week begon. \"Het was in",
+          "categories": [
+            "Kunst & cultuur"
+          ]
+        },
+        {
           "title": "WEEFF Top Favoriet komende week in handen van Nick Kruit",
           "link": "https://www.streekomroepwestfriesland.nl/weeff-top-favoriet-komende-week-in-handen-van-nick-kruit/",
           "pubDate": "Fri, 04 Dec 2026 18:42:00 +0000",
@@ -718,16 +736,6 @@
           "categories": [
             "Verkeer & wonen",
             "Werk & economie"
-          ]
-        },
-        {
-          "title": "Pioengate raast over West-Friesland; ook Medemblik ontvangt handhavingsverzoek",
-          "link": "https://www.streekomroepwestfriesland.nl/pioengate-raast-over-west-friesland-ook-medemblik-ontvangt-handhavingsverzoek/",
-          "pubDate": "Wed, 02 Dec 2026 15:48:58 +0000",
-          "description": "De stichtingen Mobilisation for the Environment (MOB) en Natuurbeschermingswacht (NBW), hebben opnieuw een handhavingsverzoek ingediend bij een West-Friese gemeente. Volgens de stichtingen worden er, net als in Opmeer, pioenrozen geteeld op 161 percelen waar dat niet mag volgens het omgevingsplan. De gemeente heeft zes maanden extra tijd genomen om te onderzoeken welke mogelijkheden er zijn om de huidige bedrijfsvoering juridisch goed te regelen. Om de teelt op korte termijn wettelijk mogelijk te maken, adviseert gemeente Medemblik de pioentelers een Buitenplanse Omgeving Plan Activiteit (BOPA) aan te vragen. Hierdoor zouden de telers voor nu legaal door kunnen gaan, tot dat er een wettelijk",
-          "categories": [
-            "Natuur & klimaat",
-            "Politiek"
           ]
         }
       ]
