@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T15:37:53.747Z",
+  "updated": "2026-12-06T15:40:35.368Z",
   "failedSources": [
     {
       "id": "swaf",
@@ -12,143 +12,17 @@
       "error": "Bron gaf 403"
     }
   ],
-  "count": 586,
+  "count": 575,
   "lagen": {
-    "Onbekend": 54,
-    "Verzameling": 27,
+    "Onbekend": 46,
+    "Verzameling": 26,
     "Optreden, Verzameling": 20,
-    "Optreden": 295,
     "Reeks": 155,
     "Vergadering": 34,
+    "Optreden": 293,
     "Festival": 1
   },
   "events": [
-    {
-      "datum": "2026-12-05",
-      "tijd": "19:50–22:26",
-      "titel": "Ebenezer",
-      "beschrijving": "In november is Johnny Depp te zien als Ebenezer Scrooge. Een bekende naam, een nieuw verhaal. Zaal 5",
-      "categorie": "Film",
-      "locatie": "Vue Hoorn, Westfriese Parkweg 3",
-      "leeftijd": "Jongere",
-      "prijs": "€12",
-      "interval": "Onbekend",
-      "laag": "Onbekend",
-      "bron": "Vue Hoorn",
-      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000500/5805"
-    },
-    {
-      "datum": "2026-12-05",
-      "tijd": "20:00–22:05",
-      "titel": "Grease Sing-a-Long – Sinterklaas Avond",
-      "beschrijving": "Tijdens Sinterklaasavond op 5 december verandert de bioscoop in één grote meezing- en danszaal. Deze onvergetelijke musical met John Travolta en Olivia Newton-John is speciaal te zien als Sing-A-Long, waarbij je wordt uitgenodigd om uit volle borst mee te zingen en te dansen. Iedereen is van harte welkom, dus trek je leukste outfit aan en ontvang een gratis glas bubbels Tijdens de voorstelling is er een bar in de zaa",
-      "categorie": "Film",
-      "locatie": "Cinema Oostereiland",
-      "leeftijd": "Onbekend",
-      "prijs": "Gratis",
-      "interval": "Onbekend",
-      "laag": "Verzameling",
-      "bron": "inHoorn, Uitagenda",
-      "link": "https://www.inhoorn.nl/agenda-item/grease-sing-a-long-sinterklaas-avond/"
-    },
-    {
-      "datum": "2026-12-05",
-      "tijd": "20:15–22:20",
-      "titel": "Huub Stapel",
-      "beschrijving": "Het onvermijdelijk vervolg! Huub Stapel, de meester van de relationship comedy, keert terug met de mega theaterhit (naar de wereldwijde bestseller van relatietherapeut John Gray). 50 tinten Gray Huub biedt met deze one-man-show een verfrissende en...",
-      "categorie": "Comedy",
-      "locatie": "Schouwburg Het Park",
-      "leeftijd": "Onbekend",
-      "prijs": "€34,50",
-      "interval": "Eenmalig",
-      "laag": "Optreden, Verzameling",
-      "bron": "Het Park, inHoorn, Uitagenda",
-      "link": "https://hetpark.nl/agenda/huub-stapel-10355781/"
-    },
-    {
-      "datum": "2026-12-05",
-      "tijd": "18:20–20:36",
-      "titel": "Laatbloeier",
-      "beschrijving": "Als Joke's man vlak voor zijn pensioen aankondigt dat hij wil scheiden en zijn koffers pakt, worstelt zij met de vraag wie ze nog meer is behalve de vrouw en moeder van. Zaal 6 NL",
-      "categorie": "Film",
-      "locatie": "Vue Hoorn, Westfriese Parkweg 3",
-      "leeftijd": "Alle leeftijden",
-      "prijs": "€12",
-      "interval": "Onbekend",
-      "laag": "Onbekend",
-      "bron": "Vue Hoorn",
-      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000564/5806"
-    },
-    {
-      "datum": "2026-12-05",
-      "tijd": "19:00–21:26",
-      "titel": "Meet the Parents: Focker-In-Law",
-      "beschrijving": "In november worden komedielegende en Emmy-winnaar Ben Stiller en tweevoudig Oscar®-winnaar Robert De Niro herenigd in Meet the Parents: Focker-In-Law Zaal 4",
-      "categorie": "Film",
-      "locatie": "Vue Hoorn, Westfriese Parkweg 3",
-      "leeftijd": "Kind",
-      "prijs": "€12",
-      "interval": "Onbekend",
-      "laag": "Onbekend",
-      "bron": "Vue Hoorn",
-      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000529/5804"
-    },
-    {
-      "datum": "2026-12-05",
-      "tijd": "Onbekend",
-      "titel": "Pieten Expres",
-      "beschrijving": "De rit duurt circa 2 uur.",
-      "categorie": "Onbekend",
-      "locatie": "Museumstoomtram, Van Dedemstraat 8",
-      "leeftijd": "Kind",
-      "prijs": "Onbekend",
-      "interval": "Onbekend",
-      "laag": "Optreden",
-      "bron": "Stoomtram",
-      "link": "https://www.stoomtram.nl/pietenexpres/"
-    },
-    {
-      "datum": "2026-12-05",
-      "tijd": "17:00–19:30",
-      "titel": "Przepis na swieta",
-      "beschrijving": "Ida, a baking enthusiast who dreams of owning her own bakery, meets Piotr, who unexpectedly learns of the existence of a ten-year-old son. Zaal 5 Pools, English subtitles",
-      "categorie": "Film",
-      "locatie": "Vue Hoorn, Westfriese Parkweg 3",
-      "leeftijd": "Kind",
-      "prijs": "€12",
-      "interval": "Onbekend",
-      "laag": "Onbekend",
-      "bron": "Vue Hoorn",
-      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000633/5081"
-    },
-    {
-      "datum": "2026-12-05",
-      "tijd": "20:00–23:19",
-      "titel": "The Hunger Games: Sunrise on the Reaping",
-      "beschrijving": "The Hunger Games: Sunrise on the Reaping volgt een 16-jarige Haymitch uit District 12 de arena in voor wat de grootste Spelen ooit moeten worden. Zaal 7 D-Box, Dolby Atmos",
-      "categorie": "Film",
-      "locatie": "Vue Hoorn, Westfriese Parkweg 3",
-      "leeftijd": "Jongere",
-      "prijs": "€13,25",
-      "interval": "Onbekend",
-      "laag": "Onbekend",
-      "bron": "Vue Hoorn",
-      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000174/5803"
-    },
-    {
-      "datum": "2026-12-05",
-      "tijd": "21:45–00:15",
-      "titel": "Violent Night 2",
-      "beschrijving": "Als je lief bent, krijg je cadeautjes met Kerstmis. Maar als je stout bent, krijg je je verdiende loon. Zaal 4",
-      "categorie": "Film",
-      "locatie": "Vue Hoorn, Westfriese Parkweg 3",
-      "leeftijd": "Volwassene",
-      "prijs": "€12",
-      "interval": "Onbekend",
-      "laag": "Onbekend",
-      "bron": "Vue Hoorn",
-      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000545/5808"
-    },
     {
       "datum": "2026-12-06",
       "tijd": "18:00–20:09",
@@ -165,37 +39,9 @@
     },
     {
       "datum": "2026-12-06",
-      "tijd": "11:00–12:41",
-      "titel": "Dikkie Dik 3: Dikkie Dik krijgt bezoek",
-      "beschrijving": "Tijdens een stormachtige herfstavond vinden Mamma Eekhoorn en haar Kleine Eekhoorn onderdak bij Dikkie Dik. Zaal 7 Voorpremière, Mini Mornings, Donald Duck, NL",
-      "categorie": "Film",
-      "locatie": "Vue Hoorn, Westfriese Parkweg 3",
-      "leeftijd": "Alle leeftijden",
-      "prijs": "€10",
-      "interval": "Onbekend",
-      "laag": "Onbekend",
-      "bron": "Vue Hoorn",
-      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000497/4634"
-    },
-    {
-      "datum": "2026-12-06",
-      "tijd": "12:50–15:19",
-      "titel": "Disney's Hexed (NL)",
-      "beschrijving": "In Disney's Hexed ontdekt de impulsieve en eigenzinnige tiener Billie dat ze over geheime magische krachten beschikt. Zaal 6 Donald Duck, NL",
-      "categorie": "Film",
-      "locatie": "Vue Hoorn, Westfriese Parkweg 3",
-      "leeftijd": "Kind",
-      "prijs": "€10",
-      "interval": "Onbekend",
-      "laag": "Onbekend",
-      "bron": "Vue Hoorn",
-      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000591/5851"
-    },
-    {
-      "datum": "2026-12-06",
-      "tijd": "11:00–13:36",
+      "tijd": "17:40–20:16",
       "titel": "Ebenezer",
-      "beschrijving": "In november is Johnny Depp te zien als Ebenezer Scrooge. Een bekende naam, een nieuw verhaal. Zaal 4 Soft Sound Screening",
+      "beschrijving": "In november is Johnny Depp te zien als Ebenezer Scrooge. Een bekende naam, een nieuw verhaal. Zaal 4",
       "categorie": "Film",
       "locatie": "Vue Hoorn, Westfriese Parkweg 3",
       "leeftijd": "Jongere",
@@ -203,21 +49,7 @@
       "interval": "Onbekend",
       "laag": "Onbekend",
       "bron": "Vue Hoorn",
-      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000500/5070"
-    },
-    {
-      "datum": "2026-12-06",
-      "tijd": "10:30–12:10",
-      "titel": "Feestelijk Plezier met Peppa: De Bioscoopbelevenis",
-      "beschrijving": "Ga samen met Peppa Pig en haar familie naar de bioscoop voor een feestelijk avontuur op het grote witte doek terwijl ze Evie's allereerste kerst vieren! Zaal 1 NL",
-      "categorie": "Film",
-      "locatie": "Vue Hoorn, Westfriese Parkweg 3",
-      "leeftijd": "Alle leeftijden",
-      "prijs": "€12",
-      "interval": "Eenmalig",
-      "laag": "Onbekend",
-      "bron": "Vue Hoorn",
-      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000592/5852"
+      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000500/5846"
     },
     {
       "datum": "2026-12-06",
@@ -235,23 +67,9 @@
     },
     {
       "datum": "2026-12-06",
-      "tijd": "10:30–12:30",
-      "titel": "Juf Braaksel en het Meesterbrein",
-      "beschrijving": "Juf Braaksel is terug en ze is... lief?! Dit klopt niet. Milou, Lotte, Lucas en Thijs geloven er niets van. Zaal 6 Voorpremière, Donald Duck, NL",
-      "categorie": "Film",
-      "locatie": "Vue Hoorn, Westfriese Parkweg 3",
-      "leeftijd": "Alle leeftijden",
-      "prijs": "€10",
-      "interval": "Onbekend",
-      "laag": "Onbekend",
-      "bron": "Vue Hoorn",
-      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000496/5856"
-    },
-    {
-      "datum": "2026-12-06",
-      "tijd": "12:30–14:56",
+      "tijd": "18:30–20:56",
       "titel": "Meet the Parents: Focker-In-Law",
-      "beschrijving": "In november worden komedielegende en Emmy-winnaar Ben Stiller en tweevoudig Oscar®-winnaar Robert De Niro herenigd in Meet the Parents: Focker-In-Law Zaal 1",
+      "beschrijving": "In november worden komedielegende en Emmy-winnaar Ben Stiller en tweevoudig Oscar®-winnaar Robert De Niro herenigd in Meet the Parents: Focker-In-Law Zaal 6",
       "categorie": "Film",
       "locatie": "Vue Hoorn, Westfriese Parkweg 3",
       "leeftijd": "Kind",
@@ -259,21 +77,7 @@
       "interval": "Onbekend",
       "laag": "Onbekend",
       "bron": "Vue Hoorn",
-      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000529/5849"
-    },
-    {
-      "datum": "2026-12-06",
-      "tijd": "11:00–13:12",
-      "titel": "Mémoire de fille – Orange the World",
-      "beschrijving": "Mémoire de fille volgt Annie Ernaux, die terugblikt op een bepalende zomer uit haar jeugd. De film is gebaseerd op haar gelijknamige autobiografische roman. Parijs, 2020. Wanneer schrijfster Annie Ernaux terugkeert naar de stad waar ze opgroeide, wordt ze geconfronteerd met de zomer van 1958, toen ze als zeventienjarige haar beschermde jeugd achter zich wilde laten. Tijdens een zomerkamp hoopt ze haar vrijheid te vin",
-      "categorie": "Film",
-      "locatie": "Cinema Oostereiland",
-      "leeftijd": "Kind",
-      "prijs": "Onbekend",
-      "interval": "Onbekend",
-      "laag": "Verzameling",
-      "bron": "inHoorn, Uitagenda",
-      "link": "https://www.inhoorn.nl/agenda-item/m-moire-de-fille-orange-the-world/"
+      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000529/5843"
     },
     {
       "datum": "2026-12-06",
@@ -284,7 +88,7 @@
       "locatie": "Vue Hoorn, Westfriese Parkweg 3",
       "leeftijd": "Kind",
       "prijs": "€12",
-      "interval": "Onbekend",
+      "interval": "Eenmalig",
       "laag": "Onbekend",
       "bron": "Vue Hoorn",
       "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000633/5080"
@@ -305,49 +109,21 @@
     },
     {
       "datum": "2026-12-06",
-      "tijd": "11:20–13:54",
-      "titel": "The Cat in the Hat (NL)",
-      "beschrijving": "Maak kennis met een geheel nieuwe Kat met de Hoed! In de wonderlijke en eigenaardige stijl van Dr. Seuss verschijnt The Cat in the Hat voor het eerst als animatiefilm in de bioscoop. Zaal 5 Donald Duck, NL",
-      "categorie": "Film",
-      "locatie": "Vue Hoorn, Westfriese Parkweg 3",
-      "leeftijd": "Kind",
-      "prijs": "€10",
-      "interval": "Onbekend",
-      "laag": "Onbekend",
-      "bron": "Vue Hoorn",
-      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000138/5853"
-    },
-    {
-      "datum": "2026-12-06",
-      "tijd": "14:00–17:19",
+      "tijd": "19:00–22:19",
       "titel": "The Hunger Games: Sunrise on the Reaping",
       "beschrijving": "The Hunger Games: Sunrise on the Reaping volgt een 16-jarige Haymitch uit District 12 de arena in voor wat de grootste Spelen ooit moeten worden. Zaal 7 D-Box, Dolby Atmos",
       "categorie": "Film",
       "locatie": "Vue Hoorn, Westfriese Parkweg 3",
       "leeftijd": "Jongere",
-      "prijs": "€12",
+      "prijs": "€13,25",
       "interval": "Onbekend",
       "laag": "Onbekend",
       "bron": "Vue Hoorn",
-      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000174/5847"
+      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000174/5837"
     },
     {
       "datum": "2026-12-06",
-      "tijd": "Onbekend",
-      "titel": "Unplugged: Pink Floyd, Janis Joplin & Nirvana - Zondagmiddagconcert",
-      "beschrijving": "Op zondagmiddag 6 december een nieuwe editie van Unplugged: drie bands spelen in de sfeer van de MTV Unplugged sessies. Op het programma staat de muziek van: Pink Floyd, Janis Joplin en Nirvana. Om 14:00 uur gaan de deuren open. Om 14:30 start de show! Tickets zijn nu verkrijgbaar: via deze link. In de jaren ’90 waren de MTV Unplugged sessies legendarisch. Wereldberoemde artiesten speelden hun grootste hits in een in",
-      "categorie": "Concert",
-      "locatie": "Manifesto",
-      "leeftijd": "Onbekend",
-      "prijs": "Onbekend",
-      "interval": "Eenmalig",
-      "laag": "Optreden",
-      "bron": "Manifesto",
-      "link": "https://manifesto-hoorn.nl/productie/unplugged/"
-    },
-    {
-      "datum": "2026-12-06",
-      "tijd": "15:40–18:10",
+      "tijd": "21:15–23:45",
       "titel": "Violent Night 2",
       "beschrijving": "Als je lief bent, krijg je cadeautjes met Kerstmis. Maar als je stout bent, krijg je je verdiende loon. Zaal 6",
       "categorie": "Film",
@@ -357,7 +133,7 @@
       "interval": "Onbekend",
       "laag": "Onbekend",
       "bron": "Vue Hoorn",
-      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000545/5850"
+      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000545/5842"
     },
     {
       "datum": "2026-12-07",
@@ -3091,6 +2867,20 @@
     },
     {
       "datum": "2026-12-12",
+      "tijd": "13:30–16:37",
+      "titel": "André Rieu's 2026 Christmas Concert: Let It Snow",
+      "beschrijving": "Vier de mooiste tijd van het jaar samen met André Rieu in de bioscoop met zijn kerstconcert 2026 ‘Let It Snow’. Zaal 7 Concert, Vue Music, NL, Dolby Atmos",
+      "categorie": "Film",
+      "locatie": "Vue Hoorn, Westfriese Parkweg 3",
+      "leeftijd": "Alle leeftijden",
+      "prijs": "€14,50",
+      "interval": "Eenmalig",
+      "laag": "Onbekend",
+      "bron": "Vue Hoorn",
+      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000384/2858"
+    },
+    {
+      "datum": "2026-12-12",
       "tijd": "20:30–22:00",
       "titel": "Daan van der Hoeven",
       "beschrijving": "Daan van der Hoeven heeft zijn leven op orde. Voor zijn doen. Hij is niet meer zo depressief, komt ‘s ochtends zowaar zijn bed uit en schijnt zo nu en dan best gelukkig te zijn. Maar hoe doe je dat, gewoon een beetje gelukkig zijn als je jezelf steeds opnieuw moet uitvinden?",
@@ -3176,6 +2966,20 @@
     },
     {
       "datum": "2026-12-12",
+      "tijd": "14:40–16:40",
+      "titel": "Juf Braaksel en het Meesterbrein",
+      "beschrijving": "Juf Braaksel is terug en ze is... lief?! Dit klopt niet. Milou, Lotte, Lucas en Thijs geloven er niets van. Zaal 4 Donald Duck, NL",
+      "categorie": "Film",
+      "locatie": "Vue Hoorn, Westfriese Parkweg 3",
+      "leeftijd": "Alle leeftijden",
+      "prijs": "€10",
+      "interval": "Onbekend",
+      "laag": "Onbekend",
+      "bron": "Vue Hoorn",
+      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000496/5478"
+    },
+    {
+      "datum": "2026-12-12",
       "tijd": "10:30–15:00",
       "titel": "Kerstmarkt door Soli Deo Gloria",
       "beschrijving": "Voor de 29ste keer organiseert Oratoriumvereniging Soli Deo Gloria de jaarlijkse, sfeervolle kerstmarkt . Ieder jaar opnieuw staat de markt garant voor sfeer en kwaliteit. Bij binnenkomst is de inrichting van de prachtig opgemaakte tafels een lust voor het oog. Mooie muziek en heerlijke geuren komen je tegemoet en laaggeprijsde artikelen maken de markt een evenement waar veel mensen ieder jaar weer naar uitkijken. Di",
@@ -3229,6 +3033,20 @@
       "laag": "Reeks",
       "bron": "Bibliotheek",
       "link": "https://www.bibliotheekhoorn.nl/doen/Agenda/AmnestyInternational.html"
+    },
+    {
+      "datum": "2026-12-12",
+      "tijd": "11:00–14:19",
+      "titel": "The Hunger Games: Sunrise on the Reaping",
+      "beschrijving": "The Hunger Games: Sunrise on the Reaping volgt een 16-jarige Haymitch uit District 12 de arena in voor wat de grootste Spelen ooit moeten worden. Zaal 4 Soft Sound Screening",
+      "categorie": "Film",
+      "locatie": "Vue Hoorn, Westfriese Parkweg 3",
+      "leeftijd": "Jongere",
+      "prijs": "€12",
+      "interval": "Onbekend",
+      "laag": "Onbekend",
+      "bron": "Vue Hoorn",
+      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000174/5463"
     },
     {
       "datum": "2026-12-13",
@@ -3428,7 +3246,7 @@
     },
     {
       "datum": "2026-12-17",
-      "tijd": "17:00",
+      "tijd": "17:00–22:00",
       "titel": "Lumos:A Classical Christmas Candlelight Experience",
       "beschrijving": "Type Optreden Het optreden tijdens dit evenement wordt verzorgd door een Strijktrio 🎻 Muzikale selectie: • It’s Beginning To Look A Lot Like Christmas • Featuring Key Moments And Soundtracks From Home Alone • Love Actually, Portuguese Love Theme • The Holiday • Movements From The Nutcracker • Fairytale Of New York • Christmas Carol Medley • All I Want For Christmas Is You • Last Christmas • The Snowman, Walking In T",
       "categorie": "Klassiek",
@@ -3437,8 +3255,8 @@
       "prijs": "Onbekend",
       "interval": "Onbekend",
       "laag": "Optreden, Verzameling",
-      "bron": "Uitagenda, Oosterkerk",
-      "link": "https://westfrieseuitagenda.nl/agenda/17-12-2026-lumosa-classical-christmas-candlelight-experience/"
+      "bron": "inHoorn, Uitagenda, Oosterkerk",
+      "link": "https://www.inhoorn.nl/agenda-item/lumos-a-classical-christmas-candlelight-experience/"
     },
     {
       "datum": "2026-12-17",
@@ -3556,14 +3374,14 @@
       "datum": "2026-12-19",
       "tijd": "20:15–22:20",
       "titel": "ABBA GOLD EUROPE",
-      "beschrijving": "Alle ABBA songs in een wervelende show ABBA GOLD EUROPE is een hommage aan de muziek van Abba in originele vorm: twee vrouwen, fantastische liedjes en een rock-‘n-rollband die niet te versmaden is. Met originele leden uit de cast van de Mamma Mia ...",
+      "beschrijving": "ABBA GOLD EUROPE is een hommage aan de muziek van Abba in originele vorm: twee vrouwen, fantastische liedjes en een rock-‘n-rollband die niet te versmaden is. Met originele leden uit de cast van de Mamma Mia musical London. Het wordt een waar feest met alle klassiekers Dancing Queen, The Winner Takes It All, Waterloo, Take A Chance On Me … en zoveel meer.",
       "categorie": "Rock",
       "locatie": "Schouwburg Het Park",
       "leeftijd": "Onbekend",
       "prijs": "€32,50",
       "interval": "Eenmalig",
       "laag": "Optreden, Verzameling",
-      "bron": "Het Park, Uitagenda",
+      "bron": "Het Park, inHoorn, Uitagenda",
       "link": "https://hetpark.nl/agenda/abba-gold-europe-10355800/"
     },
     {
@@ -3610,7 +3428,7 @@
     },
     {
       "datum": "2026-12-19",
-      "tijd": "11:00",
+      "tijd": "11:00–12:35",
       "titel": "Missie Muizenjacht",
       "beschrijving": "Een hartverwarmend kerstavontuur voor jong en oud over een muizenfamilie die hun huis moet verdedigen tegen onverwachte menselijke bezoekers. Een gezin trekt naar het verlaten huis van een tante om samen kerst te vieren op het platteland. Wat ze niet weten, is dat het huis al bewoond wordt door een eigenzinnige muizenfamilie die zich eveneens opmaakt voor de feestdagen. Geen van beide families is van plan te vertrekk",
       "categorie": "Film",
@@ -3619,8 +3437,8 @@
       "prijs": "Onbekend",
       "interval": "Onbekend",
       "laag": "Verzameling",
-      "bron": "Uitagenda",
-      "link": "https://westfrieseuitagenda.nl/agenda/19-12-2026-missie-muizenjacht/"
+      "bron": "inHoorn, Uitagenda",
+      "link": "https://www.inhoorn.nl/agenda-item/missie-muizenjacht-2/"
     },
     {
       "datum": "2026-12-19",
@@ -3660,8 +3478,8 @@
       "leeftijd": "Onbekend",
       "prijs": "€22",
       "interval": "Eenmalig",
-      "laag": "Optreden",
-      "bron": "Het Park",
+      "laag": "Optreden, Verzameling",
+      "bron": "Het Park, Uitagenda",
       "link": "https://hetpark.nl/agenda/compagnia-baccala-10355801/"
     },
     {
@@ -3705,6 +3523,20 @@
       "laag": "Optreden",
       "bron": "Stoomtram",
       "link": "https://www.stoomtram.nl/kerst-expres/"
+    },
+    {
+      "datum": "2026-12-20",
+      "tijd": "12:30",
+      "titel": "Missie Muizenjacht",
+      "beschrijving": "Een hartverwarmend kerstavontuur voor jong en oud over een muizenfamilie die hun huis moet verdedigen tegen onverwachte menselijke bezoekers. Een gezin trekt naar het verlaten huis van een tante om samen kerst te vieren op het platteland. Wat ze niet weten, is dat het huis al bewoond wordt door een eigenzinnige muizenfamilie die zich eveneens opmaakt voor de feestdagen. Geen van beide families is van plan te vertrekk",
+      "categorie": "Film",
+      "locatie": "Cinema Oostereiland",
+      "leeftijd": "Alle leeftijden",
+      "prijs": "Onbekend",
+      "interval": "Onbekend",
+      "laag": "Verzameling",
+      "bron": "Uitagenda",
+      "link": "https://westfrieseuitagenda.nl/agenda/20-12-2026-missie-muizenjacht/"
     },
     {
       "datum": "2026-12-20",
@@ -8508,6 +8340,20 @@
     },
     {
       "datum": "2027-12-02",
+      "tijd": "Onbekend",
+      "titel": "Pieten Expres",
+      "beschrijving": "De rit duurt circa 2 uur.",
+      "categorie": "Onbekend",
+      "locatie": "Museumstoomtram, Van Dedemstraat 8",
+      "leeftijd": "Kind",
+      "prijs": "Onbekend",
+      "interval": "Onbekend",
+      "laag": "Optreden",
+      "bron": "Stoomtram",
+      "link": "https://www.stoomtram.nl/pietenexpres/"
+    },
+    {
+      "datum": "2027-12-05",
       "tijd": "Onbekend",
       "titel": "Pieten Expres",
       "beschrijving": "De rit duurt circa 2 uur.",
