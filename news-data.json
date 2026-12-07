@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-06T16:19:51.717Z",
+  "updated": "2026-12-07T01:10:24.757Z",
   "failedSources": [
     {
       "id": "hoornactueel",
       "label": "HoornActueel",
-      "error": "HTTP 403"
+      "error": "fetch failed"
     },
     {
       "id": "onswestfriesland",
@@ -18,103 +18,103 @@
       "label": "Hoornnieuws",
       "items": [
         {
-          "title": "Hoornse raad beslist over nieuwe naam voor stichting achter scholen en opvang",
-          "link": "https://hoornnieuws.nl/2026/12/06/hoorn-statutenwijziging-scio-december-2026/",
-          "pubDate": "Sun, 06 Dec 2026 15:20:02 +0000",
-          "description": "HOORN – De gemeenteraad van Hoorn beslist donderdag 10 december over een wijziging bij SCIO, de organisatie achter scholen en kinderopvanglocaties in West-Friesland. De overkoepelende stichting wil verder onder de naam Stichting SCIO. Het bestuur wil dat de namen van de stichting en haar onderdelen beter op elkaar aansluiten. Stichting Talent en Stichting Kinderopvang West-Friesland werken sinds 2020 onder gezamenlijk bestuur en toezicht. In het voorstel wordt Stichting Talent voortaan SCIO voor Onderwijs en Stichting Kinderopvang West-Friesland krijgt de naam SCIO voor Kinderopvang. De raad stemde in juni al in met de statutenwijziging van de onderwijsstichting. Donderdag gaat het om de reg",
-          "categories": [
-            "Gemeentenieuws",
-            "Hoorn"
-          ]
-        },
-        {
-          "title": "Bekende en beginnende comedians delen het podium in Hoorn",
-          "link": "https://hoornnieuws.nl/2026/12/06/hoorn-lacht-open-mic-theater-het-pakhuis-18-december-2026/",
-          "pubDate": "Sun, 06 Dec 2026 13:45:03 +0000",
-          "description": "HOORN – Verwacht op vrijdag 18 december zes tot acht comedians op het podium van Theater Het Pakhuis. Tijdens de maandelijkse avond Hoorn Lacht maken ervaren stand-uppers en nieuw talent hun opwachting. De voorstelling begint om 20.00 uur aan Onder de Boompjes 21 in de Hoornse binnenstad. Het gezelschap wisselt van editie tot editie. Daardoor kom je op één avond verschillende stijlen tegen. De comedians delen het podium en krijgen ieder de microfoon. Wie met een groep van zes of meer wil komen, kan volgens het theater vooraf contact opnemen om bij elkaar te zitten. Kaarten zijn via de website van Het Pakhuis verkrijgbaar. Bij elk kaartje zit één drankje naar keuze. Via de kaartverkoop kun je",
+          "title": "Camera uitproberen bij Foto Coenstad in Hoorn",
+          "link": "https://hoornnieuws.nl/2026/12/07/camera-uitproberen-foto-coenstad-hoorn-11-december-2026/",
+          "pubDate": "Mon, 07 Dec 2026 01:10:03 +0000",
+          "description": "HOORN – Wie wil weten welk objectief past bij een portret of een foto in weinig licht, kan vrijdag 11 december terecht bij Foto Coenstad. De winkel aan de Gedempte Turfhaven 38 houdt twee gratis bijeenkomsten over fotografie. Aanmelden kan tot en met woensdag 9 december. Een fotograaf van Canon legt uit welke camera’s, lenzen en accessoires je in verschillende omstandigheden kunt gebruiken. Daarna kunnen bezoekers vragen stellen en zelf camera’s uit de EOS R-serie en verschillende objectieven proberen. Zo kun je bijvoorbeeld voelen hoe een camera met een andere lens in de hand ligt. De eerste sessie begint om 11.00 uur en de tweede om 14.00 uur. De dag duurt volgens de agenda van Kom naar Ho",
           "categories": [
             "Cultuur",
             "Hoorn"
           ]
         },
         {
-          "title": "Kinderen kiezen zelf een stukje hout uit op de eerste kerstmarkt van MAK Blokweer",
-          "link": "https://hoornnieuws.nl/2026/12/06/kerstmarkt-mak-blokweer-blokker-13-december-2026/",
-          "pubDate": "Sun, 06 Dec 2026 13:15:02 +0000",
-          "description": "BLOKKER – Op zondag 13 december houdt MAK Blokweer voor het eerst een kerstmarkt. Van 10.00 tot 16.00 uur kunnen bezoekers terecht bij het natuur- en milieueducatiecentrum aan Kloosterhout 1-2. De markt speelt zich af op het plein en binnen. Ook het vernieuwde lunchcafé is open. Kinderen mogen op het terrein een stukje hout uitzoeken. Een houtdraaier laat daarna zien wat je ermee kunt maken en draait er voor hen gratis een kerstboompje of paddenstoel van. Zo zien ze hoe hun eigen stuk hout verandert terwijl de houtdraaier aan het werk is. Wie liever zelf aan de slag gaat, kan onder begeleiding een kerstversiering maken van zoutdeeg. Die activiteit kost een klein bedrag en is los te boeken vi",
+          "title": "Van brommers tot TikTok in het Museum van de 20e Eeuw",
+          "link": "https://hoornnieuws.nl/2026/12/06/nozem-tiktok-museum-twintigste-eeuw-hoorn-december-2026/",
+          "pubDate": "Sun, 06 Dec 2026 23:05:02 +0000",
+          "description": "HOORN – Van brommers en vetkuiven tot gabbers, MSN en TikTok. Het Museum van de 20e Eeuw laat op het Oostereiland zien hoe Nederlandse jongeren sinds de jaren vijftig hun eigen stijl vonden. De tentoonstelling Jong! is volgens de actuele museumagenda te zien tot en met 4 april 2027. Bezoekers komen onderweg onder meer oude brommers, kleding, platenhoezen en spelletjes tegen. De jaren tachtig brengen de walkman en Doe Maar, de jaren negentig gabbers en flippo’s. Daarna komen de eerste online ontmoetingsplekken en de opkomst van de smartphone aan bod. Het museum wil met de expositie ook laten zien hoe muziek, mode en techniek bepalen waar jongeren elkaar ontmoeten en hoe zij zich van eerdere g",
+          "categories": [
+            "Cultuur",
+            "Hoorn"
+          ]
+        },
+        {
+          "title": "Extra ochtendbus naar bedrijventerrein Zevenhuis in Zwaag",
+          "link": "https://hoornnieuws.nl/2026/12/06/extra-bussen-hoorn-zwaag-zevenhuis-december-2026/",
+          "pubDate": "Sun, 06 Dec 2026 21:25:03 +0000",
+          "description": "ZWAAG – Wie ’s ochtends met de bus naar bedrijventerrein Zevenhuis reist, krijgt er een rit bij. In de nieuwe dienstregeling van Connexxion rijdt de bus van 7.48 uur op lijn 131 door naar halte Zevenhuis in Zwaag. De aangepaste dienstregeling gaat in op zondag 13 december. Lijn 131 verbindt station Hoorn met Wervershoof en Andijk en krijgt meer ritten in de spits. Ook op de route tussen Hoorn en de noordkant van West-Friesland verandert het aanbod. Lijn 134 tussen Hoorn, Abbekerk en Wieringerwerf rijdt overdag buiten de spits. In de spits nemen de lijnen 141 en 235 de bediening over. Lijn 235 rijdt in de ochtend- en middagspits voortaan in beide richtingen tussen station Hoorn en het busstat",
+          "categories": [
+            "Hoorn",
+            "Verkeer"
+          ]
+        },
+        {
+          "title": "Vogelwerkgroep komt donderdag samen in de Kersenboogerd",
+          "link": "https://hoornnieuws.nl/2026/12/06/vogelwerkgroep-kersenboogerd-hoorn-december-2026/",
+          "pubDate": "Sun, 06 Dec 2026 20:30:03 +0000",
+          "description": "HOORN – De Vogelwerkgroep van KNNV Hoorn en West-Friesland komt donderdag 10 december bijeen in Wijkcentrum Kersenboogerd. De avond begint om 20.00 uur. Het wijkcentrum zit aan de Brederodegracht 1 in Hoorn. De vogelwerkgroep houdt haar bijeenkomsten binnen doorgaans op de tweede donderdag van de maand. Wie een onderwerp wil aandragen voor de agenda, kan contact opnemen via de activiteitenpagina van de vereniging. Daar staan ook de contactgegevens voor wie meer wil weten over de avond. De Hoornse afdeling van de natuurvereniging bewaart verslagen van eerdere bijeenkomsten op de website. Daar is ook informatie te vinden over het werk van de groep, bijvoorbeeld rond ijsvogels en de aanleg van ",
           "categories": [
             "Agenda / Evenementen",
             "Hoorn"
           ]
         },
         {
-          "title": "Nieuwe verkeerstellingen in januari voor bouwplannen in het Eikstraatkwartier",
-          "link": "https://hoornnieuws.nl/2026/12/06/eikstraatkwartier-hoorn-190-woningen-plannen-december-2026/",
-          "pubDate": "Sun, 06 Dec 2026 11:25:03 +0000",
-          "description": "HOORN – In het Eikstraatkwartier wordt in januari 2027 opnieuw verkeer geteld. De tellingen horen bij het onderzoek naar de gevolgen van de bouwplannen voor verkeer en parkeren in de buurt. Deze maand wil de ontwikkelcombinatie met een werkgroep van buurtbewoners bespreken hoe het onderzoek verdergaat. De plannen gaan uit van ongeveer 190 woningen, verdeeld over drie plekken. Het gaat om locaties aan de Abbingstraat en Wilhelminalaan en bij het RAC-parkeerterrein. In dezelfde buurt wordt ook gewerkt aan plannen voor de Mariaschool en het Montessori Kindcentrum. De gemeente wil de schets voor de wijk in het eerste kwartaal van 2027 uitwerken tot een voorlopig ontwerp. Het verkeersonderzoek mo",
-          "categories": [
-            "Gemeentenieuws",
-            "Hoorn"
-          ]
-        },
-        {
-          "title": "Franse komedie Camembert draait in voorpremière in Hoorn",
-          "link": "https://hoornnieuws.nl/2026/12/06/camembert-cinema-oostereiland-hoorn-voorpremiere-15-december-2026/",
-          "pubDate": "Sun, 06 Dec 2026 11:10:03 +0000",
-          "description": "HOORN – Cinema Oostereiland vertoont dinsdag 15 december de Franse komedie Camembert in voorpremière. De film begint om 20.30 uur in zaal 1 van de bioscoop aan de Krententuin 25 en duurt 92 minuten. De film volgt Stan, die voor het eerst op bezoek gaat bij de familie van zijn vriendin Cléo. Op hun landgoed vieren ze de verjaardag van haar moeder. Stan voelt zich al ongemakkelijk tussen de welgestelde familieleden. Wanneer Trivial Pursuit op tafel komt, wordt het kennismaken er voor hem niet makkelijker op. De titel verwijst naar het ronde speelstuk waarin spelers hun gekleurde partjes verzamelen. Camembert is de eerste speelfilm van Matthieu Rumani en Nicolas Slomka. Kristin Scott Thomas, Al",
-          "categories": [
-            "Cultuur",
-            "Hoorn"
-          ]
-        },
-        {
-          "title": "Bouwkeet in de Kersenboogerd wordt deze winter een plek voor koffie en een praatje",
-          "link": "https://hoornnieuws.nl/2026/12/06/koffie-en-praatje-bouwkeet-aletta-jacobsstraat-hoorn/",
-          "pubDate": "Sun, 06 Dec 2026 09:30:02 +0000",
-          "description": "HOORN – In de Kersenboogerd kunnen buurtbewoners deze winter op woensdagochtend terecht voor koffie en een gesprek. Aannemer Hemubo heeft daarvoor een bouwkeet aan de Aletta Jacobsstraat beschikbaar gesteld. De deur gaat op woensdag om 11.00 uur open. De koffieochtend duurt tot 12.30 uur. De bijeenkomsten zijn opgezet door Koffie en ’n Praatje, stichting AyúdaMe, buurtverbinder Prince en de Scootmobielgroep Hoorn en omstreken. Ze willen het makkelijker maken om mensen uit de buurt te leren kennen. Wie zin heeft in gezelschap kan binnenlopen, ook zonder lid te zijn van de scootmobielgroep. Hemubo werkt sinds oktober in de buurt voor woningcorporatie Intermaris. De keet doet in de wintermaande",
+          "title": "Loop woensdag binnen voor koffie in ontmoetingscafé De Verbinding",
+          "link": "https://hoornnieuws.nl/2026/12/06/ontmoetingscafe-de-verbinding-hoorn-9-december-2026/",
+          "pubDate": "Sun, 06 Dec 2026 20:05:03 +0000",
+          "description": "HOORN – Wie woensdag 9 december zin heeft in een praatje of even de deur uit wil, kan binnenlopen bij ontmoetingscafé De Verbinding. Vrijwilligers van De Hoofdzaak ontvangen bezoekers van 13.30 tot 16.00 uur in de kapel aan de Wilhelminalaan 2. Je kunt aanschuiven voor koffie of thee en kennismaken met andere bezoekers. Wie liever rustig een tijdschrift leest, kan ook gewoon binnenkomen. De vrijwilligers horen het graag als bezoekers zelf een idee hebben voor een activiteit in de kapel. Komt woensdagmiddag niet uit? In de agenda van De Hoofdzaak staat ook een inloop op donderdag 10 december, van 9.30 tot 12.00 uur. Volgens de organisatie is het café doorgaans elke woensdagmiddag en op donder",
           "categories": [
             "Hoorn",
-            "Regionieuws"
+            "Lokaal Nieuws"
           ]
         },
         {
-          "title": "Cabaret over leven met pubers komt woensdag naar Hoorn",
-          "link": "https://hoornnieuws.nl/2026/12/06/tis-hier-geen-hotel-3-het-park-hoorn-9-december-2026/",
-          "pubDate": "Sun, 06 Dec 2026 09:10:02 +0000",
-          "description": "HOORN – In Schouwburg Het Park draait het woensdagavond 9 december om het leven met pubers. De voorstelling Tis Hier Geen Hotel 3 keert terug in het theater en begint om 20.15 uur in de grote zaal Hamlet. In het derde deel worden de kinderen ouder en schuiven de ruzies thuis mee. Ze regelen zelf een bijbaan en kunnen hun belastingformulier invullen, maar die wasmand blijft lastig. Ouders proberen intussen te begrijpen wat al die nieuwe woorden betekenen en wanneer ze zich ergens wel of niet mee moeten bemoeien. De cabaretvoorstelling komt voort uit het platform van Saskia Smith en Martine de Vente, dat verhalen deelt over opgroeien en opvoeden. Het Park richt de avond ook op bezoekers die ze",
+          "title": "Westfriezen wint op het veld én in de zaal, ADOS pakt uitzege",
+          "link": "https://hoornnieuws.nl/2026/12/06/sportweekend-hoorn-5-6-december-2026/",
+          "pubDate": "Sun, 06 Dec 2026 19:50:02 +0000",
+          "description": "HOORN – Westfriezen heeft zondag in Zwaag met 3–1 gewonnen van Assendelft. Zaterdag won De Blokkers met 5–4 bij Wieringermeer. De vrouwen van De Blokkers verloren met 0–1 van FC Aalsmeer en Zwaluwen ’30 speelde bij Reiger Boys met 1–1 gelijk. De meiden O15-1 van Westfriezen wonnen met 4–1 bij Jong Holland. Hollandia verloor zondag met 1–0 bij ADO ’20. De mannen van Always Forward verloren met 2–0 bij FC Abcoude, terwijl de vrouwen met 5–1 wonnen bij FC Tilburg. Hollandia O21 won zaterdag met 7–0 bij DEM O21. Ook bij het handbal ging het goed met Westfriezen. De eerste vrouwenploeg versloeg DSS DS3 met 30–26. Westfriezen DB1 won met 21–14 van Hugo Girls DB1. De korfballers van ADOS wonnen zat",
+          "categories": [
+            "Hoorn",
+            "Sport"
+          ]
+        },
+        {
+          "title": "Bewoners van azc Hoorn geven hun eerste concert op winterfeest",
+          "link": "https://hoornnieuws.nl/2026/12/06/winterfeest-azc-johannes-poststraat-hoorn-10-december-2026/",
+          "pubDate": "Sun, 06 Dec 2026 19:20:03 +0000",
+          "description": "HOORN – Bewoners van het asielzoekerscentrum in Hoorn treden donderdag 10 december voor het eerst samen op. Het concert is onderdeel van een winterfeest aan de Johannes Poststraat. Ook mensen uit de buurt zijn welkom. Het programma loopt van 16.00 tot 19.00 uur. De deelnemers aan het winterconcert hebben de afgelopen weken muziekles gevolgd. Tijdens het feest laten ze horen waar ze aan hebben gewerkt. Naast het optreden staan er andere activiteiten op het programma en zijn er hapjes. De organisatie zet koffie klaar voor mensen die langskomen. Het winterfeest is bedoeld als gelegenheid om de bewoners en omwonenden met elkaar in contact te brengen. Bezoekers mogen familie, vrienden en buren me",
           "categories": [
             "Cultuur",
             "Hoorn"
           ]
         },
         {
-          "title": "Firma Mes speelt relatiedrama Wapens in Hoorn",
-          "link": "https://hoornnieuws.nl/2026/12/06/firma-mes-wapens-het-park-hoorn-8-december-2026/",
-          "pubDate": "Sun, 06 Dec 2026 07:10:03 +0000",
-          "description": "HOORN – Theatergezelschap Firma Mes speelt dinsdag 8 december de voorstelling Wapens in Schouwburg Het Park. Het stuk gaat over twee vrouwen die verliefd worden en een gezin beginnen. Als een van hen in de defensiesector gaat werken, dringt haar werk steeds verder door in hun leven samen. De hoofdpersonen Raya en Iris ontmoeten elkaar bij een opruimactie. In het begin kan het gesprek alle kanten op, van Finse grammatica tot Cleopatra. Later krijgen ze thuis heel andere vragen op tafel. Wat betekent veiligheid voor henzelf, en hoever ga je om te beschermen wat je lief is? Nadia Amin en Roos Eijmers spelen de hoofdrollen. Nic Bruckman schreef de tekst en Thomas Schoots regisseert. Voor de voor",
+          "title": "Basisschoolleerlingen kunnen donderdag gratis schaatsen in Hoorn",
+          "link": "https://hoornnieuws.nl/2026/12/06/schoolschaatsen-de-westfries-hoorn-basisscholen-10-december-2026/",
+          "pubDate": "Sun, 06 Dec 2026 19:00:03 +0000",
+          "description": "Basisschoolleerlingen uit Hoorn en omgeving kunnen donderdag 10 december gratis het ijs op bij De Westfries. Het schoolschaatsen duurt van 17.00 tot 18.00 uur. Er is plek voor maximaal 500 kinderen. De eerste 250 aanmelders mogen ook gratis schaatsen huren. Vooraf aanmelden is nodig. De organisatie heeft de uitnodiging naar de basisscholen gestuurd. Heb je thuis nog niets gehoord? Vraag dan op school of bij de gymdocent hoe je je kind kunt aanmelden. Je kind kan alleen meedoen of samen met klasgenoten. De organisatie zorgt voor helmen. Neem zelf handschoenen en warme sportkleding mee. De ijsbaan staat aan de Westfriese Parkweg 5. Na het schoolschaatsen mogen deelnemers met één begeleider gra",
           "categories": [
-            "Cultuur",
-            "Hoorn"
+            "Hoorn",
+            "Sport"
           ]
         },
         {
-          "title": "Hoorn nodigt inwoners uit voor nieuwjaarsreceptie in het stadhuis",
-          "link": "https://hoornnieuws.nl/2026/12/06/hoorn-nieuwjaarsreceptie-stadhuis-5-januari-2027/",
-          "pubDate": "Sun, 06 Dec 2026 07:05:03 +0000",
-          "description": "HOORN – Inwoners van de gemeente Hoorn kunnen op dinsdag 5 januari samen het nieuwe jaar inluiden. Het gemeentebestuur houdt dan de nieuwjaarsreceptie in het stadhuis aan de Nieuwe Steen 1. De deuren gaan om 19.30 uur open. Bij binnenkomst staat er koffie en thee klaar. Om 20.00 uur begint het programma met een optreden van Daan Appelman. De zanger is bekend van The Voice of Holland. Na zijn optreden spreekt burgemeester Jan Nieuwenburg de bezoekers toe. Daarna volgt een gezamenlijke toost op 2027. Vanaf 20.20 uur is er tijd om elkaar te ontmoeten en bij te praten met een hapje en een drankje. Om 21.30 uur is de receptie afgelopen. De uitnodiging geldt voor alle inwoners van de gemeente. Wie",
+          "title": "RC West-Friesland verslaat Smugglers/Cas met 31–22 in Zwaag",
+          "link": "https://hoornnieuws.nl/2026/12/06/rc-west-friesland-smugglers-cas-31-22-rugby-zwaag-6-december-2026/",
+          "pubDate": "Sun, 06 Dec 2026 17:10:02 +0000",
+          "description": "De rugbyers van RC West-Friesland hebben zondag op sportpark Risdam in Zwaag gewonnen van Smugglers/Cas. De thuisploeg versloeg het combinatieteam met 31–22. Het duel telde mee voor de derde klasse Noordwest. Voor West-Friesland was het de derde overwinning in acht competitiewedstrijden. Vorige week verloor de ploeg op bezoek bij RC Nieuwegein nog met 17–7. In Zwaag vielen zondag meer punten en hield de thuisploeg er een voorsprong van negen punten aan over. Met de winst staat West-Friesland zesde in de competitie. De ploeg heeft vijftien punten. Smugglers/Cas heeft vijf punten uit zeven wedstrijden. De competitiestand en het programma van Rugby Nederland vermelden de uitslag. Daar staat voo",
           "categories": [
-            "Gemeentenieuws",
-            "Hoorn"
+            "Hoorn",
+            "Sport"
           ]
         },
         {
-          "title": "Linda Maarseveen zingt op de Roode Steen in Hoorn",
-          "link": "https://hoornnieuws.nl/2026/12/06/linda-maarseveen-dj-e1-roode-steen-hoorn-18-december-2026/",
-          "pubDate": "Sun, 06 Dec 2026 05:30:03 +0000",
-          "description": "HOORN – Zangeres Linda Maarseveen treedt vrijdag 18 december op bij The 80’s aan de Roode Steen. Ze staat samen met dj E1 in het programma van de vrijdagmiddagborrel. Volgens de agenda van Kom naar Hoorn begint de avond om 18.00 uur en is de toegang gratis. Maarseveen zingt soul en treedt ook op met een ode aan Tina Turner. Op haar eigen website noemt ze verder jazz, Franse chansons en Nederlandstalige nummers als onderdeel van haar repertoire. Welke nummers ze vrijdag in Hoorn zingt, staat in de aankondiging nog niet vermeld. The 80’s zit aan Roode Steen 6, in de binnenstad. Een tijdstip voor het afzonderlijke optreden van Maarseveen of de set van dj E1 is nog niet aangekondigd. Bronnen Kom",
+          "title": "Verkeer woensdag langs werkvak op Kerkewagen in Hoorn",
+          "link": "https://hoornnieuws.nl/2026/12/06/kerkewagen-hoorn-platenbaan-kabelwerk-9-december-2026/",
+          "pubDate": "Sun, 06 Dec 2026 17:00:03 +0000",
+          "description": "Op de Kerkewagen in Hoorn wordt woensdag 9 december gewerkt aan kabels en leidingen. Rond nummer 27 gaat de gewone rijbaan bij het werkvak dicht. De gemeente plant het werk van 07.00 tot 16.00 uur. Wie door de straat rijdt, wordt ter hoogte van het werkvak over een tijdelijke platenbaan geleid. Die loopt over een deel van de stoep en het groen naast de rijbaan. Via die voorziening kan verkeer langs de werkplek. Let bij het passeren op de tijdelijke aanwijzingen. De gemeente Hoorn heeft de afsluiting en de platenbaan opgenomen in de verkeersplanning van het Nationaal Dataportaal Wegverkeer . Het gaat om melding 648332. Op de gemeentelijke pagina over werkzaamheden staat de kaart met de actuel",
           "categories": [
-            "Cultuur",
-            "Hoorn"
+            "Hoorn",
+            "Verkeer"
           ]
         }
       ]
@@ -123,6 +123,20 @@
       "id": "hoornsdagblad",
       "label": "Hoornsdagblad",
       "items": [
+        {
+          "title": "ADO '20 wint nipt van Hollandia in matig duel",
+          "link": "https://www.hoornsdagblad.nl/sport/ado-20-wint-nipt-van-hollandia-in-matig-duel",
+          "pubDate": "Sun, 06 Dec 2026 23:20:49 +0100",
+          "description": "HEEMSKERK – ADO '20 heeft in de Derde Divisie A met 1-0 gewonnen van Hollandia. Daan Boerlage maakte kort na rust het enige doelpunt met een vrije trap die via een verdediger in het doel belandde. Door de nederlaag laat Hollandia in de onderste regionen een kans liggen om dichter bij de middenmoot [...]",
+          "categories": []
+        },
+        {
+          "title": "Reiger Boys en Zwaluwen '30 geven elkaar niets toe in topper",
+          "link": "https://www.hoornsdagblad.nl/sport/reiger-boys-en-zwaluwen-30-geven-elkaar-niets-toe-in-topper",
+          "pubDate": "Sun, 06 Dec 2026 18:48:35 +0100",
+          "description": "HEERHUGOWAARD – Reiger Boys en Zwaluwen '30 hebben zaterdagmiddag met 1-1 gelijkgespeeld op sportpark De Wending. Joep Rive zette de bezoekers na rust op voorsprong, waarna Sercan Yilmaz tien minuten voor tijd de gelijkmaker maakte. Gezien het spelbeeld was het gelijkspel tussen de nummers één en [...]",
+          "categories": []
+        },
         {
           "title": "Nieuw seizoen met smartphone fotografiecursussen",
           "link": "https://www.hoornsdagblad.nl/regio/nieuw-seizoen-met-smartphone-fotografiecursussen",
@@ -248,20 +262,6 @@
           "pubDate": "Wed, 02 Dec 2026 11:59:09 +0100",
           "description": "NOORD-HOLLAND - De provincie Noord-Holland heeft de ontwerp-evaluatie van de Kaderrichtlijn Water vastgesteld en werkt aan een gerichte aanpak voor de periode 2028–2033.De provincie neemt aanvullende maatregelen en actualiseert doelen op basis van nieuwe kennis. Niet alle doelen voor schoon grond- [...]",
           "categories": []
-        },
-        {
-          "title": "Kersenboogerd dreigt 110 parkeerplekken kwijt te raken",
-          "link": "https://www.hoornsdagblad.nl/gemeente/kersenboogerd-dreigt-110-parkeerplekken-kwijt-te-raken",
-          "pubDate": "Wed, 02 Dec 2026 10:26:10 +0100",
-          "description": "HOORN - In het eerste deel van de Hoornse wijk Kersenboogerd dat op de schop gaat, rond Patio, Pergola en Prieel, blijven in het voorlopig ontwerp 355 parkeerplaatsen over. Nu zijn dat er 465. Raadsfractie Hart van Hoorn wil van het college weten of dat genoeg is voor de bewoners.Groener en [...]",
-          "categories": []
-        },
-        {
-          "title": "Wonderlijke Winterwandeling in Hoorn groter dan ooit",
-          "link": "https://www.hoornsdagblad.nl/uitgaan/wonderlijke-winterwandeling-in-hoorn-groter-dan-ooit",
-          "pubDate": "Wed, 02 Dec 2026 09:30:04 +0100",
-          "description": "HOORN - Op zondag 27 december organiseert het Westfries Museum weer de Wonderlijke Winterwandeling. Tijdens deze bijzondere wandeling komt de geschiedenis van Hoorn op allerlei plekken in de stad tot leven. Bezoekers wandelen langs monumentale gebouwen en sfeervolle locaties, waar ambachtslieden, [...]",
-          "categories": []
         }
       ]
     },
@@ -269,6 +269,20 @@
       "id": "hoornsdagblad-sport",
       "label": "Hoornsdagblad",
       "items": [
+        {
+          "title": "ADO '20 wint nipt van Hollandia in matig duel",
+          "link": "https://www.hoornsdagblad.nl/sport/ado-20-wint-nipt-van-hollandia-in-matig-duel",
+          "pubDate": "Sun, 06 Dec 2026 23:20:49 +0100",
+          "description": "HEEMSKERK – ADO '20 heeft in de Derde Divisie A met 1-0 gewonnen van Hollandia. Daan Boerlage maakte kort na rust het enige doelpunt met een vrije trap die via een verdediger in het doel belandde. Door de nederlaag laat Hollandia in de onderste regionen een kans liggen om dichter bij de middenmoot [...]",
+          "categories": []
+        },
+        {
+          "title": "Reiger Boys en Zwaluwen '30 geven elkaar niets toe in topper",
+          "link": "https://www.hoornsdagblad.nl/sport/reiger-boys-en-zwaluwen-30-geven-elkaar-niets-toe-in-topper",
+          "pubDate": "Sun, 06 Dec 2026 18:48:35 +0100",
+          "description": "HEERHUGOWAARD – Reiger Boys en Zwaluwen '30 hebben zaterdagmiddag met 1-1 gelijkgespeeld op sportpark De Wending. Joep Rive zette de bezoekers na rust op voorsprong, waarna Sercan Yilmaz tien minuten voor tijd de gelijkmaker maakte. Gezien het spelbeeld was het gelijkspel tussen de nummers één en [...]",
+          "categories": []
+        },
         {
           "title": "ZVV Zwaag voor de vierde keer in de dubbele cijfers",
           "link": "https://www.hoornsdagblad.nl/sport/zvv-zwaag-voor-de-vierde-keer-in-de-dubbele-cijfers",
@@ -393,20 +407,6 @@
           "link": "https://www.hoornsdagblad.nl/sport/zwaluwen-30-doet-snel-zaken-in-obdam",
           "pubDate": "Sun, 15 Nov 2026 22:16:58 +0100",
           "description": "OBDAM - Zwaluwen '30 is opgeklommen naar de derde plaats in de Derde Klasse A. De ploeg van trainer John-Paul van der Gracht boekte zaterdag een overtuigende zege op bezoek bij het laaggeklasseerde Victoria O: 0-4.In Obdam deed de Hoornse formatie bijzonder snel zaken, want reeds binnen het half [...]",
-          "categories": []
-        },
-        {
-          "title": "Derde zege op rij voor Westfriezen",
-          "link": "https://www.hoornsdagblad.nl/sport/derde-zege-op-rij-voor-westfriezen",
-          "pubDate": "Sun, 15 Nov 2026 18:54:22 +0100",
-          "description": "EGMOND AAN ZEE - Westfriezen is aan een prima reeks bezig. Op bezoek bij VV Egmond bleef de ploeg van trainer Stephan Kaaij voor de vijfde keer ongeslagen en boekte het de derde zege op rij: 0-2.Beide doelpunten vielen na rust en werden gescoord door Jim Broers en Jim Nelen waarbij in beide [...]",
-          "categories": []
-        },
-        {
-          "title": "ZVV Zwaag belandt weer in dubbele cijfers",
-          "link": "https://www.hoornsdagblad.nl/sport/zvv-zwaag-belandt-weer-in-dubbele-cijfers",
-          "pubDate": "Sat, 14 Nov 2026 10:39:38 +0100",
-          "description": "WARMENHUIZEN - ZVV Zwaag is voor de derde keer in zes competitiewedstrijden in de dubbele cijfers terecht gekomen. Na elf goals tegen FC Marlène en achttien treffers tegen AFC '34 kwamen daar vrijdagavond nog eens elf doelpunten bij tegen VIOS '79. In Warmenhuizen eindigde het op 1-11.Snelle [...]",
           "categories": []
         }
       ]
