@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T20:43:20.454Z",
+  "updated": "2026-12-08T08:09:43.279Z",
   "failedSources": [
     {
       "id": "hoornactueel",
@@ -17,6 +17,26 @@
       "id": "hoornnieuws",
       "label": "Hoornnieuws",
       "items": [
+        {
+          "title": "Wegwerk in Zwaag en Hoorn, vrijdag gaat een straat dicht",
+          "link": "https://hoornnieuws.nl/2026/12/08/hoorn-zwaag-werk-de-factorij-gerard-den-brabanderhof-10-11-december-2026/",
+          "pubDate": "Tue, 08 Dec 2026 03:10:02 +0000",
+          "description": "Wie donderdag 10 of vrijdag 11 december in Zwaag of Hoorn op pad gaat, kan op twee plekken wegwerk tegenkomen. Donderdag zijn op De Factorij in Zwaag minder rijstroken beschikbaar. Vrijdag gaat een deel van het Gerard den Brabanderhof in Hoorn dicht. De werkzaamheden op De Factorij in Zwaag zijn ter hoogte van nummer 35K. Verkeer kan er langs, maar heeft minder rijruimte. Volgens de verkeersmelding duurt dat tot donderdag 13.00 uur. In Hoorn geldt vrijdag een volledige afsluiting bij huisnummer 64 aan het Gerard den Brabanderhof. Die duurt van 08.00 tot 13.00 uur. Tijdens het werk kan het verkeer op dat punt in geen van beide richtingen door. Kijk voor vertrek op de kaart van de gemeente Hoo",
+          "categories": [
+            "Hoorn",
+            "Verkeer"
+          ]
+        },
+        {
+          "title": "Sjees in Hoorn dinsdagochtend drie uur dicht",
+          "link": "https://hoornnieuws.nl/2026/12/07/sjees-hoorn-dinsdagochtend-dicht-8-december-2026/",
+          "pubDate": "Mon, 07 Dec 2026 21:05:03 +0000",
+          "description": "Wie dinsdag 8 december in Hoorn over de Sjees wil rijden, moet ’s ochtends omrijden. De weg gaat volgens de verkeersmelding van de gemeente van 08.00 tot 11.00 uur in beide richtingen dicht ter hoogte van huisnummer 44. De aanleiding is bouw- of hijswerk. Voor het verkeer is een omleiding aangegeven. De route staat op de kaart bij de verkeersmelding. Volg onderweg de borden. De afsluiting is voor één ochtend ingepland. Volgens de huidige planning kan het verkeer vanaf 11.00 uur weer door. Moet je dinsdag in de buurt zijn? Op de gemeentepagina over wegwerkzaamheden vind je de kaart van de wegbeheerder. Daar kun je voor vertrek ook kijken of er op de rest van je route werkzaamheden zijn. Bronn",
+          "categories": [
+            "Hoorn",
+            "Verkeer"
+          ]
+        },
         {
           "title": "HOOP! en PRO willen Vonkgebouw schrappen als mogelijke woonplek",
           "link": "https://hoornnieuws.nl/2026/12/07/hoop-pro-vonkgebouw-hoorn-blauwe-berg-amendement-december-2026/",
@@ -96,26 +116,6 @@
             "Hoorn",
             "Verkeer"
           ]
-        },
-        {
-          "title": "Camera uitproberen bij Foto Coenstad in Hoorn",
-          "link": "https://hoornnieuws.nl/2026/12/07/camera-uitproberen-foto-coenstad-hoorn-11-december-2026/",
-          "pubDate": "Mon, 07 Dec 2026 01:10:03 +0000",
-          "description": "HOORN – Wie wil weten welk objectief past bij een portret of een foto in weinig licht, kan vrijdag 11 december terecht bij Foto Coenstad. De winkel aan de Gedempte Turfhaven 38 houdt twee gratis bijeenkomsten over fotografie. Aanmelden kan tot en met woensdag 9 december. Een fotograaf van Canon legt uit welke camera’s, lenzen en accessoires je in verschillende omstandigheden kunt gebruiken. Daarna kunnen bezoekers vragen stellen en zelf camera’s uit de EOS R-serie en verschillende objectieven proberen. Zo kun je bijvoorbeeld voelen hoe een camera met een andere lens in de hand ligt. De eerste sessie begint om 11.00 uur en de tweede om 14.00 uur. De dag duurt volgens de agenda van Kom naar Ho",
-          "categories": [
-            "Cultuur",
-            "Hoorn"
-          ]
-        },
-        {
-          "title": "Van brommers tot TikTok in het Museum van de 20e Eeuw",
-          "link": "https://hoornnieuws.nl/2026/12/06/nozem-tiktok-museum-twintigste-eeuw-hoorn-december-2026/",
-          "pubDate": "Sun, 06 Dec 2026 23:05:02 +0000",
-          "description": "HOORN – Van brommers en vetkuiven tot gabbers, MSN en TikTok. Het Museum van de 20e Eeuw laat op het Oostereiland zien hoe Nederlandse jongeren sinds de jaren vijftig hun eigen stijl vonden. De tentoonstelling Jong! is volgens de actuele museumagenda te zien tot en met 4 april 2027. Bezoekers komen onderweg onder meer oude brommers, kleding, platenhoezen en spelletjes tegen. De jaren tachtig brengen de walkman en Doe Maar, de jaren negentig gabbers en flippo’s. Daarna komen de eerste online ontmoetingsplekken en de opkomst van de smartphone aan bod. Het museum wil met de expositie ook laten zien hoe muziek, mode en techniek bepalen waar jongeren elkaar ontmoeten en hoe zij zich van eerdere g",
-          "categories": [
-            "Cultuur",
-            "Hoorn"
-          ]
         }
       ]
     },
@@ -123,6 +123,13 @@
       "id": "hoornsdagblad",
       "label": "Hoornsdagblad",
       "items": [
+        {
+          "title": "The Night Watch brengt livemuziek en kerstsfeer naar De Beiaard",
+          "link": "https://www.hoornsdagblad.nl/uitgaan/the-night-watch-brengt-livemuziek-en-kerstsfeer-naar-de-beiaard",
+          "pubDate": "Tue, 08 Dec 2026 08:41:22 +0100",
+          "description": "HOORN - Op zaterdag 19 en zondag 20 december is Eet- en Drinkcafé De Beiaard in Hoorn dé plek om alvast in de kerststemming te komen. The Night Watch zorgt beide middagen voor livemuziek, met een afwisselend programma van eigen repertoire en bekende kerstnummers. Op zaterdag begint het programma om [...]",
+          "categories": []
+        },
         {
           "title": "Van EHBO-les naar inzamelingsactie: Copernicus-leerlingen komen in actie voor Serious Request",
           "link": "https://www.hoornsdagblad.nl/regio/van-ehbo-les-naar-inzamelingsactie-copernicus-leerlingen-komen-in-actie-voor-serious-request",
@@ -202,7 +209,7 @@
         },
         {
           "title": "December begint grijs en wordt vanaf woensdag wisselvallig",
-          "link": "https://www.hoornsdagblad.nl/regio/december-begint-grijs-en-wordt-vanaf-woensdag-wisselvallig",
+          "link": "https://www.hoornsdagblad.nl/algemeen/december-begint-grijs-en-wordt-vanaf-woensdag-wisselvallig",
           "pubDate": "Sat, 05 Dec 2026 06:48:47 +0100",
           "description": "NEDERLAND – De meteorologische winter is begonnen met grijs en rustig weer. Tot en met maandag is het op veel plaatsen bewolkt en kan mist het zicht beperken. Dinsdag neemt de kans op regen toe en vanaf woensdag gaat het ook harder waaien. Later in de week wordt het wat zachter en blijven de [...]",
           "categories": []
@@ -254,13 +261,6 @@
           "link": "https://www.hoornsdagblad.nl/112-hoorn/politie-zoekt-naar-bestuurder-van-te-water-geraakte-auto-in-hoorn",
           "pubDate": "Thu, 03 Dec 2026 09:00:51 +0100",
           "description": "HOORN - Aan de Oostergouw in Hoorn is in de nacht van woensdag op donderdag een auto te water geraakt. De hulpdiensten werden omstreeks 04.12 uur gealarmeerd. Bij aankomst bleek er niemand in of bij het voertuig aanwezig te zijn.De automobilist lijkt rechtdoor over een rotonde te zijn gereden, [...]",
-          "categories": []
-        },
-        {
-          "title": "Duurzaamheidslening weer open voor nieuwe aanvragen",
-          "link": "https://www.hoornsdagblad.nl/gemeente/duurzaamheidslening-weer-open-voor-nieuwe-aanvragen",
-          "pubDate": "Wed, 02 Dec 2026 14:43:52 +0100",
-          "description": "HOORN - Vanaf 1 november is de duurzaamheidslening van het Stimuleringsfonds Volkshuisvesting (SVn) weer beschikbaar voor nieuwe aanvragen. Met de duurzaamheidslening kunnen woningeigenaren, huurders en VvE's in Hoorn tegen een aantrekkelijke rente een lening aanvragen voor het verduurzamen van hun [...]",
           "categories": []
         }
       ]
@@ -647,6 +647,15 @@
       "label": "Streekomroep",
       "items": [
         {
+          "title": "Nieuwe dienstregeling NS: dit betekent het voor Noord-Holland",
+          "link": "https://www.streekomroepwestfriesland.nl/nieuwe-dienstregeling-ns-dit-betekent-het-voor-noord-holland/",
+          "pubDate": "Tue, 08 Dec 2026 05:00:00 +0000",
+          "description": "De NS rijdt vanaf komende zondag met een nieuwe dienstregeling. Niet alleen komen er treintrajecten bij, ook worden er meer treinen ingezet op bestaande routes én krijgen de lijnen een nummer. Wat betekent dat voor de trajecten in Noord-Holland? Het zwaartepunt van de nieuwe dienstregeling ligt in het oosten van het land, maar ook in Noord-Holland veranderen er genoeg dingen. Een van de belangrijkste toevoegingen is een nieuwe directe trein tussen Amsterdam en Enschede, zonder haltes in Noord-Holland. Die rijdt zeven dagen per week: in de ochtendspits rijden er twee directe treinen van Enschede naar Amsterdam en 's middags rijden er weer twee directe treinen de andere kant op. Daarnaast gaat",
+          "categories": [
+            "Verkeer & wonen"
+          ]
+        },
+        {
           "title": "'Schrijnende verhalen' na debacle Rijschool West-Friesland: andere rijscholen stromen vol",
           "link": "https://www.streekomroepwestfriesland.nl/schrijnende-verhalen-na-debacle-rijschool-west-friesland-andere-rijscholen-stromen-vol/",
           "pubDate": "Mon, 07 Dec 2026 17:02:00 +0000",
@@ -729,15 +738,6 @@
           "categories": [
             "Verkeer & wonen",
             "Werk & economie"
-          ]
-        },
-        {
-          "title": "Goederen voor drugsproductie gevonden bij controle in Westwoud, persoon aangehouden",
-          "link": "https://www.streekomroepwestfriesland.nl/goederen-voor-drugsproductie-gevonden-bij-controle-in-westwoud-persoon-aangehouden/",
-          "pubDate": "Fri, 04 Dec 2026 13:03:00 +0000",
-          "description": "Bij een integrale controle aan de Oudijk in Westwoud heeft de politie goederen gevonden die gebruikt kunnen worden voor de productie van synthetische drugs. Dat meldt de gemeente Drechterland. Ook werd een grote hoeveelheid softdrugs aangetroffen. Eén persoon is aangehouden. De controle vond dinsdag 1 december plaats en werd uitgevoerd door de gemeente Drechterland en het Bestuurlijk Interventie Team (BIT). Gemeentelijke toezichthouders troffen tijdens de controle goederen aan die mogelijk verband hielden met de productie van verdovende middelen. Daarop werd de politie ingeschakeld. Bij een daaropvolgende doorzoeking van een loods vond de politie ook materialen voor de teelt en productie van",
-          "categories": [
-            "Misdaad & straf"
           ]
         }
       ]
