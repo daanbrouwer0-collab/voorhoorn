@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T17:55:17.557Z",
+  "updated": "2026-12-17T00:54:35.188Z",
   "failedSources": [
     {
       "id": "hoornactueel",
@@ -17,6 +17,16 @@
       "id": "hoornnieuws",
       "label": "Hoornnieuws",
       "items": [
+        {
+          "title": "Stadhuis Hoorn sluit eerder op 17, 24 en 31 december",
+          "link": "https://hoornnieuws.nl/2026/12/16/hoorn-stadhuis-eerder-dicht-17-24-31-december-2026/",
+          "pubDate": "Wed, 16 Dec 2026 21:05:03 +0000",
+          "description": "Het stadhuis van Hoorn sluit donderdag 17 december al om 15.00 uur. Ook op donderdag 24 en donderdag 31 december gaan de deuren eerder dicht, op beide dagen om 16.00 uur. Wie een paspoort, identiteitskaart of rijbewijs wil ophalen, kan op die dagen dus het beste eerder naar de Nieuwe Steen 1 komen. Normaal is het stadhuis op werkdagen van 8.00 tot 17.00 uur open. Op vrijdag 25 december, eerste kerstdag, is het gebouw de hele dag dicht. De gemeente vermeldt de afwijkende tijden op de pagina met de openingstijden . Bij de publieksbalies kun je ook terecht met algemene vragen. Wie alleen iets wil vragen, kan de gemeente op werkdagen bellen op 0229 25 22 00 of het contactformulier gebruiken. Bij",
+          "categories": [
+            "Gemeentenieuws",
+            "Hoorn"
+          ]
+        },
         {
           "title": "Hoorn heeft nog geen nieuwe telling van dak- en thuisloosheid",
           "link": "https://hoornnieuws.nl/2026/12/16/hoorn-west-friesland-geen-nieuwe-telling-dakloosheid-december-2026/",
@@ -110,16 +120,6 @@
             "Agenda / Evenementen",
             "Hoorn"
           ]
-        },
-        {
-          "title": "Enkhuizen huldigt sportkampioen op 7 januari in de Zuiderkerk",
-          "link": "https://hoornnieuws.nl/2026/12/16/enkhuizen-sportkampioen-nieuwjaarsreceptie-zuiderkerk-7-januari-2027/",
-          "pubDate": "Wed, 16 Dec 2026 05:25:03 +0000",
-          "description": "ENKHUIZEN – De gemeente Enkhuizen maakt donderdag 7 januari bekend wie zich sportkampioen van 2026 mag noemen. De huldiging gebeurt tijdens de jaarlijkse nieuwjaarsreceptie in de Zuiderkerk. De gemeente heeft inwoners dinsdag uitgenodigd om erbij te zijn. De receptie begint om 19.30 uur en duurt tot 22.00 uur. De Zuiderkerk staat aan de Zuiderkerksteeg 1 in de binnenstad. Wie de sporttitel krijgt, houdt de gemeente nog geheim. In de uitnodiging staat geen afzonderlijk tijdstip voor de huldiging. De gemeentelijke uitnodiging geldt voor alle inwoners. Meer activiteiten en nieuws uit de stad staan in de rubriek Enkhuizen . Luchtfoto via Samenwerkingsverband Beeldmateriaal en PDOK . Uitsnede ond",
-          "categories": [
-            "Agenda / Evenementen",
-            "Hoorn"
-          ]
         }
       ]
     },
@@ -127,6 +127,13 @@
       "id": "hoornsdagblad",
       "label": "Hoornsdagblad",
       "items": [
+        {
+          "title": "AZ moeizaam naar achtste finales KNVB-beker",
+          "link": "https://www.hoornsdagblad.nl/sport/az-moeizaam-naar-achtste-finales-knvb-beker",
+          "pubDate": "Wed, 16 Dec 2026 21:56:16 +0100",
+          "description": "HOEK - AZ heeft zich met de nodige moeite geplaatst voor de achtste finale van de KNVB-beker. Tweede-divisionist Hoek gaf lang goed partij aan de regerend bekerhouder, maar moest in de slotfase toch het onderspit delven: 1-3. AZ neemt het in de achtste finales op in een thuiswedstrijd tegen FC [...]",
+          "categories": []
+        },
         {
           "title": "De kerstman neemt het stuur over van de Vomar Kersttruck",
           "link": "https://www.hoornsdagblad.nl/shopping/de-kerstman-neemt-het-stuur-over-van-de-vomar-kersttruck",
@@ -259,13 +266,6 @@
           "pubDate": "Tue, 15 Dec 2026 13:32:46 +0100",
           "description": "Het is december. De kerstboom staat op kantoor, de boodschappen voor de borrel zijn besteld en ergens op de afdeling Finance zit Freek voor het negende jaar op rij een kerstquiz in elkaar te knutselen. Meestal een multiple choice-quiz via PowerPoint of Kahoot wat ieder jaar toch weer veel meer werk [...]",
           "categories": []
-        },
-        {
-          "title": "15 jarige uit Hoorn opnieuw Braziliaans Nationaal Kampioen kunstschaatsen",
-          "link": "https://www.hoornsdagblad.nl/sport/vijftien-jarige-uit-hoorn-opnieuw-braziliaans-nationaal-kampioen-kunstschaatsen",
-          "pubDate": "Tue, 15 Dec 2026 08:50:58 +0100",
-          "description": "HOORN - We schreven er vorig jaar al over maar het is haar opnieuw gelukt: Laura Brito Liu uit Hoorn is afgelopen weekend nationaal kampioen kunstschaatsen geworden in S&atilde;o Paulo, Brazilië. Een unieke en bijzondere prestatie waarvoor ze het hele jaar keihard werkt. De 15-jarige is woont al sinds [...]",
-          "categories": []
         }
       ]
     },
@@ -273,6 +273,13 @@
       "id": "hoornsdagblad-sport",
       "label": "Hoornsdagblad",
       "items": [
+        {
+          "title": "AZ moeizaam naar achtste finales KNVB-beker",
+          "link": "https://www.hoornsdagblad.nl/sport/az-moeizaam-naar-achtste-finales-knvb-beker",
+          "pubDate": "Wed, 16 Dec 2026 21:56:16 +0100",
+          "description": "HOEK - AZ heeft zich met de nodige moeite geplaatst voor de achtste finale van de KNVB-beker. Tweede-divisionist Hoek gaf lang goed partij aan de regerend bekerhouder, maar moest in de slotfase toch het onderspit delven: 1-3. AZ neemt het in de achtste finales op in een thuiswedstrijd tegen FC [...]",
+          "categories": []
+        },
         {
           "title": "SEW toch nog met goed gevoel de winterstop in na zege op tweedeklasser Westfriezen",
           "link": "https://www.hoornsdagblad.nl/sport/sew-toch-nog-met-goed-gevoel-de-winterstop-in-na-zege-op-tweedeklasser-westfriezen",
@@ -405,13 +412,6 @@
           "pubDate": "Sun, 29 Nov 2026 18:43:58 +0100",
           "description": "ZWOLLE – AZ is na de Europese uitzege op Sparta Praag (2-4) in de Eredivisie blijven steken op een 1-1 gelijkspel bij PEC Zwolle. De Alkmaarders speelden een moeizame wedstrijd en kwamen vlak voor rust op achterstand. Aanvoerder Jordy Clasie zorgde tien minuten voor tijd voor de gelijkmaker.Van [...]",
           "categories": []
-        },
-        {
-          "title": "Fjoertoer Egmond neemt duizenden wandelaars mee op spectaculaire wereldreis",
-          "link": "https://www.hoornsdagblad.nl/sport/fjoertoer-egmond-neemt-duizenden-wandelaars-mee-op-spectaculaire-wereldreis",
-          "pubDate": "Sun, 29 Nov 2026 12:33:06 +0100",
-          "description": "De Egmonden en Heiloo vormden vrijdag 27 en zaterdag 28 november het decor voor een bijzondere wereldreis tijdens de 12e editie van de Fjoertoer Egmond. Ruim 15.500 wandelaars genoten tijdens het populaire avondwandelevenement van spectaculaire licht- en vuurkunstwerken en verrassend straattheater. [...]",
-          "categories": []
         }
       ]
     },
@@ -419,6 +419,15 @@
       "id": "rodi",
       "label": "Rodi Hoorn",
       "items": [
+        {
+          "title": "Comedy, ABBA en kerstsfeer: ontdek de weekendtips voor Hoorn op 18, 19 en 20 december",
+          "link": "https://www.rodi.nl/hoorn/uit/515673/comedy-abba-en-kerstsfeer-ontdek-de-weekendtips-voor-hoorn-op-18-19-en-20-december",
+          "pubDate": "Wed, 16 Dec 2026 20:59:00 Z",
+          "description": "Ook dit weekend, van vrijdag 18 tot en met zondag 20 december, is er weer genoeg te beleven in Hoorn. Van een gezellige kerstsamenzang met warme chocolademelk en glühwein tot een avond vol comedy en feestelijke dansvoorstellingen: er is voor ieder wat wils. Ook muziekliefhebbers kunnen hun hart ophalen tijdens een speciale Christmas Special in Schouwburg Het Park. Dit is er dit weekend te doen in Hoorn en omgeving!",
+          "categories": [
+            "Uit"
+          ]
+        },
         {
           "title": "Dierenarts Maurice Kuyten uit Zwaag werkt ruim 80 uur per week: ‘Mijn werk voelt meer als hobby’",
           "link": "https://www.rodi.nl/hoorn/nieuws/515877/dierenarts-maurice-kuyten-uit-zwaag-werkt-ruim-80-uur-per-week-mijn-werk-voelt-meer-als-hobby",
@@ -633,15 +642,6 @@
           "description": "ZWAAG - Een man is in de nacht van zaterdag op zondag tussen 01.00 en 01.30 uur slachtoffer geworden van een zware mishandeling en beroving in de omgeving van de Pastoor Nuijenstraat in Zwaag. De politie is op zoek naar getuigen en beelden.",
           "categories": [
             "112-nieuws"
-          ]
-        },
-        {
-          "title": "Kerstival Hoorn 2026 in beeld: van kerstmarkt tot Santa Run",
-          "link": "https://www.rodi.nl/hoorn/nieuws/515405/-fotos-kerstival-hoorn-2026-in-beeld-van-kerstmarkt-tot-santa-run",
-          "pubDate": "Sun, 13 Dec 2026 18:06:18 Z",
-          "description": "HOORN - Wat een kerstsfeer in Hoorn! Van gezellige kerstkraampjes tot rennende kerstmannen en -vrouwen: tijdens Kerstival op zondag 13 december was er van alles te beleven. Onze fotograaf Jan Siebring legde het uitgebreid vast.",
-          "categories": [
-            "Nieuws"
           ]
         }
       ]
