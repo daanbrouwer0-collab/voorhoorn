@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T19:42:15.684Z",
+  "updated": "2026-12-18T02:13:58.293Z",
   "failedSources": [
     {
       "id": "hoornactueel",
@@ -17,6 +17,36 @@
       "id": "hoornnieuws",
       "label": "Hoornnieuws",
       "items": [
+        {
+          "title": "Abbekerk zingt zondag mee bij gratis kerstconcert van Allerhande",
+          "link": "https://hoornnieuws.nl/2026/12/18/abbekerk-koor-allerhande-kerstconcert-20-december-2026/",
+          "pubDate": "Fri, 18 Dec 2026 01:05:03 +0000",
+          "description": "In Abbekerk geeft Koor Allerhande zondag 20 december een gratis kerstconcert. Onder leiding van dirigent Vera Bos zingt het koor in dorpshuis De Nieuwe Haven bekende en minder bekende kerstliedjes. Op het programma staan ook andere nummers en bij een deel van de liedjes kan het publiek meezingen. Het concert begint om 19.30 uur. De zaal aan het Burgemeester P. Kromplein 6 gaat om 19.00 uur open. Bezoekers kiezen zelf een plek in de zaal. Het dorpshuis meldt dat er plek is zolang de zaal niet vol is. Een kaartje is niet nodig. Na afloop kunnen bezoekers een vrijwillige bijdrage geven. Wie wil gaan, kan de tijden en het adres ook terugvinden op de website van De Nieuwe Haven . Meer nieuws uit ",
+          "categories": [
+            "Agenda / Evenementen",
+            "Hoorn"
+          ]
+        },
+        {
+          "title": "Nibbixwoud zet stap naar 175 tot 200 nieuwe woningen",
+          "link": "https://hoornnieuws.nl/2026/12/17/nibbixwoud-west-overeenkomst-175-woningen-december-2026/",
+          "pubDate": "Thu, 17 Dec 2026 23:05:03 +0000",
+          "description": "Aan de westkant van Nibbixwoud komt een nieuwe woonwijk in beeld met 175 tot 200 woningen. De gemeente Medemblik en ontwikkelaar Scholtens hebben op 16 december afspraken ondertekend over het woningaanbod en de inrichting. Het gaat om het terrein tussen de Wijzend, de Klaverweide en de sportvelden. Volgens de afspraken wordt 35 procent van de woningen sociale huur. Verder bestaat het plan uit 10 procent goedkope koop, 25 procent betaalbare koop en 30 procent vrije sector. Minstens drie op de tien woningen worden zo gebouwd dat bewoners er ook op latere leeftijd kunnen blijven wonen. De wijk krijgt groen en water en wordt autoluw. De gemeenteraad moet nog besluiten over de wijziging van het o",
+          "categories": [
+            "Gemeentenieuws",
+            "Hoorn"
+          ]
+        },
+        {
+          "title": "Hoorn gaat inwoners met geldzorgen eerder helpen",
+          "link": "https://hoornnieuws.nl/2026/12/17/hoorn-netwerk-rondkomen-geldzorgen-december-2026/",
+          "pubDate": "Thu, 17 Dec 2026 21:10:03 +0000",
+          "description": "Hoorn gaat met onder meer de woningcorporatie, de bank en zorgorganisaties samenwerken om inwoners met geldzorgen eerder te helpen. Wethouder Dennis Boutkan tekende dinsdag 15 december namens de gemeente een intentieverklaring voor het Netwerk Rondkomen. Deelnemers zoals Intermaris, Rabobank, Omring en WerkSaam hebben dagelijks contact met inwoners. Als iemand daar over geldproblemen begint, moeten medewerkers makkelijker kunnen doorverwijzen naar hulp die bij die persoon past. Ook Stichting Netwerk, het Startersloket en Vrijwilligerspunt doen mee. Vanaf begin 2027 werken de partners de afspraken verder uit. Voor de opstart is 45.000 euro beschikbaar. De gemeente, Rabobank en Omring dragen i",
+          "categories": [
+            "Gemeentenieuws",
+            "Hoorn"
+          ]
+        },
         {
           "title": "Medemblik onderzoekt hoe de Hoornseweg bij Wognum veiliger kan",
           "link": "https://hoornnieuws.nl/2026/12/17/wognum-onderzoek-verkeersveiligheid-hoornseweg-medemblik-december-2026/",
@@ -85,36 +115,6 @@
           "categories": [
             "Hoorn",
             "Sport"
-          ]
-        },
-        {
-          "title": "Blokker wil in 2027 duizend soorten tellen in Natuurpark Blokweer",
-          "link": "https://hoornnieuws.nl/2026/12/17/blokker-natuurpark-blokweer-telt-duizend-soorten-2027/",
-          "pubDate": "Thu, 17 Dec 2026 11:50:03 +0000",
-          "description": "MAK Blokweer en natuurvereniging KNNV Hoorn/West-Friesland willen in 2027 minstens duizend wilde soorten in Natuurpark Blokweer in kaart brengen. Bezoekers mogen meezoeken. De organisatoren willen weten welke planten, dieren en andere soorten voorkomen in het park in Blokker. De aftrap is op nieuwjaarsdag. Vrijdag 1 januari kunnen bezoekers tussen 14.00 en 16.00 uur bij bezoekerscentrum De Molshoop aan het Kloosterhout aansluiten bij een gratis excursie. Er is een wandeling voor wie vogels wil bekijken en een voor wie wil zoeken naar planten die ook in de winter zichtbaar zijn. Vanaf februari staat iedere tweede zondag van de maand volgens het programma een soortgroep centraal. Deelnemers kr",
-          "categories": [
-            "Hoorn",
-            "Lokaal Nieuws"
-          ]
-        },
-        {
-          "title": "SEW klopt Westfriezen met 1–0 in Nibbixwoud",
-          "link": "https://hoornnieuws.nl/2026/12/17/sew-viert-bekerzege-op-westfriezen-nibbixwoud/",
-          "pubDate": "Thu, 17 Dec 2026 11:15:03 +0000",
-          "description": "SEW heeft dinsdagavond op sportpark De Dres in Nibbixwoud voor een verrassing gezorgd in de districtsbeker. De vierdeklasser won met 1–0 van Westfriezen uit Zwaag en plaatste zich voor de derde ronde. Westfriezen speelt twee klassen hoger en staat derde in de tweede klasse A. Jamy Grippeling maakte halverwege de tweede helft het enige doelpunt. Daarmee boekte de ploeg van trainer Niels Kaan een paar dagen na de competitienederlaag tegen SC Dynamo alsnog een thuiszege. SEW kan nu de winterstop in en hoort bij de loting wie de volgende tegenstander wordt. Voor Westfriezen staat er nog één competitieduel op het programma voor de winterstop. De ploeg van trainer Stephan Kaaij speelt zondag in Ca",
-          "categories": [
-            "Hoorn",
-            "Sport"
-          ]
-        },
-        {
-          "title": "Wijkprogramma Hoorn-Noord en Venenlaankwartier stopt op 31 december",
-          "link": "https://hoornnieuws.nl/2026/12/17/hoorn-wijkprogramma-hoorn-noord-venenlaankwartier-stopt-december-2026/",
-          "pubDate": "Thu, 17 Dec 2026 09:35:03 +0000",
-          "description": "Hoorn stopt op 31 december met het aparte wijkprogramma voor Hoorn-Noord en het Venenlaankwartier. Dat programma liep sinds 2017. Bewoners kunnen voor vragen over hun buurt terecht bij de wijkcoördinator en de bestaande bewonersoverleggen blijven bestaan. De laatste wijkkrant wordt volgens de gemeente halverwege december huis aan huis bezorgd. De gemeente gaat door met projecten voor woningen, verkeer en de openbare ruimte. De woningbouw in onder meer het Eikstraatkwartier en Holenkwartier valt straks onder het gemeentelijke woningbouwprogramma. Ook de rioolvernieuwing gaat door. Als een straat daarvoor open moet, bespreekt de gemeente met bewoners hoe de straat daarna wordt ingericht. De pl",
-          "categories": [
-            "Gemeentenieuws",
-            "Hoorn"
           ]
         }
       ]
@@ -416,10 +416,46 @@
       "label": "Rodi Hoorn",
       "items": [
         {
+          "title": "Gemeente Hoorn en Koninklijke Visio werken samen aan toegankelijke openbare ruimte",
+          "link": "https://www.rodi.nl/hoorn/gemeentenieuws/516036/gemeente-hoorn-en-koninklijke-visio-werken-samen-aan-toegankelijke-openbare-ruimte",
+          "pubDate": "Thu, 17 Dec 2026 14:08:20 Z",
+          "description": "HOORN - De gemeente Hoorn en Koninklijke Visio gaan samenwerken aan een openbare ruimte waarin iedereen zelfstandig, veilig en prettig kan bewegen. Woensdag 16 december ondertekenden ze daarvoor op het stadhuis de intentieverklaring van het Inclusiepact Toegankelijke Openbare Ruimte.",
+          "categories": [
+            "Gemeentenieuws"
+          ]
+        },
+        {
+          "title": "Tien tips voor de kerstborrel van je werk: dit moet je wel of juist niet doen",
+          "link": "https://www.rodi.nl/hoorn/nieuws/515990/tien-tips-voor-de-kerstborrel-van-je-werk-dit-moet-je-wel-of-juist-niet-doen",
+          "pubDate": "Thu, 17 Dec 2026 11:25:25 Z",
+          "description": "REGIO - De kerstborrel is een gezellig moment, maar ook een kans om jezelf per ongeluk in een slecht daglicht te zetten. Volgens een peiling van carrièresite Monster uit 2013, onder bezoekers van die site, zei 45% van de Nederlandse werknemers zich wel eens te hebben misdragen op een bedrijfsborrel. Hoe overleef je de avond? Tien tips van experts.",
+          "categories": [
+            "Nieuws"
+          ]
+        },
+        {
+          "title": "De krant van deze week staat online",
+          "link": "https://www.rodi.nl/hoorn/nieuws/515930/de-krant-van-deze-week-staat-online-qvc1d8",
+          "pubDate": "Thu, 17 Dec 2026 08:21:56 Z",
+          "description": "HOORN - De nieuwste editie van het Nieuwsblad Hoorn staat nu online op de website.",
+          "categories": [
+            "Nieuws"
+          ]
+        },
+        {
+          "title": "‘Ik weet nooit wat de dag gaat brengen’ - Jelmer Kloostra (39) is frontofficemedewerker bij de gemeente Hoorn",
+          "link": "https://www.rodi.nl/hoorn/nieuws/515929/ik-weet-nooit-wat-de-dag-gaat-brengen-jelmer-kloostra-39-is-frontofficemedewerker-bij-de-gemeente-hoorn",
+          "pubDate": "Thu, 17 Dec 2026 08:17:22 Z",
+          "description": "HOORN - Jelmer Kloostra (34) is frontofficemedewerker bij de gemeente Hoorn. Hij werkt er inmiddels vier jaar en is voor veel inwoners het eerste aanspreekpunt bij een bezoek aan het stadhuis.",
+          "categories": [
+            "Nieuws"
+          ]
+        },
+        {
           "title": "Comedy, ABBA en kerstsfeer: ontdek de weekendtips voor Hoorn op 18, 19 en 20 december",
           "link": "https://www.rodi.nl/hoorn/uit/515673/comedy-abba-en-kerstsfeer-ontdek-de-weekendtips-voor-hoorn-op-18-19-en-20-december",
           "pubDate": "Wed, 16 Dec 2026 20:59:00 Z",
-          "description": "Ook dit weekend, van vrijdag 18 tot en met zondag 20 december, is er weer genoeg te beleven in Hoorn. Van een gezellige kerstsamenzang met warme chocolademelk en glühwein tot een avond vol comedy en feestelijke dansvoorstellingen: er is voor ieder wat wils. Ook muziekliefhebbers kunnen hun hart ophalen tijdens een speciale Christmas Special in Schouwburg Het Park. Dit is er dit weekend te doen in Hoorn en omgeving!",
+          "description": "HOORN - Ook dit weekend, van vrijdag 18 tot en met zondag 20 december, is er weer genoeg te beleven in Hoorn. Van een gezellige kerstsamenzang met warme chocolademelk en glühwein tot een avond vol comedy en feestelijke dansvoorstellingen: er is voor ieder wat wils. Ook muziekliefhebbers kunnen hun hart ophalen tijdens een speciale Christmas Special in Schouwburg Het Park. Dit is er dit weekend te doen in Hoorn en omgeving!",
           "categories": [
             "Uit"
           ]
@@ -599,45 +635,9 @@
           "title": "Extra controles op illegaal vuurwerk in Westfriesland",
           "link": "https://www.rodi.nl/hoorn/nieuws/515594/extra-controles-op-illegaal-vuurwerk-in-westfriesland",
           "pubDate": "Mon, 14 Dec 2026 16:01:15 Z",
-          "description": "Extra controles op illegaal vuurwerk in Westfriesland",
+          "description": "REGIO - Het Bestuurlijk Interventie Team Westfriesland (BIT WF) controleert deze maand op meerdere locaties op illegaal vuurwerk en andere verboden goederen. In een schuur in Zwaagdijk-Oost vonden controleurs ruim 60 kilo vuurwerk. Eén persoon is aangehouden.",
           "categories": [
             "Nieuws"
-          ]
-        },
-        {
-          "title": "Top2000: inwoners Hoorn stemmen massaal voor déze bekende hits in de lijst",
-          "link": "https://www.rodi.nl/hoorn/nieuws/515553/top2000-inwoners-hoorn-stemmen-massaal-voor-deze-bekende-hits-in-de-lijst",
-          "pubDate": "Mon, 14 Dec 2026 14:13:28 Z",
-          "description": "HOORN - Het is geen nieuws meer dan Bohemian Rhapsody elk jaar op nummer 1 staat. Maar zijn de inwoners van Hoorn het daar wel mee eens? In dit artikel lees je op welke nummers jouw medebewoners hebben gestemd. Kijk vooral naar de nummer 2!",
-          "categories": [
-            "Nieuws"
-          ]
-        },
-        {
-          "title": "Oôs Joôs zakt in Top 2000, maar blijft trots: ‘Skoftig mooi’",
-          "link": "https://www.rodi.nl/hoorn/nieuws/515539/oos-joos-zakt-in-top-2000-maar-blijft-trots-skoftig-mooi",
-          "pubDate": "Mon, 14 Dec 2026 13:11:52 Z",
-          "description": "WESTFRIESLAND - De Westfriese band Oôs Joôs is met Bloemkôle gezakt in de Top 2000 van 2026. Het nummer staat op plek 926. Vorig jaar was dat plek 832, een daling van 94 plaatsen.",
-          "categories": [
-            "Nieuws"
-          ]
-        },
-        {
-          "title": "Kerstboom en nieuwe eyecatcher op Roode Steen in Hoorn ontstoken",
-          "link": "https://www.rodi.nl/hoorn/nieuws/515518/kerstboom-en-nieuwe-eyecatcher-op-roode-steen-in-hoorn-ontstoken",
-          "pubDate": "Mon, 14 Dec 2026 12:23:41 Z",
-          "description": "HOORN - De Roode Steen in Hoorn staat sinds vrijdag 11 december volop in het licht. Ondernemers Stad Hoorn (OSH) ontstak die middag de kerstboom en een nieuwe eyecatcher op het plein.",
-          "categories": [
-            "Nieuws"
-          ]
-        },
-        {
-          "title": "Man ernstig mishandeld en beroofd bij Pastoor Nuijenstraat in Zwaag, politie zoekt verdachten",
-          "link": "https://www.rodi.nl/hoorn/112-nieuws/515410/man-ernstig-mishandeld-en-beroofd-bij-pastoor-nuijenstraat-in-zwaag-politie-zoekt-verdachten",
-          "pubDate": "Sun, 13 Dec 2026 19:03:37 Z",
-          "description": "ZWAAG - Een man is in de nacht van zaterdag op zondag tussen 01.00 en 01.30 uur slachtoffer geworden van een zware mishandeling en beroving in de omgeving van de Pastoor Nuijenstraat in Zwaag. De politie is op zoek naar getuigen en beelden.",
-          "categories": [
-            "112-nieuws"
           ]
         }
       ]
