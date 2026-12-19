@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T13:11:46.748Z",
+  "updated": "2026-12-19T19:04:59.719Z",
   "failedSources": [
     {
       "id": "hoornactueel",
@@ -17,6 +17,16 @@
       "id": "hoornnieuws",
       "label": "Hoornnieuws",
       "items": [
+        {
+          "title": "Hoorn en Zwaag openen sporthallen voor gratis vakantiespelen",
+          "link": "https://hoornnieuws.nl/2026/12/19/hoorn-zwaag-gratis-wintervakantiespelen-22-23-december-2026/",
+          "pubDate": "Sat, 19 Dec 2026 13:20:03 +0000",
+          "description": "Kinderen van 6 tot en met 12 jaar kunnen in de kerstvakantie twee middagen gratis sporten, spelen en knutselen in Hoorn en Zwaag. De eerste middag is op dinsdag 22 december in sporthal De Kers. Op woensdag 23 december staat sporthal De Opgang op het programma. Beide middagen duren van 11.00 tot 15.00 uur. De Kers ligt aan de Moerbalk 1 in Hoorn. De Opgang ligt aan de Akkerwinde 43 in Zwaag. Kinderen kunnen onder meer voetballen, hockeyen, springen op een springkussen, knutselen of meedoen met een muziekworkshop. Ze kunnen zelf kiezen aan welke activiteiten ze meedoen. De vakantiespelen zijn een initiatief van Team Sport van de gemeente Hoorn en Stichting Netwerk. Vooraf inschrijven is niet n",
+          "categories": [
+            "Agenda / Evenementen",
+            "Hoorn"
+          ]
+        },
         {
           "title": "Westerkerk in Enkhuizen krijgt twee kerstconcerten van koor en orkest",
           "link": "https://hoornnieuws.nl/2026/12/19/enkhuizen-westerkerk-winter-wishes-19-20-december-2026/",
@@ -107,16 +117,6 @@
             "Agenda / Evenementen",
             "Hoorn"
           ]
-        },
-        {
-          "title": "Binnenstadsmarkt Hoorn verhuist naar donderdag 24 december",
-          "link": "https://hoornnieuws.nl/2026/12/18/hoorn-binnenstadsmarkt-verplaatst-donderdag-24-december-2026/",
-          "pubDate": "Fri, 18 Dec 2026 19:10:03 +0000",
-          "description": "De weekmarkt in de binnenstad van Hoorn is met kerst eenmalig op donderdag 24 december. Wie op zaterdag 26 december, tweede kerstdag, naar het centrum komt voor de markt, treft daar die dag geen kramen aan. Op een gewone marktdag staan de kramen op de Nieuwstraat, de Gouw, de Gedempte Turfhaven en het Breed. Zo’n vijftig kooplieden verkopen er volgens de gemeente onder meer eten, bloemen en kleding. De gemeente Hoorn noemt bij de verplaatsing geen aparte openingstijden voor donderdag. Hoorn heeft ook twee wijkmarkten. Die staan normaal op dinsdag op het Betje Wolffplein in de Kersenboogerd en op woensdag bij winkelcentrum De Huesmolen in de Risdam. De verschuiving die de gemeente voor kerst ",
-          "categories": [
-            "Agenda / Evenementen",
-            "Hoorn"
-          ]
         }
       ]
     },
@@ -124,6 +124,20 @@
       "id": "hoornsdagblad",
       "label": "Hoornsdagblad",
       "items": [
+        {
+          "title": "AZ sluit 2026 af met winst op Excelsior",
+          "link": "https://www.hoornsdagblad.nl/sport/az-sluit-2026-af-met-winst-op-excelsior",
+          "pubDate": "Sat, 19 Dec 2026 18:22:38 +0100",
+          "description": "ROTTERDAM - AZ heeft een wisselvallige eerste seizoenshelft afgesloten met een overwinning. Op bezoek bij Excelsior zegevierde de ploeg van trainer Leeroy Echteld met 1-3.AZ had uit de voorgaande drie competitieduels slechts één punt gehaald, terwijl Excelsior drie keer op rij had gewonnen. Trainer [...]",
+          "categories": []
+        },
+        {
+          "title": "Brandweer opgeroepen voor rokende auto op Veemarkt in Hoorn",
+          "link": "https://www.hoornsdagblad.nl/112-hoorn/brandweer-opgeroepen-voor-rokende-auto-op-veemarkt-in-hoorn",
+          "pubDate": "Sat, 19 Dec 2026 15:46:41 +0100",
+          "description": "HOORN – De brandweer is zaterdagmiddag omstreeks 15.20 uur met spoed opgeroepen voor een mogelijke autobrand op de Veemarkt in Hoorn.Onder de motorkap van een personenauto was rookontwikkeling ontstaan. Omstanders merkten dit op en vertrouwden de situatie niet, waarna zij de brandweer alarmeerden. [...]",
+          "categories": []
+        },
         {
           "title": "Eerste jaarwisseling zonder vuurwerk: wat mag nog in Hoorn?",
           "link": "https://www.hoornsdagblad.nl/regio/eerste-jaarwisseling-zonder-vuurwerk-wat-mag-nog-in-hoorn",
@@ -249,20 +263,6 @@
           "pubDate": "Wed, 16 Dec 2026 12:20:19 +0100",
           "description": "NIBBIXWOUD - Vierdeklasser SEW heeft dinsdagavond voor een aardig bekerstuntje gezorgd door tweedeklasser Westfriezen met 1-0 terug te wijzen. De ploeg van Niels Kaan gaat zodoende toch nog met een goed gevoel de winterstop in.Op De Dres wilde SEW graag eerherstel van de onnodig verloren wedstrijd [...]",
           "categories": []
-        },
-        {
-          "title": "Bijna helft daklozen in West-Friesland is jonger dan 28 jaar",
-          "link": "https://www.hoornsdagblad.nl/regio/bijna-helft-daklozen-in-west-friesland-is-jonger-dan-28-jaar",
-          "pubDate": "Wed, 16 Dec 2026 11:11:05 +0100",
-          "description": "HOORN - Dakloosheid in West-Friesland raakt veel meer jongeren en kinderen dan je op straat ziet. Van de 559 mensen zonder eigen woonplek die in 2024 in de regio zijn geteld, was 45 procent jonger dan 28 jaar. Meer dan de helft van alle getelde mensen verbleef in Hoorn, en nieuwe landelijke cijfers [...]",
-          "categories": []
-        },
-        {
-          "title": "Eerste 80 appartementen bij station Hoorn: start in 2027",
-          "link": "https://www.hoornsdagblad.nl/gemeente/eerste-80-appartementen-bij-station-hoorn-start-in-2027",
-          "pubDate": "Wed, 16 Dec 2026 10:57:30 +0100",
-          "description": "HOORN - De noordkant van station Hoorn verandert de komende jaren van gezicht. In het derde kwartaal van 2027 moet de bouw beginnen van ongeveer 80 appartementen, als eerste stap naar een wijk met zo'n 500 woningen. Wie wil weten hoe dat eruitziet, kan de plannen volgens de gemeente vanaf vandaag [...]",
-          "categories": []
         }
       ]
     },
@@ -270,6 +270,13 @@
       "id": "hoornsdagblad-sport",
       "label": "Hoornsdagblad",
       "items": [
+        {
+          "title": "AZ sluit 2026 af met winst op Excelsior",
+          "link": "https://www.hoornsdagblad.nl/sport/az-sluit-2026-af-met-winst-op-excelsior",
+          "pubDate": "Sat, 19 Dec 2026 18:22:38 +0100",
+          "description": "ROTTERDAM - AZ heeft een wisselvallige eerste seizoenshelft afgesloten met een overwinning. Op bezoek bij Excelsior zegevierde de ploeg van trainer Leeroy Echteld met 1-3.AZ had uit de voorgaande drie competitieduels slechts één punt gehaald, terwijl Excelsior drie keer op rij had gewonnen. Trainer [...]",
+          "categories": []
+        },
         {
           "title": "AZ moeizaam naar achtste finales KNVB-beker",
           "link": "https://www.hoornsdagblad.nl/sport/az-moeizaam-naar-achtste-finales-knvb-beker",
@@ -401,13 +408,6 @@
           "link": "https://www.hoornsdagblad.nl/sport/veiling-voor-west-friese-sporttalenten",
           "pubDate": "Wed, 02 Dec 2026 13:14:46 +0100",
           "description": "HOORN - Altijd al willen golfen met profgolfer Wil Besseling, racen met autocoureur Calvin de Goot of een tennisclinic willen volgen van Kaya, Ian en Timo Luca? Op 10 december kan het! Tijdens Het Debuut, de finaleavond van Talent United bij Abovo Maxlead in Hoorn, worden bijzondere [...]",
-          "categories": []
-        },
-        {
-          "title": "Clasie redt punt voor matig AZ bij PEC Zwolle",
-          "link": "https://www.hoornsdagblad.nl/sport/clasie-redt-punt-voor-matig-az-bij-pec-zwolle",
-          "pubDate": "Sun, 29 Nov 2026 18:43:58 +0100",
-          "description": "ZWOLLE – AZ is na de Europese uitzege op Sparta Praag (2-4) in de Eredivisie blijven steken op een 1-1 gelijkspel bij PEC Zwolle. De Alkmaarders speelden een moeizame wedstrijd en kwamen vlak voor rust op achterstand. Aanvoerder Jordy Clasie zorgde tien minuten voor tijd voor de gelijkmaker.Van [...]",
           "categories": []
         }
       ]
@@ -648,6 +648,15 @@
       "label": "Streekomroep",
       "items": [
         {
+          "title": "Te Rade Gaan in Enkhuizen: wat zijn de plannen de komende 4 jaar?",
+          "link": "https://www.streekomroepwestfriesland.nl/te-rade-gaan-in-enkhuizen-wat-zijn-de-plannen-de-komende-4-jaar/",
+          "pubDate": "Sat, 19 Dec 2026 15:43:55 +0000",
+          "description": "Wat staat er te gebeuren in de gemeente Enkhuizen de komende 4 jaar? En welke wethouders zitten er sinds deze zomer in het college van B&W? In de serie ‘Te Rade Gaan’ vertellen de burgemeester en wethouders over de plannen die na de verkiezingen zijn opgesteld in de gemeente in het coalitieakkoord. Verslaggever Sander Huisman gaat te rade en rijdt met een busje door Enkhuizen. Tekst gaat verder onder de video Na de verkiezingen in maart van dit jaar zijn in Enkhuizen de gesprekken begonnen om tot een nieuwe coalitie te komen. In ‘Te Rade Gaan’ stelt Sander Huisman de nieuwe wethouders voor. In Enkhuizen hebben 5 partijen een coalitie gevormd die samen 3 wethouders hebben aangesteld. Natuurli",
+          "categories": [
+            "Politiek"
+          ]
+        },
+        {
           "title": "Cadeaus voor West-Friese kinderen die in armoede opgroeien: \"Dit raakt enorm\"",
           "link": "https://www.streekomroepwestfriesland.nl/cadeaus-voor-west-friese-kinderen-die-in-armoede-opgroeien-dit-raakt-enorm/",
           "pubDate": "Sat, 19 Dec 2026 10:30:00 +0000",
@@ -728,16 +737,6 @@
           "description": "Brand heeft vannacht twee auto's verwoest in Spanbroek. De oorzaak van de brand wordt nog onderzocht. De autobrand op de Spanbroekerweg werd rond 0.45 uur gemeld bij de meldkamer. De toegesnelde brandweer kon niet voorkomen dat twee auto's zwaar beschadigd raakten. Hoe de brand heeft kunnen ontstaan, is nog niet duidelijk. Ook brandstichting wordt niet uitgesloten. The post Twee auto's verwoest door brand in Spanbroek appeared first on Streekomroep West-Friesland .",
           "categories": [
             "112"
-          ]
-        },
-        {
-          "title": "Liberté: Medemblik – In de voetsporen van Napoleon",
-          "link": "https://www.streekomroepwestfriesland.nl/liberte-medemblik-in-de-voetsporen-van-napoleon/",
-          "pubDate": "Thu, 17 Dec 2026 17:00:00 +0000",
-          "description": "Napoleon Bonaparte, ooit de machtigste man op aarde, maakte in 1811 een reis door Noord-Holland als onderdeel van zijn inspectiereis aan de lage landen. Wie was deze man? Welke plaatsen bezocht Napoleon in Noord-Holland? En welke invloeden uit zijn rijk zien we nog terug in de huidige tijd? Presentator Gerben Bakker is gefascineerd door de oud-keizer uit Frankrijk, en volgt dezelfde reis door onze provincie voor het programma Liberté. In deze vijfde aflevering van de achtdelige serie trekt Gerben van Hoorn naar het Waterschapshuis in Medemblik. In tegenstelling tot andere plaatsen die Napoleon bezocht, kwam hij hier wél van zijn paard af. Met Mark Raat van het Westfries Archief wordt gesprok",
-          "categories": [
-            "Geschiedenis",
-            "Kunst & cultuur"
           ]
         }
       ]
