@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T13:14:31.096Z",
+  "updated": "2026-12-20T19:16:41.543Z",
   "failedSources": [
     {
       "id": "hoornactueel",
@@ -17,6 +17,16 @@
       "id": "hoornnieuws",
       "label": "Hoornnieuws",
       "items": [
+        {
+          "title": "Hoorn zingt op kerstavond mee in de Oosterkerk",
+          "link": "https://hoornnieuws.nl/2026/12/20/hoorn-kerstavond-volkskerstzang-oosterkerk-24-december-2026/",
+          "pubDate": "Sun, 20 Dec 2026 15:10:03 +0000",
+          "description": "In de Oosterkerk in Hoorn kun je op donderdag 24 december gratis meezingen met bekende kerstliederen. De jaarlijkse volkskerstzang van de Nederlandse Gereformeerde Kerk begint om 20.00 uur. De deuren aan het Grote Oost 58–60 gaan om 19.15 uur open. Alkmaar Brass begeleidt de samenzang samen met organist Sebastian van der Pluijm. Hij bespeelt het Bätz-orgel van de kerk. Onder meer Stille Nacht en Ere zij God staan op het programma. Tussen de liederen door gaat het over het kerstverhaal en wat dat vandaag kan betekenen. Het thema van de avond is ‘Van onschatbare waarde’. Het programma duurt ongeveer een uur. Na afloop kunnen bezoekers blijven voor onder meer warme chocolademelk, koffie of thee",
+          "categories": [
+            "Agenda / Evenementen",
+            "Hoorn"
+          ]
+        },
         {
           "title": "Blokker maakt op 28 december vogelvoer bij MAK Blokweer",
           "link": "https://hoornnieuws.nl/2026/12/20/blokker-vogelvoer-maken-mak-blokweer-28-december-2026/",
@@ -105,16 +115,6 @@
           "description": "Jonge makers uit Hoorn laten zaterdag 19 december hun werk zien in Hotel Maria Kapel. Tijdens de slotavond van De Vuurkring komen mode en muziek samen. De deuren aan de Korte Achterstraat 2a gaan om 17.30 uur open en het programma duurt tot 20.00 uur. Na het welkom om 18.00 uur volgt een modeshow. Daarna hoor je gesprekken over mode en muziek in podcastvorm. In de kleine bioscoop zijn voorproefjes van muziekvideo’s te zien. Vanaf 19.30 uur staat er een open podium op het programma. De Vuurkring is een jongerenprogramma van Work Heart Make Art en Hotel Maria Kapel. De afgelopen weken kregen de makers begeleiding en werkten ze samen aan eigen projecten. De slotavond laat zien wat daaruit is on",
           "categories": [
             "Cultuur",
-            "Hoorn"
-          ]
-        },
-        {
-          "title": "Blokker kan in 2028 vernieuwd kindcentrum De Bussel krijgen",
-          "link": "https://hoornnieuws.nl/2026/12/19/blokker-renovatie-kindcentrum-de-bussel-2028-raadscommissie/",
-          "pubDate": "Sat, 19 Dec 2026 05:20:03 +0000",
-          "description": "Kindcentrum De Bussel in Blokker krijgt volgens de huidige planning in 2028 een vernieuwd gebouw. Het college van Hoorn vraagt de raad geld vrij te maken voor de renovatie van de openbare basisschool aan de James Grievelaan. In het plan is ook ruimte voor kinderopvang, buitenschoolse opvang en buitenspelen. Voor leerlingen en ouders betekent het werk tijdelijk een ander adres. De school wil tijdens de renovatie gebruikmaken van het leegstaande schoolgebouw aan de Gording in de Hoornse wijk Kersenboogerd. Schoolbestuur Scio heeft het ontwerp klaar en is begonnen met de aanbesteding. Het werk kan pas definitief aan een aannemer worden gegund nadat de gemeenteraad het geld heeft vrijgemaakt. He",
-          "categories": [
-            "Gemeentenieuws",
             "Hoorn"
           ]
         }
@@ -417,6 +417,15 @@
       "label": "Rodi Hoorn",
       "items": [
         {
+          "title": "Sportbedrijf Hoorn B.V. officieel opgericht, Wilfried Bruijnzeels vanaf 1 januari aan het roer",
+          "link": "https://www.rodi.nl/hoorn/gemeentenieuws/516141/sportbedrijf-hoorn-b-v-officieel-opgericht-wilfried-bruijnzeels-vanaf-1-januari-aan-het-roer",
+          "pubDate": "Fri, 18 Dec 2026 14:50:00 Z",
+          "description": "HOORN - Het college van burgemeester en wethouders heeft Sportbedrijf Hoorn B.V. opgericht. Wilfried Bruijnzeels start 1 januari 2027 als directeur-bestuurder en bouwt de organisatie op. Vanaf 1 april neemt het bedrijf het beheer van de Hoornse sportvoorzieningen over.",
+          "categories": [
+            "Gemeentenieuws"
+          ]
+        },
+        {
           "title": "Hoorn 2 x in Top 10 van Beste Oliebollenkramen 2026",
           "link": "https://www.rodi.nl/hoorn/nieuws/516116/hoorn-2-x-in-top-10-van-beste-oliebollenkramen-2026",
           "pubDate": "Fri, 18 Dec 2026 13:21:19 Z",
@@ -630,15 +639,6 @@
           "description": "HOORN - In de rubriek 'Thuis in Hoorn' vertelt een nieuwkomer, die een (tijdelijk) thuis in Hoorn heeft gevonden, elke maand zijn of haar verhaal. Deze keer: Mahmood Moheb (46), die vanuit Iran naar Nederland vluchtte en sinds januari in het azc aan de Johannes Poststraat in Hoorn woont.",
           "categories": [
             "Nieuws"
-          ]
-        },
-        {
-          "title": "WIN! Los de Kerstpuzzel(s) op en maak kans op te gekke prijzen!",
-          "link": "https://www.rodi.nl/hoorn/speel-mee/504449/win-los-de-kerstpuzzel-s-op-en-maak-kans-op-te-gekke-prijzen-winactie-",
-          "pubDate": "Tue, 15 Dec 2026 08:00:00 Z",
-          "description": "REGIO - De feestdagen komen eraan! De kerstboom is opgetuigd, de kerstliedjes klinken en de laatste cadeautjes worden ingepakt. Daar hoort natuurlijk ook een leuke puzzel bij! Daarom vind je deze week in de Nieuwsbladen drie speciale kerstpuzzels.",
-          "categories": [
-            "Speel mee"
           ]
         }
       ]
