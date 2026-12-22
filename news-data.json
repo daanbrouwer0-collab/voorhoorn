@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T01:20:59.000Z",
+  "updated": "2026-12-22T14:57:07.448Z",
   "failedSources": [
     {
       "id": "hoornactueel",
@@ -17,6 +17,26 @@
       "id": "hoornnieuws",
       "label": "Hoornnieuws",
       "items": [
+        {
+          "title": "Wervershoof ontvangt inwoners op nieuwjaarsbijeenkomst Medemblik",
+          "link": "https://hoornnieuws.nl/2026/12/22/wervershoof-nieuwjaarsbijeenkomst-medemblik-de-westrand-6-januari-2027/",
+          "pubDate": "Tue, 22 Dec 2026 13:10:03 +0000",
+          "description": "WERVERSHOOF – Inwoners van de gemeente Medemblik kunnen op woensdag 6 januari samen het nieuwe jaar inluiden. De gemeente houdt haar nieuwjaarsbijeenkomst in De Westrand aan de Theo Koomenlaan 5–7 in Wervershoof. De avond begint om 19.30 uur en duurt tot 21.00 uur. De burgemeester, wethouders en gemeenteraad nodigen inwoners uit om elkaar te ontmoeten. Onder het genot van een hapje en een drankje kijken ze terug op het afgelopen jaar en vooruit naar het nieuwe. De gemeente roept inwoners die willen komen op om zich vóór 1 januari aan te melden. Aanmelden kan per mail via secretariaat@medemblik.nl . De datum, locatie en aanmelding staan ook in de gemeentelijke uitnodiging . Meer lokaal nieuws",
+          "categories": [
+            "Agenda / Evenementen",
+            "Hoorn"
+          ]
+        },
+        {
+          "title": "Kasteel Radboud in Medemblik houdt twee uilenworkshops",
+          "link": "https://hoornnieuws.nl/2026/12/22/medemblik-kasteel-radboud-uilenworkshops-23-30-december-2026/",
+          "pubDate": "Tue, 22 Dec 2026 03:05:03 +0000",
+          "description": "In de kerstvakantie kun je in Medemblik van dichtbij uilen zien. Huisvalkenier Birdlive geeft op woensdag 23 en woensdag 30 december een workshop in de Ridderzaal van Kasteel Radboud, aan het Oudevaartsgat 8. De valkenier laat de vogels zien en beantwoordt vragen over hun gedrag. Bezoekers zijn vanaf 10.45 uur welkom. De deur van de Ridderzaal gaat uiterlijk om 10.55 uur dicht, zodat de vogels rustig blijven. De workshop begint om 11.00 uur en duurt tot 12.30 uur. Kinderen kunnen meedoen vanaf zes jaar. Tot en met twaalf jaar moet er een volwassene mee. Een kaartje kost € 8,50. Voor een bezoek aan het museum na afloop heb je een apart museumticket nodig. Reserveren kan bij het kasteel voor 2",
+          "categories": [
+            "Agenda / Evenementen",
+            "Hoorn"
+          ]
+        },
         {
           "title": "Wham Wham boekt zes volleybalzeges in Zwaag",
           "link": "https://hoornnieuws.nl/2026/12/21/zwaag-wham-wham-zes-volleybalzeges-19-december-2026/",
@@ -96,26 +116,6 @@
             "Agenda / Evenementen",
             "Hoorn"
           ]
-        },
-        {
-          "title": "Blokker maakt op 28 december vogelvoer bij MAK Blokweer",
-          "link": "https://hoornnieuws.nl/2026/12/20/blokker-vogelvoer-maken-mak-blokweer-28-december-2026/",
-          "pubDate": "Sun, 20 Dec 2026 11:05:02 +0000",
-          "description": "BLOKKER – Bij MAK Blokweer kunnen kinderen en volwassenen op maandag 28 december zelf vogelvoer maken. Vogelkenner Ivan vertelt eerst welke vogels in de winter in Nederland blijven en hoe ze in de koude maanden aan eten komen. Daarna gaan deelnemers zelf aan de slag met bijvoorbeeld een vetbol of een pindaslinger. De workshop is voor deelnemers vanaf vier jaar. Er zijn twee rondes: van 10.30 tot 12.00 uur en van 12.00 tot 13.30 uur. Deelname kost 5,50 euro per persoon die vogelvoer maakt. Een begeleider die zelf niets maakt, hoeft volgens de organisatie niet te betalen. Het voer kunnen deelnemers meenemen om thuis in de tuin of op het balkon op te hangen. De workshop is aan Kloosterhout 1-2 ",
-          "categories": [
-            "Agenda / Evenementen",
-            "Hoorn"
-          ]
-        },
-        {
-          "title": "Dijklander in Hoorn onderhandelt nog over zorgcontracten voor 2027",
-          "link": "https://hoornnieuws.nl/2026/12/20/dijklander-ziekenhuis-hoorn-zorgcontracten-2027/",
-          "pubDate": "Sun, 20 Dec 2026 09:15:04 +0000",
-          "description": "Het Dijklander Ziekenhuis in Hoorn is nog in gesprek met een deel van de zorgverzekeraars over contracten voor 2027. Geplande afspraken en lopende behandelingen gaan volgens het ziekenhuis door. Ook patiënten die al een verwijzing hebben, kunnen nog een afspraak maken. Het ziekenhuis houdt een overzicht van de afspraken bij. Wie wil weten wat een bezoek of behandeling kost, kan vóór de afspraak bij de eigen verzekeraar navragen wat de polis vergoedt en of er kosten voor eigen rekening komen. NH Nieuws meldde zaterdag 19 december dat het Dijklander nog met Zilveren Kruis onderhandelde. Zilveren Kruis zegt dat ziekenhuiszorg ook in 2027 wordt vergoed als het nog in gesprek is over een contract",
-          "categories": [
-            "Hoorn",
-            "Lokaal Nieuws"
-          ]
         }
       ]
     },
@@ -123,6 +123,13 @@
       "id": "hoornsdagblad",
       "label": "Hoornsdagblad",
       "items": [
+        {
+          "title": "Feestdagenspecial",
+          "link": "https://www.hoornsdagblad.nl/feestdagen/feestdagenspecial",
+          "pubDate": "Mon, 21 Dec 2026 21:00:00 +0100",
+          "description": "December, de maand van de feestdagen, en natuurlijk hopen wij allen op een ouderwetse gezellige manier de feestdagen met elkaar door te brengen want dat is waar ze toch voor bedoeld zijn. Toch zijn er ook mensen die de feestdagen alleen moeten doorbrengen en wij vragen om ook daar eens bij stil te [...]",
+          "categories": []
+        },
         {
           "title": "Voor Daan (10) is kerst geen onbezorgde tijd",
           "link": "https://www.hoornsdagblad.nl/goededoelen/voor-daan-10-is-kerst-geen-onbezorgde-tijd",
@@ -146,7 +153,7 @@
         },
         {
           "title": "Geboortecijfers 2026: dit zijn de 'vruchtbaarste' gemeenten van Noord-Holland",
-          "link": "https://www.hoornsdagblad.nl/zorg-en-gezondheid/geboortecijfers-2026-dit-zijn-de-vruchtbaarste-gemeenten-van-noord-holland",
+          "link": "https://www.hoornsdagblad.nl/algemeen/geboortecijfers-2026-dit-zijn-de-vruchtbaarste-gemeenten-van-noord-holland",
           "pubDate": "Mon, 21 Dec 2026 10:08:00 +0100",
           "description": "In de eerste negen maanden van dit jaar zijn in Noord-Holland ruim 21.400 baby's geboren. In sommige gemeenten kwam de ooievaar opvallend vaak langs. Vooral Uitgeest valt op: afgezet tegen het aantal vrouwen in de vruchtbare leeftijd werden hier anderhalf keer zoveel baby's geboren als gemiddeld in [...]",
           "categories": []
@@ -156,13 +163,6 @@
           "link": "https://www.hoornsdagblad.nl/sport/de-blokkers-sluit-kalenderjaar-af-met-gelijkspel-tegen-westzaan",
           "pubDate": "Mon, 21 Dec 2026 07:35:13 +0100",
           "description": "BLOKKER – De Blokkers heeft het kalenderjaar 2026 afgesloten met een 2-2 gelijkspel tegen het lager geklasseerde Westzaan. In de spannende vijfde klasse A, waar de ploegen elkaar aan kop nauwelijks ontlopen, liet de formatie van trainer Martin Bommels daarmee de kans liggen om op gelijke hoogte te [...]",
-          "categories": []
-        },
-        {
-          "title": "Feestdagenspecial",
-          "link": "https://www.hoornsdagblad.nl/feestdagen/feestdagenspecial",
-          "pubDate": "Mon, 21 Dec 2026 07:00:00 +0100",
-          "description": "December, de maand van de feestdagen, en natuurlijk hopen wij allen op een ouderwetse gezellige manier de feestdagen met elkaar door te brengen want dat is waar ze toch voor bedoeld zijn. Toch zijn er ook mensen die de feestdagen alleen moeten doorbrengen en wij vragen om ook daar eens bij stil te [...]",
           "categories": []
         },
         {
@@ -647,10 +647,20 @@
       "label": "Streekomroep",
       "items": [
         {
+          "title": "Opnieuw meldt gedupeerde van verdwenen Hoornse tandarts zich: “Wat ik nu wil is mijn centjes krijgen”",
+          "link": "https://www.streekomroepwestfriesland.nl/opnieuw-meldt-gedupeerde-van-verdwenen-hoornse-tandarts-zich-wat-ik-nu-wil-is-mijn-centjes-krijgen/",
+          "pubDate": "Tue, 22 Dec 2026 11:23:59 +0000",
+          "description": "Renate*, niet haar echte naam, las het verhaal dat Streekomroep West-Friesland eerder bracht over Afra Loos die een heftige operatie onderging na een mislukte behandeling van tandarts Joseph Joshua en zocht contact. Ook zij werd slachtoffer van het nalatig handelen van de verdwenen tandarts uit Hoorn. De Geschilleninstantie Mondzorg kende haar een schadevergoeding toe. Nu zoekt ze meer lotgenoten en gedupeerden om gezamenlijk een deurwaarder in te schakelen. Op 21 november 2025 schakelt Renate de Geschilleninstantie Mondzorg om een officiële klacht in te dienen tegen tandarts Joseph Joshua. Ze was jarenlang tevreden in behandeling geweest in de praktijk, maar bij een andere tandarts. Na het ",
+          "categories": [
+            "Gezondheid",
+            "Misdaad & straf"
+          ]
+        },
+        {
           "title": "Negen meldingen rond azc Medemblik te herleiden tot twee bewoners",
           "link": "https://www.streekomroepwestfriesland.nl/negen-meldingen-rond-azc-medemblik-te-herleiden-tot-twee-bewoners/",
           "pubDate": "Mon, 21 Dec 2026 15:30:00 +0000",
-          "description": "Burgermeester Pijl liet vorige week weten dat het cameratoezicht bij de COA-locatie in Medemblik verlengt wordt. Sinds de opening hebben er negen incidenten plaatsgevonden in de gemeente die te herleiden zijn naar twee azc-bewoners. Beide bewoners zijn bekend bij de politie. Eén van hen krijgt een gebiedsverbod opgelegd door de burgemeester. \"Negen van alle 105 meldingen in de gemeente sinds de opening zijn mogelijk of rechtstreeks te relateren aan het azc, waaronder drie meldingen vanaf het azc-terrein\", meldt het college. In Opperdoes zijn geen azc-gerelateerde incidenten geregistreerd. De meldingen die gelinkt worden aan het azc, zijn te herleiden naar twee van de 263 inwoners van de loca",
+          "description": "Burgemeester Pijl liet vorige week weten dat het cameratoezicht bij de COA-locatie in Medemblik verlengd wordt. Sinds de opening hebben er negen incidenten plaatsgevonden in de gemeente die te herleiden zijn naar twee azc-bewoners. Beide bewoners zijn bekend bij de politie. Eén van hen krijgt een gebiedsverbod opgelegd door de burgemeester. \"Negen van alle 105 meldingen in de gemeente sinds de opening zijn mogelijk of rechtstreeks te relateren aan het azc, waaronder drie meldingen vanaf het azc-terrein\", meldt het college. In Opperdoes zijn geen azc-gerelateerde incidenten geregistreerd. De meldingen die gelinkt worden aan het azc, zijn te herleiden naar twee van de 263 inwoners van de locat",
           "categories": [
             "Misdaad & straf"
           ]
@@ -726,15 +736,6 @@
           "description": "Wat staat er te gebeuren in de gemeente Enkhuizen de komende 4 jaar? En welke wethouders zitten er sinds deze zomer in het college van B&W? In de serie ‘Te Rade Gaan’ vertellen de burgemeester en wethouders over de plannen die na de verkiezingen zijn opgesteld in de gemeente in het coalitieakkoord. Verslaggever Sander Huisman gaat te rade en rijdt met een busje door Enkhuizen. Tekst gaat verder onder de video Na de verkiezingen in maart van dit jaar zijn in Enkhuizen de gesprekken begonnen om tot een nieuwe coalitie te komen. In ‘Te Rade Gaan’ stelt Sander Huisman de nieuwe wethouders voor. In Enkhuizen hebben 5 partijen een coalitie gevormd die samen 3 wethouders hebben aangesteld. Natuurli",
           "categories": [
             "Politiek"
-          ]
-        },
-        {
-          "title": "Cadeaus voor Noord-Hollandse kinderen die in armoede opgroeien: \"Dit raakt enorm\"",
-          "link": "https://www.streekomroepwestfriesland.nl/cadeaus-voor-noord-hollandse-kinderen-die-in-armoede-opgroeien-dit-raakt-enorm/",
-          "pubDate": "Sat, 19 Dec 2026 10:30:00 +0000",
-          "description": "Voor zo’n 1.500 kinderen in Noord-Holland is een cadeautje met kerst niet vanzelfsprekend. Stichting Puur for Kids wil daar verandering in brengen en zamelt ieder jaar duizenden cadeaus in voor gezinnen die het financieel moeilijk hebben. Ook Sportcentrum Stede Broec in Bovenkarspel deed mee en haalde dit jaar een recordaantal van 442 cadeaus op. Ieder kind verdient een cadeau met kerst. Dat is de gedachte achter de jaarlijkse kerstactie van Stichting Puur for Kids. Wat in 2007 begon als een persoonlijk initiatief, is inmiddels uitgegroeid tot een grote actie waarbij duizenden mensen, bedrijven en organisaties betrokken zijn. Steeds meer vraag naar cadeaus Dit jaar worden ongeveer 6.000 cade",
-          "categories": [
-            "Kunst & cultuur"
           ]
         }
       ]
