@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T16:49:14.808Z",
+  "updated": "2026-12-22T01:20:59.000Z",
   "failedSources": [
     {
       "id": "hoornactueel",
@@ -17,6 +17,16 @@
       "id": "hoornnieuws",
       "label": "Hoornnieuws",
       "items": [
+        {
+          "title": "Wham Wham boekt zes volleybalzeges in Zwaag",
+          "link": "https://hoornnieuws.nl/2026/12/21/zwaag-wham-wham-zes-volleybalzeges-19-december-2026/",
+          "pubDate": "Mon, 21 Dec 2026 17:10:03 +0000",
+          "description": "Zes seniorenteams van Wham Wham hebben zaterdag 19 december hun thuiswedstrijd gewonnen in sporthal De Opgang in Zwaag. De ploeg van Dames 1 versloeg het Alkmaarse Alvoco met 3–1. Heren 1 won met 4–0 van VVW uit Wervershoof. Dames 1 zag Alvoco na de eerste set terugkomen tot 1–1. Daarna trok Wham Wham de wedstrijd naar zich toe met 25–19 en 25–15. Ook Dames 3 en Heren 3 wonnen zonder setverlies. Zij speelden tegen Clam Dycke en Reflection. Dames 6 was met 3–1 te sterk voor NIVO. Heren 4 won met dezelfde cijfers van Kroefi, na verlies van de eerste set. De zes teams pakten samen 21 sets. Wie Dames 1 opnieuw wil zien spelen, kan op zaterdag 16 januari terecht in sporthal Oosterhout in Alkmaar.",
+          "categories": [
+            "Hoorn",
+            "Sport"
+          ]
+        },
         {
           "title": "Hoorn houdt nieuwjaarsduik op het stadsstrand",
           "link": "https://hoornnieuws.nl/2026/12/21/hoorn-nieuwjaarsduik-reuring-stadsstrand-1-januari-2027/",
@@ -106,16 +116,6 @@
             "Hoorn",
             "Lokaal Nieuws"
           ]
-        },
-        {
-          "title": "Hoorn zamelt op 9 januari kerstbomen in op twaalf plekken",
-          "link": "https://hoornnieuws.nl/2026/12/20/hoorn-kerstbomen-inleveren-9-januari-2027/",
-          "pubDate": "Sun, 20 Dec 2026 07:10:03 +0000",
-          "description": "Inwoners van de gemeente Hoorn kunnen zaterdag 9 januari 2027 hun kerstboom laten versnipperen. De gemeente heeft twaalf inleverpunten in verschillende wijken. Ze zijn op verschillende tijden open, dus kijk vooraf waar en wanneer je terechtkunt. De eerste plekken gaan om 09.00 uur open, onder meer het Diamantplein in Nieuwe Steen. Vanaf 10.45 uur kun je bijvoorbeeld naar het basketbalveld aan de Astronautenweg in de Grote Waal. In de binnenstad is de parkeerplaats aan de Nieuwe Wal van 13.00 tot 14.30 uur aan de beurt. De laatste drie plekken sluiten om 16.15 uur. Bekijk alle adressen en tijden bij de gemeente Hoorn . Kinderen krijgen per ingeleverde boom een lot. Op 13 januari maakt de geme",
-          "categories": [
-            "Gemeentenieuws",
-            "Hoorn"
-          ]
         }
       ]
     },
@@ -159,6 +159,13 @@
           "categories": []
         },
         {
+          "title": "Feestdagenspecial",
+          "link": "https://www.hoornsdagblad.nl/feestdagen/feestdagenspecial",
+          "pubDate": "Mon, 21 Dec 2026 07:00:00 +0100",
+          "description": "December, de maand van de feestdagen, en natuurlijk hopen wij allen op een ouderwetse gezellige manier de feestdagen met elkaar door te brengen want dat is waar ze toch voor bedoeld zijn. Toch zijn er ook mensen die de feestdagen alleen moeten doorbrengen en wij vragen om ook daar eens bij stil te [...]",
+          "categories": []
+        },
+        {
           "title": "Always Forward geeft voorsprong uit handen, Schagen United neemt de punten mee",
           "link": "https://www.hoornsdagblad.nl/sport/always-forward-geeft-voorsprong-uit-handen-schagen-united-neemt-de-punten-mee",
           "pubDate": "Sun, 20 Dec 2026 22:38:44 +0100",
@@ -188,7 +195,7 @@
         },
         {
           "title": "Wisselvallig weer houdt aan, met zachte kerstdagen in het vooruitzicht",
-          "link": "https://www.hoornsdagblad.nl/regio/wisselvallig-weer-houdt-aan-met-zachte-kerstdagen-in-het-vooruitzicht",
+          "link": "https://www.hoornsdagblad.nl/algemeen/wisselvallig-weer-houdt-aan-met-zachte-kerstdagen-in-het-vooruitzicht",
           "pubDate": "Sat, 19 Dec 2026 07:37:56 +0100",
           "description": "NEDERLAND – In de aanloop naar kerst blijft het wisselvallig en zacht voor de tijd van het jaar. Wolken en perioden met regen bepalen de komende dagen het weerbeeld. Ook tijdens de feestdagen lijkt winterweer uit te blijven. Op beide kerstdagen kan de temperatuur oplopen tot ongeveer 10 [...]",
           "categories": []
@@ -254,13 +261,6 @@
           "link": "https://www.hoornsdagblad.nl/regio/een-gebied-1-jaar-1000-soorten-ontdek-de-biodiversiteit-van-natuurpark-blokweer",
           "pubDate": "Thu, 17 Dec 2026 10:02:26 +0100",
           "description": "HOORN - MAK Blokweer en KNNV Hoorn/West-Friesland slaan de handen ineen voor een bijzonder natuuronderzoek. In 2027 gaan we samen op zoek naar minstens 1.000 verschillende wilde soorten in Natuurpark Blokweer. Iedereen kan meedoen!Hoeveel verschillende soorten leven er eigenlijk in Natuurpark [...]",
-          "categories": []
-        },
-        {
-          "title": "Hoorn trotse deelnemer om stad nog inclusiever te maken",
-          "link": "https://www.hoornsdagblad.nl/gemeente/hoorn-trotse-deelnemer-om-stad-nog-inclusiever-te-maken",
-          "pubDate": "Thu, 17 Dec 2026 09:59:24 +0100",
-          "description": "HOORN - Samen werken aan een openbare ruimte waarin iedereen zelfstandig, veilig en prettig kan bewegen en meedoen. Dat is een belangrijke prioriteit in het coalitieakkoord van het Hoornse college. Woensdag 16 december is op het stadhuis in Hoorn de intentieverklaring van het Inclusiepact [...]",
           "categories": []
         }
       ]
@@ -415,6 +415,33 @@
       "id": "rodi",
       "label": "Rodi Hoorn",
       "items": [
+        {
+          "title": "Burgemeester Jan Nieuwenburg over vuurwerkverbod in Hoorn: ‘Een mooie jaarwisseling draait om veel meer dan vuurwerk’",
+          "link": "https://www.rodi.nl/hoorn/gemeentenieuws/516399/burgemeester-jan-nieuwenburg-over-vuurwerkverbod-in-hoorn-een-mooie-jaarwisseling-draait-om-veel-meer-dan-vuurwerk",
+          "pubDate": "Mon, 21 Dec 2026 18:03:08 Z",
+          "description": "HOORN - Oud en nieuw is voor veel mensen een bijzondere traditie. Een moment om samen het oude jaar af te sluiten en het nieuwe jaar feestelijk te beginnen. Voor wie gewend was zelf vuurwerk af te steken, ziet de jaarwisseling er dit jaar anders uit. Sinds 1 augustus 2026 geldt in heel Nederland een vuurwerkverbod. Alleen klein F1-vuurwerk blijft toegestaan.",
+          "categories": [
+            "Gemeentenieuws"
+          ]
+        },
+        {
+          "title": "Byzantijnse klanken én hedendaagse pop in Oosterkerk Hoorn",
+          "link": "https://www.rodi.nl/hoorn/uit/516397/byzantijnse-klanken-en-hedendaagse-pop-in-oosterkerk-hoorn",
+          "pubDate": "Mon, 21 Dec 2026 17:55:06 Z",
+          "description": "HOORN - Het Hoorns Byzantijns Mannenkoor geeft zondag 3 januari om 15.00 uur zijn jaarlijkse nieuwjaarsconcert in de Oosterkerk in Hoorn. Het koor werkt dit jaar samen met koor GrenzeNloos.",
+          "categories": [
+            "Uit"
+          ]
+        },
+        {
+          "title": "Kerst Samen in Hoorn: 120 gasten aan gratis kerstdiner in Oosterkerk",
+          "link": "https://www.rodi.nl/hoorn/nieuws/516396/kerst-samen-in-hoorn-120-gasten-aan-gratis-kerstdiner-in-oosterkerk",
+          "pubDate": "Mon, 21 Dec 2026 17:45:51 Z",
+          "description": "HOORN - In de Oosterkerk in Hoorn schoven zaterdagavond 19 december maar liefst 120 gasten aan voor Kerst Samen. De kerk zat vol voor een gratis kerstdiner met muziek en tijd om elkaar te ontmoeten.",
+          "categories": [
+            "Nieuws"
+          ]
+        },
         {
           "title": "Westfriezen krijgen gratis ansichtkaarten om contact met buren te leggen",
           "link": "https://www.rodi.nl/hoorn/nieuws/516391/westfriezen-krijgen-gratis-ansichtkaarten-om-contact-met-buren-te-leggen",
@@ -609,33 +636,6 @@
           "link": "https://www.rodi.nl/hoorn/nieuws/515877/dierenarts-maurice-kuyten-uit-zwaag-werkt-ruim-80-uur-per-week-mijn-werk-voelt-meer-als-hobby",
           "pubDate": "Wed, 16 Dec 2026 15:33:47 Z",
           "description": "ZWAAG - Lange werkdagen, emotioneel zware situaties en discussies met klanten kunnen dierenartsen mentaal flink belasten. Dierenarts Maurice Kuyten (39) van Dierenkliniek Zwaag aan het Keern in Zwaag maakt werkweken van meer dan tachtig uur. Toch ervaart hij zelf weinig mentale druk. \"Ik haal ontzettend veel energie uit mijn werk. Maar ik weet ook: dit moet niet voor altijd zo doorgaan.\"",
-          "categories": [
-            "Nieuws"
-          ]
-        },
-        {
-          "title": "Zorgkosten in Hoorn in tien jaar tijd met bijna duizend euro gestegen",
-          "link": "https://www.rodi.nl/hoorn/zorg/515872/zorgkosten-in-hoorn-in-tien-jaar-tijd-met-bijna-duizend-euro-gestegen",
-          "pubDate": "Wed, 16 Dec 2026 14:51:42 Z",
-          "description": "HOORN - De zorgkosten in Hoorn zijn de afgelopen tien jaar flink gestegen. In 2015 werd gemiddeld 1.838 euro per verzekerde uitgegeven aan zorg vanuit de basisverzekering. In 2024 was dat opgelopen tot 2.807 euro. Een stijging van maar liefst 52,7 procent. Daarmee zijn de zorguitgaven in Hoorn harder gestegen dan gemiddeld in Noord-Holland en de rest van Nederland.",
-          "categories": [
-            "Zorg"
-          ]
-        },
-        {
-          "title": "Scrooge keert terug naar het Foreestenhuis in Hoorn",
-          "link": "https://www.rodi.nl/hoorn/uit/515870/scrooge-keert-terug-naar-het-foreestenhuis-in-hoorn",
-          "pubDate": "Wed, 16 Dec 2026 14:29:38 Z",
-          "description": "HOORN - Acteur Frederik de Groot speelt opnieuw Scrooge in het Foreestenhuis aan het Grote Oost in Hoorn. De voorstelling naar A Christmas Carol van Charles Dickens is te zien op 22, 23 en 26 december, twee keer per dag.",
-          "categories": [
-            "Uit"
-          ]
-        },
-        {
-          "title": "Boksen als middel, een betere toekomst als doel: jongeren sluiten Hoorn Connect af met certificaat",
-          "link": "https://www.rodi.nl/hoorn/nieuws/515715/boksen-als-middel-een-betere-toekomst-als-doel-jongeren-sluiten-hoorn-connect-af-met-certificaat",
-          "pubDate": "Wed, 16 Dec 2026 14:07:03 Z",
-          "description": "ZWAAG - Na tien weken sporten, persoonlijke begeleiding en het opbouwen van vertrouwen is het traject Hoorn Connect afgelopen vrijdag feestelijk afgesloten. De deelnemende jongeren ontvingen een certificaat. Rachid Saïdi van sportschool Generation Gym in Zwaag kijkt met trots terug op het project. \"De jongens hebben het supergoed gedaan.\"",
           "categories": [
             "Nieuws"
           ]
