@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T19:24:13.013Z",
+  "updated": "2026-12-27T02:31:32.245Z",
   "failedSources": [
     {
       "id": "hoornactueel",
@@ -17,6 +17,27 @@
       "id": "hoornnieuws",
       "label": "Hoornnieuws",
       "items": [
+        {
+          "title": "Hoorn: De Eekhoorn brengt meubelmerken samen onder WOOOD",
+          "link": "https://hoornnieuws.nl/2026/12/26/hoorn-eekhoorn-merken-samen-woood-december-2026/",
+          "pubDate": "Sat, 26 Dec 2026 23:15:04 +0000",
+          "description": "HOORN – Het Hoornse meubelbedrijf De Eekhoorn gaat zijn eigen interieurmerken voortaan onder één naam presenteren. WOOOD wordt het consumentenmerk waaronder ook BePureHome, Basiclabel en Exotan worden samengebracht. De veranderingen zullen ook aan de buitenkant van het hoofdkantoor in Hoorn zichtbaar worden. Het bedrijf maakte op 17 december bekend dat de oude logo’s plaatsmaken voor die van WOOOD. Als bedrijfsnaam blijft De Eekhoorn gewoon bestaan. Voor klanten die in Hoorn meubels en woonideeën willen bekijken, verandert er weinig. Het WOOOD Experience Center blijft toegankelijk. De samenvoeging van de merken is onderdeel van een koerswijziging waarmee het West-Friese bedrijf herkenbaarder",
+          "categories": [
+            "Hoorn",
+            "Ondernemen"
+          ]
+        },
+        {
+          "title": "Hoorn ontvangt cabarettalent Fimme Bakker in Het Park op 22 januari",
+          "link": "https://hoornnieuws.nl/2026/12/26/hoorn-fimme-bakker-zwaargewicht-het-park-22-januari-2027/",
+          "pubDate": "Sat, 26 Dec 2026 21:15:03 +0000",
+          "description": "HOORN – Cabaretier Fimme Bakker staat op vrijdag 22 januari 2027 met zijn voorstelling Zwaargewicht in Schouwburg Het Park. De avond maakt deel uit van de Friday Comedy Night, een initiatief van twee Hoornse theaters. Bakker won in 2023 de juryprijs op het Groninger Studenten Cabaret Festival. Hij speelde eerder samen met zijn vader Bram Bakker een voorstelling. Met zijn eerste avondvullende solo staat hij nu zelf op het podium. In zijn nieuwe programma kijkt de cabaretier met humor naar het menselijke verlangen naar controle en de gewoontes waar we maar moeilijk vanaf komen. Het Park werkt voor de reeks comedyavonden samen met Theater Het Pakhuis. Zo krijgen beginnende artiesten de kans om ",
+          "categories": [
+            "Agenda / Evenementen",
+            "Cultuur",
+            "Hoorn"
+          ]
+        },
         {
           "title": "Bovenkarspel begint 4 januari met rustige wandeling in het Streekbos",
           "link": "https://hoornnieuws.nl/2026/12/26/bovenkarspel-mindwalk-streekbos-4-januari-2027/",
@@ -95,26 +116,6 @@
           "description": "HOORN – Kinderen vanaf acht jaar kunnen op zaterdag 9 januari in Hoorn naar de familievoorstelling De Proefkeuken en de WC van tijd . Pieter Hulst en Willem Voogd staan om 19.00 uur in de grote zaal van Schouwburg Het Park aan de Westerdijk 4. In het verhaal staat hun Proefkeuken op het punt te verdwijnen. De twee zoeken een uitvinding die de keuken kan redden. Die zoektocht voert ze terug naar de tijd van de Romeinen. Dat is ook het thema voor bezoekers die verkleed willen komen. Het theater nodigt kinderen en ouders uit om bijvoorbeeld in een toga naar de zaal te komen. Op de voorstellingspagina staat een korte uitleg om er zelf een van een laken te maken. Een kaartje kost € 28,50. Kaarten",
           "categories": [
             "Cultuur",
-            "Hoorn"
-          ]
-        },
-        {
-          "title": "Bovenkarspel ontvangt nieuwjaarsreceptie Stede Broec op 6 januari",
-          "link": "https://hoornnieuws.nl/2026/12/26/bovenkarspel-nieuwjaarsreceptie-stede-broec-het-postkantoor-6-januari-2027/",
-          "pubDate": "Sat, 26 Dec 2026 05:20:04 +0000",
-          "description": "BOVENKARSPEL – De gemeente Stede Broec houdt woensdag 6 januari haar jaarlijkse nieuwjaarsreceptie in Het Postkantoor. Inwoners kunnen tussen 19.30 en 21.00 uur binnenlopen bij het theater aan de Hoofdstraat 17. Ook inwoners van Grootebroek en Lutjebroek zijn welkom op de gemeentelijke bijeenkomst. Wie het nieuwe jaar samen met dorpsgenoten wil beginnen, hoeft daarvoor dus niet naar het gemeentehuis. De receptie is in het monumentale pand waar tegenwoordig het theater van Stede Broec zit. In Het Postkantoor zijn door het jaar heen ook films, voorstellingen en andere evenementen. De gemeente heeft tijd en locatie opgenomen in haar openbare uitnodiging . Wie meer activiteiten in West-Friesland",
-          "categories": [
-            "Gemeentenieuws",
-            "Hoorn"
-          ]
-        },
-        {
-          "title": "Drechterland laat buurten zoutkist aanvragen tegen gladheid",
-          "link": "https://hoornnieuws.nl/2026/12/26/drechterland-zoutkist-aanvragen-fixi-strooiroutes-winter-2026/",
-          "pubDate": "Sat, 26 Dec 2026 01:20:03 +0000",
-          "description": "Wie in Drechterland zelf een openbare stoep of straat in de buurt wil strooien, kan een zoutkist aanvragen bij de gemeente. Die mogelijkheid staat in het gemeentelijke winterbericht van 23 december. De aanvraag loopt via Fixi. De gemeente neemt daarna contact op over de plaatsing. De gemeente vraagt dat één buurtbewoner contactpersoon is en de kist beheert. Het zout is bedoeld voor openbare plekken in de buurt. Drechterland strooit zelf vooral op doorgaande wegen, fietspaden en routes die woonwijken verbinden. Ook wegen bij scholen, winkels en zorgcentra worden meegenomen waar de strooiwagen erbij kan. Stoepen en sommige kleinere wegen vallen buiten de gemeentelijke strooiroutes. Op de kaart",
-          "categories": [
-            "Gemeentenieuws",
             "Hoorn"
           ]
         }
