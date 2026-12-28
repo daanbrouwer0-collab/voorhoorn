@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-28T02:49:45.308Z",
+  "updated": "2026-12-28T17:42:22.805Z",
   "failedSources": [
     {
       "id": "hoornactueel",
       "label": "HoornActueel",
-      "error": "The operation was aborted due to timeout"
+      "error": "fetch failed"
     },
     {
       "id": "onswestfriesland",
@@ -17,6 +17,66 @@
       "id": "hoornnieuws",
       "label": "Hoornnieuws",
       "items": [
+        {
+          "title": "Hoorn: Feeling Fit Festival op 24 januari gaat niet door",
+          "link": "https://hoornnieuws.nl/2026/12/28/hoorn-feeling-fit-festival-wintereditie-24-januari-2027-geannuleerd/",
+          "pubDate": "Mon, 28 Dec 2026 15:10:03 +0000",
+          "description": "Het Feeling Fit Festival dat op zondag 24 januari 2027 op ijsbaan De Westfries in Hoorn zou plaatsvinden, is afgelast. De organisatoren hebben de wintereditie geschrapt omdat er te weinig kaarten zijn verkocht om het evenement door te kunnen laten gaan. De festivaldag zou in het teken staan van bewegen, gezondheid en ontmoeting. Voor het eerst zouden ook kinderen vanaf zes jaar met hun gezinnen kunnen deelnemen. Hoewel er al volop voorbereidingen waren getroffen, wil de organisatie de financiële risico’s van de benodigde investeringen niet nemen. Wie al een kaartje heeft gekocht, ontvangt volgens het festival persoonlijk bericht over de afhandeling en terugbetaling. De organisatoren hopen in",
+          "categories": [
+            "Agenda / Evenementen",
+            "Hoorn"
+          ]
+        },
+        {
+          "title": "Jeugd Westfriezen uit Zwaag traint met handbalinternationals",
+          "link": "https://hoornnieuws.nl/2026/12/28/zwaag-westfriezen-jeugd-handbalclinic-weesp-27-december-2026/",
+          "pubDate": "Mon, 28 Dec 2026 13:15:03 +0000",
+          "description": "ZWAAG – Zes jeugdleden van handbalvereniging Westfriezen uit Zwaag kregen zondag 27 december een training van twee Nederlandse internationals. Angela Malestein en Loïs Abbingh stonden met de jonge handballers op de vloer van sporthal Weespersluis in Weesp. Vier deelnemers kwamen uit het D2-team van Westfriezen en twee uit D1. Zij oefenden onder meer hun techniek en het samenspelen, zo meldt de vereniging . Ook was er aandacht voor plezier in de sport. De middag was georganiseerd door MAP Next Gen en de plaatselijke handbalvereniging We HaVe. Malestein en Abbingh hebben MAP Next Gen samen met Estevana Polman opgezet om jonge handballers te inspireren. Voor de zes speelsters uit Zwaag was het ",
+          "categories": [
+            "Hoorn",
+            "Sport"
+          ]
+        },
+        {
+          "title": "Treinverkeer bij Obdam stilgelegd na aanrijding",
+          "link": "https://hoornnieuws.nl/2026/12/28/obdam-spoor-aanrijding-treinverkeer-hoorn-28-december-2026/",
+          "pubDate": "Mon, 28 Dec 2026 13:10:03 +0000",
+          "description": "OBDAM – Door een aanrijding op het spoor bij Obdam is maandag het treinverkeer tussen Heerhugowaard en Hoorn stil komen te liggen. Hulpdiensten kwamen ter plaatse. Reizigers op het traject kregen te maken met uitval van treinen en vertraging. Ambulances en politie werden ingezet. Ook werd medische hulp vanuit de lucht opgeroepen. Over de toestand van de betrokken persoon is geen bevestigde informatie beschikbaar. Voor reizigers bestaat de mogelijkheid dat zij langer onderweg zijn, ook als het treinverkeer weer op gang komt. In de storingsinformatie werden vervangende bussen tussen Heerhugowaard, Obdam en Hoorn aangekondigd. Omdat de situatie kan veranderen, is het verstandig om kort voor ver",
+          "categories": [
+            "112 Nieuws",
+            "Hoorn"
+          ]
+        },
+        {
+          "title": "Hoornse bedrijven kunnen zich aanmelden voor open bedrijvenweek",
+          "link": "https://hoornnieuws.nl/2026/12/28/west-friesland-bedrijven-aanmelden-open-bedrijvenweek-maart-2027/",
+          "pubDate": "Mon, 28 Dec 2026 11:15:03 +0000",
+          "description": "Ondernemers in Hoorn en omgeving kunnen zich aanmelden voor de Kom Binnen Bij Bedrijven Dagen. Van 13 tot en met 20 maart 2027 krijgen inwoners van Noord-Holland Noord weer de gelegenheid om bij werkgevers binnen te kijken. De Hoornse Ondernemers Compagnie (HOC) roept bedrijven op om mee te doen. Een ondernemer kan zelf bedenken hoe bezoekers worden ontvangen, bijvoorbeeld met een rondleiding, een demonstratie of een workshop. Zo kunnen jongeren kennismaken met een beroep en kunnen werkzoekenden meer ontdekken over banen in de regio. Voor de eerste aanmelding zijn een bedrijfsomschrijving en een logo voldoende. Bedrijven krijgen tot eind januari de tijd om hun pagina verder in te vullen. Van",
+          "categories": [
+            "Hoorn",
+            "Ondernemen"
+          ]
+        },
+        {
+          "title": "Woonmatch in Hoorn en West-Friesland pas in januari terug verwacht",
+          "link": "https://hoornnieuws.nl/2026/12/28/hoorn-west-friesland-woonmatch-januari-2027/",
+          "pubDate": "Mon, 28 Dec 2026 11:10:04 +0000",
+          "description": "HOORN – Wie in Hoorn, Enkhuizen of de rest van West-Friesland een huurwoning zoekt, moet nog even geduld hebben. Het regionale woningplatform Woonmatch is na een cyberaanval buiten gebruik. Woningcorporatie De Woonschakel verwacht dat de nieuwe website in de eerste week van januari 2027 beschikbaar komt. Ook Intermaris biedt zijn Hoornse huurwoningen via Woonmatch West-Friesland aan. Reageren op een woning of je voor het eerst inschrijven lukt voorlopig niet. Je opgebouwde wachttijd blijft wel behouden. Voor advertenties die tijdens de storing online stonden, krijg je later extra tijd om te reageren. Een eerder geregistreerde reactie blijft geldig. Heb je al een woning aangeboden gekregen? B",
+          "categories": [
+            "Hoorn",
+            "Lokaal Nieuws"
+          ]
+        },
+        {
+          "title": "Westfriezen in Zwaag verliest komende zomer trainer Stephan Kaaij",
+          "link": "https://hoornnieuws.nl/2026/12/28/zwaag-westfriezen-trainer-stephan-kaaij-vertrekt-2027/",
+          "pubDate": "Mon, 28 Dec 2026 07:05:03 +0000",
+          "description": "Westfriezen krijgt volgend seizoen een andere hoofdtrainer. Stephan Kaaij stopt na afloop van het huidige voetbaljaar bij de club in Zwaag, meldt Hoorns Dagblad zondag op basis van een reactie van voetbalvoorzitter Nico Bennis. De beslissing komt terwijl het eerste elftal op de derde plaats in de tweede klasse A staat. Volgens Bennis is het bestuur tevreden over de prestaties, maar wil de spelersgroep na twee seizoenen verder met een nieuwe trainer. De clubleiding heeft daarover met de spelersraad gesproken. Kaaij begon in de zomer van 2025 op sportpark ’t Krijt als opvolger van Joep Groen. Hij werkte eerder als hoofdtrainer bij FC Medemblik, waar hij twee keer promoveerde. Westfriezen maakt",
+          "categories": [
+            "Hoorn",
+            "Sport"
+          ]
+        },
         {
           "title": "Koggenland vraagt ondernemers naar veiligheid op werklocaties",
           "link": "https://hoornnieuws.nl/2026/12/27/koggenland-ondernemers-veiligheidsenquete-15-januari-2027/",
@@ -56,70 +116,6 @@
             "Gemeentenieuws",
             "Hoorn"
           ]
-        },
-        {
-          "title": "Enkhuizen: kinderen kunnen op 29 december aan de slag met Pixelhobby",
-          "link": "https://hoornnieuws.nl/2026/12/27/enkhuizen-pixelhobby-kinderen-westerstraat-29-december-2026/",
-          "pubDate": "Sun, 27 Dec 2026 15:05:03 +0000",
-          "description": "ENKHUIZEN – Kinderen vanaf zes jaar kunnen in de kerstvakantie een eigen werkstuk maken met gekleurde pixels. Winkel Nieuwsgierig Aagje organiseert dinsdag 29 december om 14.00 uur een workshop aan de Westerstraat 67. Bij Pixelhobby druk je kleine gekleurde blokjes op de pinnetjes van een basisplaat. Zo ontstaat stap voor stap een afbeelding. Kinderen kunnen er bijvoorbeeld een sleutelhanger of magneet van maken. Deelname kost 5 euro. Wie nog een tweede sleutelhanger of magneet wil maken, betaalt 2,50 euro extra. Voor de middag geldt dat er een beperkt aantal plaatsen is. Aanmelden kan in de winkel of via het e-mailadres op de aankondiging van de workshop . Ouders wordt gevraagd de naam en l",
-          "categories": [
-            "Agenda / Evenementen",
-            "Hoorn"
-          ]
-        },
-        {
-          "title": "Blokker maakt op 30 december zelf winterzalf bij MAK Blokweer",
-          "link": "https://hoornnieuws.nl/2026/12/27/blokker-winterzalf-maken-mak-blokweer-30-december-2026/",
-          "pubDate": "Sun, 27 Dec 2026 11:15:04 +0000",
-          "description": "BLOKKER – Wie in de kerstvakantie iets creatiefs wil doen, kan woensdag 30 december terecht bij MAK Blokweer. Het natuurcentrum organiseert die dag een workshop waarin bezoekers met plantaardige ingrediënten hun eigen winterzalf samenstellen. Deelnemers maken kennis met verschillende planten en geuren. Ze kiezen zelf ingrediënten, waaronder dennenolie, en mengen die tot een verzorgingsproduct. Het eindresultaat gaat in een potje dat mee naar huis mag. De activiteit vindt plaats aan de Kloosterhout 1 in Blokker. In de agenda staat de workshop tussen 10.00 en 16.00 uur. De richtleeftijd is zes jaar; jongere kinderen mogen volgens de organisatie onder begeleiding meedoen. Er is plek voor maxima",
-          "categories": [
-            "Agenda / Evenementen",
-            "Hoorn",
-            "Lokaal Nieuws"
-          ]
-        },
-        {
-          "title": "Bovenkarspel houdt nieuwjaarsduik op 1 januari in het Streekbos",
-          "link": "https://hoornnieuws.nl/2026/12/27/bovenkarspel-nieuwjaarsduik-streekbos-1-januari-2027/",
-          "pubDate": "Sun, 27 Dec 2026 11:15:04 +0000",
-          "description": "BOVENKARSPEL – Wie het nieuwe jaar met een frisse duik wil beginnen, kan vrijdag 1 januari naar het Streekbos in Bovenkarspel. Bij IJgenweis aan de Veilingweg 21 staat weer een nieuwjaarsduik op de agenda. De duik begint volgens de aankondiging van Visit Enkhuizen om 13.30 uur. Deelnemers kunnen zich vanaf 12.00 uur ter plekke inschrijven. Meedoen kost vijf euro per persoon. Daarvoor krijgen de deelnemers ook een Unox-muts, warme chocolademelk en erwtensoep. De gemeente Stede Broec heeft op 14 december toestemming verleend voor het evenement. In de officiële bekendmaking staat dat het evenement tot 14.30 uur duurt. Het adres is bevestigd op de website van IJgenweis . Kijk vóór vertrek op de ",
-          "categories": [
-            "Agenda / Evenementen",
-            "Hoorn",
-            "Lokaal Nieuws"
-          ]
-        },
-        {
-          "title": "Dijklander in Hoorn sluit poliklinieken eerder op oudejaarsdag",
-          "link": "https://hoornnieuws.nl/2026/12/27/hoorn-dijklander-openingstijden-31-december-2026-1-januari-2027/",
-          "pubDate": "Sun, 27 Dec 2026 09:15:03 +0000",
-          "description": "HOORN – Wie op oudejaarsdag naar het Dijklander Ziekenhuis moet voor een afspraak op een polikliniek, moet rekening houden met aangepaste openingstijden. Op donderdag 31 december gaan de poliklinieken om 16.00 uur dicht. Het klantcontactcentrum is die dag telefonisch bereikbaar tot 15.45 uur. Op nieuwjaarsdag, vrijdag 1 januari, zijn de poliklinieken, röntgenafdelingen en laboratoria gesloten. Op die dag kun je er dus niet terecht om bloed te laten prikken of een röntgenfoto te laten maken. De spoedeisende hulp in Hoorn en Purmerend blijft wel open. Voor wie rond de jaarwisseling op bezoek wil bij iemand in het ziekenhuis, verwijst het Dijklander naar de eigen website. Daar staan de bezoekre",
-          "categories": [
-            "Hoorn",
-            "Lokaal Nieuws"
-          ]
-        },
-        {
-          "title": "Medemblik biedt dinsdag gratis hulp bij brieven en formulieren",
-          "link": "https://hoornnieuws.nl/2026/12/27/medemblik-gratis-formulierenbrigade-bibliotheek-29-december-2026/",
-          "pubDate": "Sun, 27 Dec 2026 09:15:03 +0000",
-          "description": "MEDEMBLIK – Wie tussen kerst en oud en nieuw blijft zitten met een ingewikkelde brief of een formulier dat moet worden ingevuld, kan dinsdag 29 december terecht in Bibliotheek Medemblik. De Formulierenbrigade is daar volgens de bibliotheekagenda tussen 14.00 en 16.00 uur aanwezig. Vrijwilligers helpen inwoners onder meer met het begrijpen van post van de overheid, woningcorporatie of bank. Ook ondersteunen zij mensen bij digitale aanvragen en formulieren, bijvoorbeeld voor toeslagen of kwijtschelding. De hulp kost niets en vooraf aanmelden is niet nodig. Neem de betreffende brief of het formulier mee. Het Sociaal Loket adviseert daarnaast een identiteitsbewijs mee te nemen en te zorgen dat j",
-          "categories": [
-            "Agenda / Evenementen",
-            "Hoorn",
-            "Lokaal Nieuws"
-          ]
-        },
-        {
-          "title": "Enkhuizen biedt vanaf 11 januari gratis computerles",
-          "link": "https://hoornnieuws.nl/2026/12/27/enkhuizen-gratis-computercursus-klik-en-tik-11-januari-2027/",
-          "pubDate": "Sun, 27 Dec 2026 07:15:03 +0000",
-          "description": "Enkhuizers die handiger willen worden met een computer, tablet of smartphone kunnen vanaf maandag 11 januari terecht bij de bibliotheek. De Westfriese Bibliotheken beginnen daar opnieuw met de gratis computercursussen Klik en Tik. Er zijn twee niveaus. Beginners oefenen onder begeleiding met internetten, e-mailen en de bediening van een computer. Wie al wat ervaring heeft, kan verder leren, bijvoorbeeld over digitale overheidszaken, het bewaren van foto's of het werken met Word en Excel. De lessen worden in blokken van zes weken aangeboden. Deelnemers leren in hun eigen tempo en kunnen ook zelfstandig verder oefenen. De bibliotheek vraagt deelnemers hun eigen apparaat mee te nemen. Een lesbo",
-          "categories": [
-            "Agenda / Evenementen",
-            "Hoorn",
-            "Lokaal Nieuws"
-          ]
         }
       ]
     },
@@ -127,6 +123,48 @@
       "id": "hoornsdagblad",
       "label": "Hoornsdagblad",
       "items": [
+        {
+          "title": "OM waarschuwt: zwaardere sancties voor feestverstoorders tijdens de jaarwisseling",
+          "link": "https://www.hoornsdagblad.nl/112-hoorn/om-waarschuwt-zwaardere-sancties-voor-feestverstoorders-tijdens-de-jaarwisseling",
+          "pubDate": "Mon, 28 Dec 2026 15:10:35 +0100",
+          "description": "NEDERLAND - Het Openbaar Ministerie treedt tijdens de komende jaarwisseling hard op tegen vernieling, agressie en geweld tegen functionarissen met een publieke taak. Afhankelijk van het soort zaken doet het OM deze zelf af met een boete of taakstraf, of brengt het OM verdachten voor de rechter. [...]",
+          "categories": []
+        },
+        {
+          "title": "Tweede editie De Hoornse Popdag op zaterdag 17 april",
+          "link": "https://www.hoornsdagblad.nl/uitgaan/tweede-editie-de-hoornse-popdag-op-zaterdag-17-april",
+          "pubDate": "Mon, 28 Dec 2026 14:37:33 +0100",
+          "description": "HOORN - In Hoorn en omstreken wordt enorm veel goede muziek geschreven en vertolkt – iets om trots op te zijn als regio! Op zaterdag 17 april krijgt dat creatieve talent de kans om zich te laten zien en horen, tijdens de tweede Hoornse Popdag. Vanaf vandaag kunnen muzikanten zich opgeven voor een [...]",
+          "categories": []
+        },
+        {
+          "title": "Voorlopig geen treinen tussen Heerhugowaard en Hoorn vanwege ongeluk op het spoor",
+          "link": "https://www.hoornsdagblad.nl/112-hoorn/voorlopig-geen-treinen-tussen-heerhugowaard-en-hoorn-vanwege-ongeluk-op-het-spoor",
+          "pubDate": "Mon, 28 Dec 2026 12:36:59 +0100",
+          "description": "HEERHUGOWAARD/OBDAM - Er rijden de komende uren geen treinen van Heerhugowaard naar Hoorn vanwege een ongeval op het spoor. Deze vond plaats rond 11.55 uur nabij de Obdammerdijk in Obdam.De hulpdiensten rukten massaal uit. Twee ambulances, meerdere brandweervoertuigen en verschillende [...]",
+          "categories": []
+        },
+        {
+          "title": "Lezing 'Van pianofabriek tot gevreesde bommenwerper' bij Oorlogsmuseum Medemblik",
+          "link": "https://www.hoornsdagblad.nl/regio/lezing-van-pianofabriek-tot-gevreesde-bommenwerper-bij-oorlogsmuseum-medemblik",
+          "pubDate": "Mon, 28 Dec 2026 12:03:57 +0100",
+          "description": "MEDEMBLIK - Een kleine, onbewapende bommenwerper van hout? In een tijd waarin grote, zwaarbewapende metalen bommenwerpers de norm waren, werd het idee van de Britse vliegtuigontwerper Geoffrey de Havilland aanvankelijk weggehoond. Toch zou zijn ontwerp uitgroeien tot een van de meest veelzijdige [...]",
+          "categories": []
+        },
+        {
+          "title": "Nieuwe inrichting Geulweg bewijst zich bij hevige regenval",
+          "link": "https://www.hoornsdagblad.nl/gemeente/nieuwe-inrichting-geulweg-bewijst-zich-bij-hevige-regenval",
+          "pubDate": "Mon, 28 Dec 2026 10:13:02 +0100",
+          "description": "HOORN - Ruimte voor meer groen, een vernieuwde inrichting en slimme oplossingen voor regenwater. Dat is terug te zien in de eerste drie afgeronde fasen van de herinrichting Geulweg. De afgelopen maanden lieten meteen zien waarom die aanpassingen nodig zijn. Tijdens periodes met flinke regenval [...]",
+          "categories": []
+        },
+        {
+          "title": "25 jaar euro: bbp per inwoner 143 duizend gulden in 2025",
+          "link": "https://www.hoornsdagblad.nl/algemeen/l25-jaar-euro-bbp-per-inwoner-143-duizend-gulden-in-2025",
+          "pubDate": "Mon, 28 Dec 2026 06:41:59 +0100",
+          "description": "NEDERLAND - Op 1 januari 2027 is het 25 jaar geleden dat de euro werd ingevoerd. In deze periode is het bruto binnenlands product meer dan verdubbeld en stegen de prijzen met ruim 70 procent. De oorspronkelijke eurolanden zijn de bestemming van ruim de helft van de Nederlandse goederenuitvoer, maar [...]",
+          "categories": []
+        },
         {
           "title": "Westfriezen en trainer Stephan Kaaij na dit seizoen uit elkaar",
           "link": "https://www.hoornsdagblad.nl/sport/westfriezen-en-trainer-stephan-kaaij-na-dit-seizoen-uit-elkaar",
@@ -223,48 +261,6 @@
           "link": "https://www.hoornsdagblad.nl/specials/installateurs-in-hoorn",
           "pubDate": "Wed, 23 Dec 2026 08:00:00 +0100",
           "description": "Een goede installateur zorgt ervoor dat de techniek in je huis goed werkt: van de cv-ketel en warmtepomp tot elektra, ventilatie en sanitair. Hoorn telt meerdere installatiebedrijven die opvallen door vakmanschap, snelle service en duidelijke afspraken.In dit overzicht vind je de installateurs in [...]",
-          "categories": []
-        },
-        {
-          "title": "Hoorn blijft achter met vaak rijdend openbaar vervoer",
-          "link": "https://www.hoornsdagblad.nl/regio/hoorn-blijft-achter-met-vaak-rijdend-openbaar-vervoer",
-          "pubDate": "Wed, 23 Dec 2026 07:50:17 +0100",
-          "description": "HOORN - Van alle inwoners van Hoorn woont 56,4 procent op loopafstand van een halte waar minstens drie keer per uur een bus of trein vertrekt. Dat blijkt uit een vergelijking van vakantieverhuurplatform Holidu tussen de 46 grootste steden van het land. Hoorn eindigt daarmee op plek 29, flink onder [...]",
-          "categories": []
-        },
-        {
-          "title": "1 op 7 door gezondheidsproblemen moeite met meedoen aan sociale activiteiten",
-          "link": "https://www.hoornsdagblad.nl/zorg-en-gezondheid/l1-op-7-door-gezondheidsproblemen-moeite-met-meedoen-aan-sociale-activiteiten",
-          "pubDate": "Wed, 23 Dec 2026 06:44:15 +0100",
-          "description": "Van de mensen van 15 jaar of ouder geeft 9 procent aan door langdurige gezondheidsproblemen moeite te hebben met van huis gaan, of dit zelfs helemaal niet te kunnen. 14 procent ondervindt ongemak bij het deelnemen aan sociale activiteiten, zoals samenzijn met familie en vrienden of uit eten gaan, [...]",
-          "categories": []
-        },
-        {
-          "title": "Auto met drie inzittenden belandt in sloot langs Zuiderdracht in Oosterblokker",
-          "link": "https://www.hoornsdagblad.nl/112-hoorn/auto-met-drie-inzittenden-belandt-in-sloot-langs-zuiderdracht-in-oosterblokker",
-          "pubDate": "Wed, 23 Dec 2026 05:55:59 +0100",
-          "description": "OOSTERBLOKKER - Langs de Zuiderdracht in Oosterblokker is in de nacht van dinsdag op woensdag omstreeks 00.40 uur een auto in een sloot beland.De bestuurder verloor de macht over het stuur, waarna het voertuig in een slip raakte en in het water terechtkwam. In de auto zaten drie personen; niemand [...]",
-          "categories": []
-        },
-        {
-          "title": "Dankbaarheid als vorm van zelfbeminning",
-          "link": "https://www.hoornsdagblad.nl/zorg-en-gezondheid/dankbaarheid-als-vorm-van-zelfbeminning",
-          "pubDate": "Wed, 23 Dec 2026 05:30:02 +0100",
-          "description": "Bij zelfbeminning denken veel mensen dat het om masturbatie gaat. Maar er is een groot verschil. Masturbatie is een seksuele handeling waarbij je jezelf stimuleert om genot te ervaren, vaak met een orgasme als doel. Zelfbeminning gaat over de liefdevolle relatie die je met jezelf opbouwt. Daarvoor [...]",
-          "categories": []
-        },
-        {
-          "title": "Voor Daan (10) is kerst geen onbezorgde tijd",
-          "link": "https://www.hoornsdagblad.nl/goededoelen/voor-daan-10-is-kerst-geen-onbezorgde-tijd",
-          "pubDate": "Mon, 21 Dec 2026 16:55:00 +0100",
-          "description": "Duizenden kinderen in Nederland kijken op tegen de feestdagen. Zij worden in deze periode geconfronteerd met hun pijnlijke situatie. Voor hen is de decembermaand geen tijd van gezelligheid, cadeaus en lekker eten. De problemen thuis hielden ook tijdens de kerst niet op. Dat laat zijn sporen na. Zo [...]",
-          "categories": []
-        },
-        {
-          "title": "Brick City in Hoorn CS tijdens Kerstvakantie vaak open",
-          "link": "https://www.hoornsdagblad.nl/regio/brick-city-in-hoorn-cs-tijdens-kerstvakantie-vaak-open",
-          "pubDate": "Mon, 21 Dec 2026 14:11:03 +0100",
-          "description": "HOORN - Tijdens de Kerstvakantie is Brick City in Hoorn CS vaker open dan normaal! Je kunt er een hele middag bouwen met miljoenen LEGO steentjes. Gebruik je eigen fantasie of vraag naar de bouwpakketjes. In de stationshal rijden uiteraard veel treinen en kun je behalve een LEGO stad ook het Wilde [...]",
           "categories": []
         }
       ]
@@ -419,6 +415,51 @@
       "id": "rodi",
       "label": "Rodi Hoorn",
       "items": [
+        {
+          "title": "Hart van Hoorn wil duidelijkheid over jongeren in de bijstand",
+          "link": "https://www.rodi.nl/hoorn/politiek/516892/hart-van-hoorn-wil-duidelijkheid-over-jongeren-in-de-bijstand",
+          "pubDate": "Mon, 28 Dec 2026 16:58:44 Z",
+          "description": "HOORN - Hoeveel jongeren in Hoorn ontvangen een bijstandsuitkering en wat wordt er gedaan om hen aan werk of een opleiding te helpen? Die vragen stelt Hart van Hoorn aan het college van b en w. De fractie maakt zich zorgen over het groeiende aantal jongeren dat landelijk afhankelijk is van de bijstand.",
+          "categories": [
+            "Politiek"
+          ]
+        },
+        {
+          "title": "Hoe herken je dementie? Alzheimer Café Hoorn geeft uitleg",
+          "link": "https://www.rodi.nl/hoorn/nieuws/516882/hoe-herken-je-dementie-alzheimer-cafe-hoorn-geeft-uitleg",
+          "pubDate": "Mon, 28 Dec 2026 16:05:33 Z",
+          "description": "HOORN - Wanneer is vergeetachtigheid onschuldig en wanneer kan er meer aan de hand zijn? Die vraag staat centraal tijdens een bijeenkomst van het Alzheimer Café Hoorn op woensdag 20 januari in Hoge Hop. Bezoekers krijgen uitleg over het herkennen van dementie en mogelijke voortekenen daarvan.",
+          "categories": [
+            "Nieuws"
+          ]
+        },
+        {
+          "title": "Na succesvolle eerste editie keert Hoornse Popdag groter terug: muzikanten en podia gezocht",
+          "link": "https://www.rodi.nl/hoorn/nieuws/516879/na-succesvolle-eerste-editie-keert-hoornse-popdag-groter-terug-muzikanten-en-podia-gezocht",
+          "pubDate": "Mon, 28 Dec 2026 15:36:51 Z",
+          "description": "HOORN - Na een succesvolle eerste editie keert de Hoornse Popdag terug. Zaterdag 17 april krijgen lokale en regionale muzikanten opnieuw de kans om hun eigen muziek aan het publiek te laten horen. De organisatie wil het evenement dit keer groter aanpakken en is daarom op zoek naar muzikanten, ondernemers die hun zaak als podium beschikbaar willen stellen en sponsoren.",
+          "categories": [
+            "Nieuws"
+          ]
+        },
+        {
+          "title": "Geen treinen tussen Heerhugowaard en Hoorn na aanrijding met persoon bij Obdam",
+          "link": "https://www.rodi.nl/hoorn/112-nieuws/516845/geen-treinen-tussen-heerhugowaard-en-hoorn-na-aanrijding-met-persoon-bij-obdam",
+          "pubDate": "Mon, 28 Dec 2026 13:06:51 Z",
+          "description": "OBDAM - Door een aanrijding tussen een trein en een persoon bij Obdam rijden er maandagmiddag geen treinen tussen Heerhugowaard en Hoorn. Volgens de NS duurt de verstoring naar verwachting tot 15.00 uur. Er worden stopbussen ingezet om reizigers te vervoeren.",
+          "categories": [
+            "112-nieuws"
+          ]
+        },
+        {
+          "title": "Nieuwe wadi’s in Geulweg Hoorn vangen hevige regenval op",
+          "link": "https://www.rodi.nl/hoorn/gemeentenieuws/516842/nieuwe-wadis-in-geulweg-hoorn-vangen-hevige-regenval-op",
+          "pubDate": "Mon, 28 Dec 2026 12:46:58 Z",
+          "description": "HOORN - Ruimte voor meer groen, een vernieuwde inrichting en slimme oplossingen voor regenwater. Dat is terug te zien in de eerste drie afgeronde fasen van de herinrichting Geulweg in Hoorn. De afgelopen maanden lieten meteen zien waarom die aanpassingen nodig zijn. Tijdens periodes met flinke regenval bleek dat de nieuw aangelegde wadi's doen waarvoor ze zijn ontworpen: regenwater opvangen en langzaam laten wegzakken in de bodem.",
+          "categories": [
+            "Gemeentenieuws"
+          ]
+        },
         {
           "title": "Lezing in Hoorn over de droom van Martin Luther King",
           "link": "https://www.rodi.nl/hoorn/nieuws/516751/lezing-in-hoorn-over-de-droom-van-martin-luther-king",
@@ -598,51 +639,6 @@
           "categories": [
             "Nieuws"
           ]
-        },
-        {
-          "title": "Kamerkoor Voci d’Angeli zoekt zangers, vooral tenoren",
-          "link": "https://www.rodi.nl/hoorn/nieuws/516368/kamerkoor-voci-dangeli-zoekt-zangers-vooral-tenoren",
-          "pubDate": "Mon, 21 Dec 2026 15:47:04 Z",
-          "description": "BLOKKER - Kamerkoor Voci d'Angeli zoekt nieuwe zangers. Het kleine a capellakoor repeteert elke donderdagavond in het kerkje aan de Westerblokker 105 in Blokker. Iedereen is welkom, met name tenoren. Wie wil, kan eerst gratis meeluisteren.",
-          "categories": [
-            "Nieuws"
-          ]
-        },
-        {
-          "title": "Meer automobilisten in Hoorn beboet voor rijden onder invloed",
-          "link": "https://www.rodi.nl/hoorn/nieuws/516364/meer-automobilisten-in-hoorn-beboet-voor-rijden-onder-invloed",
-          "pubDate": "Mon, 21 Dec 2026 15:34:34 Z",
-          "description": "HOORN - In Hoorn zijn dit jaar al 144 bestuurders beboet voor rijden onder invloed van alcohol of drugs. Dat zijn vier bekeuringen meer dan in dezelfde periode vorig jaar. Ook in de rest van Noord-Holland is sprake van een stijging. Dat blijkt uit onderzoek van vergelijkingswebsite Independer op basis van politiecijfers.",
-          "categories": [
-            "Nieuws"
-          ]
-        },
-        {
-          "title": "Hoorn scoort matig in landelijk onderzoek naar openbaar vervoer",
-          "link": "https://www.rodi.nl/hoorn/nieuws/516362/hoorn-scoort-matig-in-landelijk-onderzoek-naar-openbaar-vervoer",
-          "pubDate": "Mon, 21 Dec 2026 15:20:03 Z",
-          "description": "HOORN - Hoe goed is het openbaar vervoer in Hoorn eigenlijk geregeld? Volgens een landelijk onderzoek van vakantieverhuurplatform Holidu valt er nog wel wat te verbeteren. Hoorn staat op de 29e plaats van 46 onderzochte steden als het gaat om frequent openbaar vervoer binnen loopafstand.",
-          "categories": [
-            "Nieuws"
-          ]
-        },
-        {
-          "title": "Scheepsramp uit 1778 centraal in nieuwe aflevering podcast Verhalen van Hoorn",
-          "link": "https://www.rodi.nl/hoorn/nieuws/516356/scheepsramp-uit-1778-centraal-in-nieuwe-aflevering-podcast-verhalen-van-hoorn",
-          "pubDate": "Mon, 21 Dec 2026 14:54:03 Z",
-          "description": "HOORN - In de nieuwe aflevering van de podcast 'Verhalen van Hoorn' van Vereniging Oud Hoorn duikt historicus Peter Swart van het Westfries Archief in een scheepsramp uit 1778. Twee eeuwenoude tekeningen vormen het startpunt van zijn onderzoek.",
-          "categories": [
-            "Nieuws"
-          ]
-        },
-        {
-          "title": "Gratis inspiratieavonden in Hoorn over terugkerende patronen",
-          "link": "https://www.rodi.nl/hoorn/nieuws/516355/gratis-inspiratieavonden-in-hoorn-over-terugkerende-patronen",
-          "pubDate": "Mon, 21 Dec 2026 14:47:57 Z",
-          "description": "HOORN - Kernova organiseert vanaf januari 2027 kleinschalige inspiratieavonden in Hoorn over persoonlijke groei en terugkerende patronen. De eerste avond is donderdag 14 januari. Deelname is gratis, per avond zijn er maximaal zes plaatsen.",
-          "categories": [
-            "Nieuws"
-          ]
         }
       ]
     },
@@ -651,11 +647,57 @@
       "label": "Streekomroep",
       "items": [
         {
+          "title": "Geen treinen tussen Obdam en Hoorn",
+          "link": "https://www.streekomroepwestfriesland.nl/geen-treinen-tussen-obdam-en-hoorn/",
+          "pubDate": "Mon, 28 Dec 2026 11:48:00 +0000",
+          "description": "Er rijden momenteel geen treinen tussen Obdam en Hoorn. Dat duurt volgens de NS tot minimaal 15.45 uur. Update: Het treinverkeer is rond 16:15 uur weer hervat. Er rijden stopbussen tussen Heerhugowaard, Obdam en Hoorn. Reizigers wordt geadviseerd om kort voor vertrek de reis te plannen in de NS Reisplanner-app. The post Geen treinen tussen Obdam en Hoorn appeared first on Streekomroep West-Friesland .",
+          "categories": [
+            "Verkeer & wonen"
+          ]
+        },
+        {
+          "title": "Podcast Have You Seen It #1: de verhalen achter zelfgemaakte kleding",
+          "link": "https://www.streekomroepwestfriesland.nl/podcast-have-you-seen-it-1-de-verhalen-achter-zelfgemaakte-kleding/",
+          "pubDate": "Mon, 28 Dec 2026 10:03:00 +0000",
+          "description": "Een nieuw ontwerp van oude kleding en een geborduurd kastanjeblad dat verwijst naar Kyiv. In de eerste aflevering van Have You Seen It vertellen Ashley, Milena en Vira wat ze maakten en welk verhaal er achter hun kleding zit. Sarieke de Jong van Hotel Maria Kapel leidt het gesprek. Modeontwerper Sepehr Maghsoudi vertelt hoe hij de deelnemers begeleidde. De podcast werd live opgenomen in Hotel Maria Kapel in Hoorn, tijdens de eindpresentatie van het project Vuurkring . Stichting Work Heart Make Art en Hotel Maria Kapel organiseerden de presentatie. Deze aflevering gaat over mode en ontwerp, het eerste van de twee onderdelen van de avond. De aflevering begint met de modeshow, waarbij Ashley en",
+          "categories": [
+            "Kunst & cultuur"
+          ]
+        },
+        {
+          "title": "24-jarige man voor rechter na ontdekking drugslab na grote brand Lambertschaag",
+          "link": "https://www.streekomroepwestfriesland.nl/24-jarige-man-voor-rechter-na-ontdekking-drugslab-na-grote-brand-lambertschaag/",
+          "pubDate": "Mon, 28 Dec 2026 09:22:00 +0000",
+          "description": "Een 24-jarige man uit de gemeente Hoorn staat vandaag terecht bij de rechtbank in Alkmaar voor het opzetten van een drugslab in een loods in Lambertschaag. De politie ontdekte het drugslab na een grote brand, die onder meer loodsen en een chalet in de as legde. Ook wordt de man verdacht van het bezit van een vuurwapen en munitie. \"De vlammenzee was immens\", vertelde buurtbewoner Jan Bink eerder aan NH Nieuws over de brand in de loods in de nacht van 17 september. De brandweer rukte uit met zes tankautospuiten en een hoogwerker om het vuur te bestrijden. Enkele omliggende woningen werden uit voorzorg ontruimd. Niet alleen de schuur van buurman Willem brandde af, ook zijn woning liep behoorlij",
+          "categories": [
+            "Misdaad & straf"
+          ]
+        },
+        {
+          "title": "'We zijn hartstikke trots': Bovenkarspel viert feest om darter Cor Dekker",
+          "link": "https://www.streekomroepwestfriesland.nl/we-zijn-hartstikke-trots-bovenkarspel-viert-feest-om-darter-cor-dekker/",
+          "pubDate": "Sun, 27 Dec 2026 18:00:00 +0000",
+          "description": "Groot feest in de Flora Bar in Bovenkarspel. Oud-dorpsgenoot Cor Dekker heeft zich vanmiddag verrassend geplaatst voor de achtste finales van het WK darts in Londen. De darter, die tegenwoordig uitkomt voor Noorwegen, versloeg de Nederlander Kevin Doets met 4-1. In de stampvolle Flora Bar, waar Dekker vroeger zelf regelmatig een pijltje gooide, werd de wedstrijd op de voet gevolgd. Volgens kroegeigenaar Mario Liefting, waren ook de zussen van de darter van de partij. \"Het was gewoon fantastisch om te zien\", vertelt Liefting enthousiast aan NH over ' The Sheriff ', zoals de darter bekend staat. \"We zijn hartstikke trots, al is hij nog geen wereldkampioen.\" Dekker begon sterk aan de wedstrijd ",
+          "categories": [
+            "Sport"
+          ]
+        },
+        {
           "title": "Ilse en Jeroen vonden de liefde als collega's van Deen en vieren twintig jaar samenzijn",
           "link": "https://www.streekomroepwestfriesland.nl/ilse-en-jeroen-vonden-de-liefde-als-collegas-van-deen/",
           "pubDate": "Sun, 27 Dec 2026 10:25:00 +0000",
           "description": "Ze begonnen als collega's van een Deen-filiaal in Medemblik, en zijn inmiddels bijna twintig jaar samen. Voor Ilse (58) en Jeroen (52) Karremans zorgt de verdwenen supermarktketen nog altijd voor blijvende herinneringen. Komende maand zijn ze twintig jaar samen. Ilse werkte bij het filiaal aan de Nieuwstraat toen Jeroen en een vriend er kwamen werken. Van liefde op het eerste gezicht was geen sprake. \"Ik irriteerde mij vaak aan hen en noemde ze gekscherend ook wel 'die mannetjes van de Muppets'. We waren toen gewoon collega's.\" Toen het filiaal in Medemblik sloot kwamen ze later beide in de winkel in Avenhorn terecht. Ilse moest destijds wennen aan de overstap van de relatief kleine winkel i",
           "categories": [
+            "Kunst & cultuur"
+          ]
+        },
+        {
+          "title": "Pauline en Dennis worden ingezet bij heftige incidenten: 'Bij kinderen is iedereen van slag'",
+          "link": "https://www.streekomroepwestfriesland.nl/pauline-en-dennis-worden-ingezet-bij-heftige-incidenten-bij-kinderen-is-iedereen-van-slag/",
+          "pubDate": "Sun, 27 Dec 2026 06:30:00 +0000",
+          "description": "Verbrande mensen, doden bij een verkeersongeluk, zelfdodingen en reanimaties. Het kan traumatische gevolgen hebben voor direct betrokkenen, maar óók voor de hulpverleners. Het Bedrijfsopvangteam (BOT) van de Veiligheidsregio Noord-Holland Noord zorgt voor nazorg aan collega's, wanneer dat nodig is. Pauline en Dennis zijn onderdeel van het Bedrijfsopvangteam (BOT) van Veiligheidsregio Noord-Holland Noord, naast hun gewone werkzaamheden. Zij is brandweervrouw, Dennis rijdt op de ambulance. Ze ondersteunen hun collega's na impactvolle incidenten. Want zo gewoon als het lijkt dat hulpverleners altijd maar aanwezig zijn bij wéér een ingrijpend incident, zo noodzakelijk kan het zijn om diezelfde h",
+          "categories": [
+            "112",
             "Kunst & cultuur"
           ]
         },
@@ -694,51 +736,6 @@
           "categories": [
             "Geschiedenis",
             "Kunst & cultuur"
-          ]
-        },
-        {
-          "title": "Bewoner naar ziekenhuis na brand in huis in Obdam",
-          "link": "https://www.streekomroepwestfriesland.nl/bewoner-naar-ziekenhuis-na-brand-in-huis-in-obdam/",
-          "pubDate": "Thu, 24 Dec 2026 09:47:00 +0000",
-          "description": "Een bewoner van een huis aan de Dubbelspoor in Obdam is vanmorgen naar het ziekenhuis gebracht na een brand in zijn woning. De brand woedde in de woonkamer en kon door de bewoner zelf worden geblust, maar de bewoner ademde daarbij wel veel rook in. De melding van de brand kwam bij de hulpdiensten binnen rond 05.38 uur. Toen de brandweer arriveerde bij het huis, had een van de bewoners de brand zelf al geblust. Brandweerlieden hebben een deel van het huis gesloopt om te controleren of er nog brandhaarden aanwezig waren. De oorzaak van de brand is niet bekend. The post Bewoner naar ziekenhuis na brand in huis in Obdam appeared first on Streekomroep West-Friesland .",
-          "categories": [
-            "112"
-          ]
-        },
-        {
-          "title": "Cyberaanval legt Woonmatch plat: reageren op huurwoningen zeker tot zondag niet mogelijk",
-          "link": "https://www.streekomroepwestfriesland.nl/cyberaanval-legt-woonmatch-plat-reageren-op-huurwoningen-zeker-tot-zondag-niet-mogelijk/",
-          "pubDate": "Wed, 23 Dec 2026 19:00:00 +0000",
-          "description": "Woonmatch is tijdelijk offline gehaald vanwege een cyberaanval. Het platform, waarop mensen kunnen reageren op sociale huurwoningen, blijft zeker tot zondag onbereikbaar. Sinds maandagochtend is het niet mogelijk om te reageren op woningen. 'Woonmatch is tijdelijk offline gehaald vanwege een cyberaanval en een daarmee samenhangend beveiligingsincident', aldus meerdere sites van wooncorporaties die gebruikmaken van het platform. 'We hebben deze maatregel genomen om de veiligheid van het systeem en de gegevens van woningzoekenden te beschermen.' De oorzaak en herkomst van de cyberaanval worden nog onderzocht. De website is zeker tot en met 27 december offline. Bij de cyberaanval zijn volgens d",
-          "categories": [
-            "Verkeer & wonen"
-          ]
-        },
-        {
-          "title": "Column: Vreten op aarde!",
-          "link": "https://www.streekomroepwestfriesland.nl/column-vreten-op-aarde/",
-          "pubDate": "Wed, 23 Dec 2026 12:07:00 +0000",
-          "description": "De werkelijke betekenis van Kerstmis is allang ondergesneeuwd. Daar hebben we niet eens een witte kerst voor nodig. Ik vraag me af of de hedendaagse stadsjeugd nog weet wat een stal is. Het zou me niet verbazen als een kind tegenwoordig denkt dat Jezus in een fietsenstalling is geboren. Tussen de fatbikes. En wat is ook alweer een kribbe? Een voederbak. Wat dat betreft zijn we de oorspronkelijke kerstgedachte trouw gebleven. De voederbak neemt nog steeds een centrale plaats in bij de viering van Kerstmis. Alleen noemen we die tegenwoordig een buffet. Van de kribbe naar het all-inclusive kerstbuffet. Tweeduizend jaar beschaving. We vieren de geboorte van een kind voor wie geen plaats was in d",
-          "categories": [
-            "Algemeen"
-          ]
-        },
-        {
-          "title": "80-jarige Femmy stopt nu écht bij McDonald's",
-          "link": "https://www.streekomroepwestfriesland.nl/80-jarige-femmy-stopt-nu-echt-bij-mcdonalds/",
-          "pubDate": "Tue, 22 Dec 2026 17:52:00 +0000",
-          "description": "Het is een apart gezicht; de 80-jarige Femmy die haar jonge collega's bij de fastfood-keten in Enkhuizen eruit rent. 'Het gaat allemaal wel wat langzamer, maar de jeugd houdt me jong', vertelt de Amsterdammer. Vandaag had ze haar laatste dag en mag ze gaan genieten van haar welverdiende pensioen. Femmy begon haar fastfood-carriére in Hoorn: 'Onze kinderen waren ouder en mijn man had een eigen kapsalon. Ik zag het niet zitten om thuis te zitten of in de kapperszaak te werken.' Alleen maar bij haar man werken, was niet voor haar weggelegd. 'Ik wilde gewoon mijn eigen dingetje hebben, zodat ik ook met mijn verhalen thuiskwam.' Als Femmy 43 is, solliciteert ze bij het restaurant in Hoorn. Ze wor",
-          "categories": [
-            "Werk & economie"
-          ]
-        },
-        {
-          "title": "Opluchting bij rijschoolpersoneel: achterstallig salaris vóór feestdagen uitbetaald",
-          "link": "https://www.streekomroepwestfriesland.nl/opluchting-bij-rijschoolpersoneel-achterstallig-salaris-voor-feestdagen-uitbetaald/",
-          "pubDate": "Tue, 22 Dec 2026 17:00:00 +0000",
-          "description": "Opluchting bij de 120 medewerkers van rijscholen West-Friesland, Van Vugt, Istha en Nelen. Uitkeringsinstantie UWV heeft de achterstallige lonen van de maand november uitbetaald. De rijscholen staan op punt van omvallen en van eigenaar Yilgör Mavru heeft het personeel al bijna een maand niets meer vernomen. De vier bedrijven staan op het punt om failliet te gaan . Volgende week dinsdag is de behandeling van het faillissement van Rijschool West-Friesland, de behandeling van de andere bedrijven volgen in het nieuwe jaar. Door grote financiële problemen zijn naast de werknemers ook duizenden klanten gedupeerd, die in veel gevallen lespakketten van enkele duizenden euro's hebben betaald. Spannen",
-          "categories": [
-            "Werk & economie"
           ]
         }
       ]
