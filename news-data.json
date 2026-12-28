@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-27T19:40:58.978Z",
+  "updated": "2026-12-28T02:49:45.308Z",
   "failedSources": [
     {
       "id": "hoornactueel",
       "label": "HoornActueel",
-      "error": "HTTP 403"
+      "error": "The operation was aborted due to timeout"
     },
     {
       "id": "onswestfriesland",
@@ -17,6 +17,26 @@
       "id": "hoornnieuws",
       "label": "Hoornnieuws",
       "items": [
+        {
+          "title": "Koggenland vraagt ondernemers naar veiligheid op werklocaties",
+          "link": "https://hoornnieuws.nl/2026/12/27/koggenland-ondernemers-veiligheidsenquete-15-januari-2027/",
+          "pubDate": "Sun, 27 Dec 2026 21:20:02 +0000",
+          "description": "Ondernemers in Koggenland kunnen tot en met vrijdag 15 januari 2027 laten weten wat er beter kan aan de veiligheid van hun winkelgebied of bedrijventerrein. De gemeente en Platform Veilig Ondernemen (PVO) houden daarvoor twee aparte enquêtes. De vragen zijn afgestemd op het soort werklocatie. De situatie bij een winkel kan immers anders zijn dan die op een bedrijventerrein. Ondernemers kunnen aangeven hoe veilig zij zich op hun locatie voelen, welke overlast zij tegenkomen en welke verbeteringen zij graag zouden zien. Het onderzoek werd eerder aangekondigd tijdens de ondernemersbijeenkomst Samen Krachtig Koggenland. PVO gaat de reacties bestuderen om samen met de gemeente te bepalen waar ext",
+          "categories": [
+            "Gemeentenieuws",
+            "Hoorn"
+          ]
+        },
+        {
+          "title": "Hoorn: gratis winterse ontdekkingstocht in de bieb tot 2 januari",
+          "link": "https://hoornnieuws.nl/2026/12/27/hoorn-bibliotheek-winterse-ontdekkingstocht-2-januari-2027/",
+          "pubDate": "Sun, 27 Dec 2026 21:10:04 +0000",
+          "description": "HOORN – Wie in de laatste dagen van de kerstvakantie nog iets leuks wil doen, kan terecht bij Bibliotheek Hoorn. De gratis winterse ontdekkingstocht loopt tot en met zaterdag 2 januari 2027. Op de dagen van de activiteit kunnen bezoekers in de bibliotheek aan de slag met een opdracht. Als die klaar is, krijgen ze bij de balie een stempel op hun kaart. Wie vier of meer stempels verzamelt, maakt kans op een prijs. De tocht is op 21 december begonnen. Wie nu nog wil meedoen, kan bij de bibliotheek informeren hoe dat werkt. De activiteit is tijdens de openingstijden in alle vestigingen. Let op: op nieuwjaarsdag zijn de bibliotheken gesloten. De vestiging Centrum sluit op oudejaarsdag om 17.00 uu",
+          "categories": [
+            "Agenda / Evenementen",
+            "Hoorn"
+          ]
+        },
         {
           "title": "Zwaag: Dave Kanbier achtste op vijf kilometer bij Kerstcross",
           "link": "https://hoornnieuws.nl/2026/12/27/hoorn-zwaag-sportweekend-kanbier-kerstcross-26-27-december-2026/",
@@ -99,28 +119,6 @@
             "Agenda / Evenementen",
             "Hoorn",
             "Lokaal Nieuws"
-          ]
-        },
-        {
-          "title": "Obdam en Bovenkarspel: kinderen kunnen gratis leren programmeren",
-          "link": "https://hoornnieuws.nl/2026/12/27/obdam-bovenkarspel-coderdojo-januari-2027/",
-          "pubDate": "Sun, 27 Dec 2026 05:10:03 +0000",
-          "description": "OBDAM / BOVENKARSPEL – Kinderen en jongeren kunnen in januari weer aan de slag met computers bij de Westfriese Bibliotheken. In Obdam zijn er twee bijeenkomsten van CoderDojo en in Bovenkarspel staat er één op het programma. De activiteit is bedoeld voor kinderen en jongeren van 7 tot en met 17 jaar. Onder begeleiding van vrijwilligers gaan ze zelf aan het werk. Zo kunnen deelnemers ontdekken hoe je bijvoorbeeld een app of website maakt. Iedereen werkt in zijn eigen tempo. In Obdam zijn de bijeenkomsten op woensdag 6 en woensdag 20 januari, beide van 15.00 tot 17.00 uur in de bibliotheek aan de Dorpsstraat 155. In Stede Broec is CoderDojo op zaterdag 23 januari van 11.30 tot 13.30 uur aan de",
-          "categories": [
-            "Agenda / Evenementen",
-            "Hoorn",
-            "Lokaal Nieuws"
-          ]
-        },
-        {
-          "title": "Enkhuizen hoort zondag gratis akoestische klassiekers in De Drom",
-          "link": "https://hoornnieuws.nl/2026/12/27/enkhuizen-three-of-us-drombar-27-december-2026/",
-          "pubDate": "Sun, 27 Dec 2026 03:10:03 +0000",
-          "description": "ENKHUIZEN – Wie vandaag nog iets leuks wil doen na de kerstdagen kan vanmiddag terecht in De Drom. De regionale formatie Three of Us speelt op zondag 27 december vanaf 15.00 uur in de Drombar. Voor het concert is geen toegangskaart nodig. Het trio bestaat uit zangeres Astrid Meester, gitarist Evert Sijm en Erwin van Osch, die bugel, toetsen en cajon speelt. Samen brengen ze een akoestisch programma met Nederlandse en Engelstalige liedjes. Daarbij putten ze onder meer uit het werk van Lennaert Nijgh, Harry Bannink, Nina Simone en James Taylor. De nadruk ligt op muziek uit de jaren zestig en zeventig, maar er komen ook nummers uit latere jaren voorbij. De voorstelling draagt de naam Klassieker",
-          "categories": [
-            "Agenda / Evenementen",
-            "Cultuur",
-            "Hoorn"
           ]
         }
       ]
@@ -422,6 +420,33 @@
       "label": "Rodi Hoorn",
       "items": [
         {
+          "title": "Lezing in Hoorn over de droom van Martin Luther King",
+          "link": "https://www.rodi.nl/hoorn/nieuws/516751/lezing-in-hoorn-over-de-droom-van-martin-luther-king",
+          "pubDate": "Sun, 27 Dec 2026 18:14:47 Z",
+          "description": "HOORN - Historische vereniging Oud Hoorn organiseert woensdag 13 januari in het Foreestehuis aan het Grote Oost de lezing 'Droom onder druk' over Martin Luther King. Journalist en historicus Peter Sierksma spreekt ter ere van de nationale feestdag van King in de VS.",
+          "categories": [
+            "Nieuws"
+          ]
+        },
+        {
+          "title": "Brandweer rukt in Hoorn vaker uit voor woningbranden in wintermaanden",
+          "link": "https://www.rodi.nl/hoorn/nieuws/516750/brandweer-rukt-in-hoorn-vaker-uit-voor-woningbranden-in-wintermaanden",
+          "pubDate": "Sun, 27 Dec 2026 17:59:41 Z",
+          "description": "HOORN - De brandweer moet in Hoorn tijdens de koude maanden vaker uitrukken voor woningbranden dan in de zomer. In de zeven stookseizoenen sinds 2019 gebeurde dat 86 keer, tegenover 72 keer in de zeven zomerhalfjaren. Dat blijkt uit onderzoek van Warmteservice naar woningbranden in Nederlandse gemeenten. Vooral december en januari zijn landelijk risicovolle maanden.",
+          "categories": [
+            "Nieuws"
+          ]
+        },
+        {
+          "title": "Burgemeester sluit drugspand aan het Noorderlicht in Hoorn voor een maand",
+          "link": "https://www.rodi.nl/hoorn/gemeentenieuws/516748/burgemeester-sluit-drugspand-aan-het-noorderlicht-in-hoorn-voor-een-maand",
+          "pubDate": "Sun, 27 Dec 2026 17:29:45 Z",
+          "description": "HOORN - Burgemeester Jan Nieuwenburg heeft een woning aan het Noorderlicht in Hoorn voor een maand gesloten. De politie vond er een handelshoeveelheid harddrugs en verpakkingsmateriaal. De sluiting ging donderdag 24 december om 15.00 uur in.",
+          "categories": [
+            "Gemeentenieuws"
+          ]
+        },
+        {
           "title": "Zo (on)gelovig is Noord-Holland: bijna nergens in Nederland geloven minder mensen",
           "link": "https://www.rodi.nl/hoorn/nieuws/516694/zo-on-gelovig-is-noord-holland-bijna-nergens-in-nederland-geloven-minder-mensen",
           "pubDate": "Thu, 24 Dec 2026 11:06:36 Z",
@@ -615,33 +640,6 @@
           "link": "https://www.rodi.nl/hoorn/nieuws/516355/gratis-inspiratieavonden-in-hoorn-over-terugkerende-patronen",
           "pubDate": "Mon, 21 Dec 2026 14:47:57 Z",
           "description": "HOORN - Kernova organiseert vanaf januari 2027 kleinschalige inspiratieavonden in Hoorn over persoonlijke groei en terugkerende patronen. De eerste avond is donderdag 14 januari. Deelname is gratis, per avond zijn er maximaal zes plaatsen.",
-          "categories": [
-            "Nieuws"
-          ]
-        },
-        {
-          "title": "Schaatscursussen en minikerstdorp op ijsbaan De Westfries in Hoorn",
-          "link": "https://www.rodi.nl/hoorn/nieuws/516350/schaatscursussen-en-minikerstdorp-op-ijsbaan-de-westfries-in-hoorn",
-          "pubDate": "Mon, 21 Dec 2026 14:34:37 Z",
-          "description": "HOORN - IJsbaan De Westfries in Hoorn organiseert tijdens de kerstvakantie verschillende winterse activiteiten voor jong en oud. Bezoekers kunnen deelnemen aan schaatscursussen en genieten van het Winterwonder Kidsparadijs, waar het middenterrein verandert in een sfeervol minikerstdorp.",
-          "categories": [
-            "Nieuws"
-          ]
-        },
-        {
-          "title": "Cees Sombroek toont aquarellen over Hoorn in Oosterkerk",
-          "link": "https://www.rodi.nl/hoorn/uit/516347/cees-sombroek-toont-aquarellen-over-hoorn-in-oosterkerk",
-          "pubDate": "Mon, 21 Dec 2026 14:25:51 Z",
-          "description": "HOORN - Cees Sombroek toont zijn aquarellen over Hoorn in de Oosterkerk aan het Grote Oost 56. De expositie 'Mijn Hoorn' loopt tot en met 8 februari. De kerk is open voor en na diensten en voorstellingen.",
-          "categories": [
-            "Uit"
-          ]
-        },
-        {
-          "title": "38 bezoekers van De Soos in Hoorn genieten van feestelijk kerstbuffet",
-          "link": "https://www.rodi.nl/hoorn/nieuws/516312/38-bezoekers-van-de-soos-in-hoorn-genieten-van-feestelijk-kerstbuffet",
-          "pubDate": "Mon, 21 Dec 2026 14:00:00 Z",
-          "description": "HOORN - Voor 38 bezoekers van De Soos - een uitgaansplek voor mensen met een licht verstandelijke beperking - stond vrijdag 18 december een feestelijk kerstbuffet klaar in wijkcentrum De Zaagtand in Hoorn. De vrijwilligers namen de volledige verzorging van het buffet op zich.",
           "categories": [
             "Nieuws"
           ]
