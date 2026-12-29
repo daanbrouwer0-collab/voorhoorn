@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-28T17:42:22.805Z",
+  "updated": "2026-12-29T02:21:30.178Z",
   "failedSources": [
     {
       "id": "hoornactueel",
       "label": "HoornActueel",
-      "error": "fetch failed"
+      "error": "HTTP 403"
     },
     {
       "id": "onswestfriesland",
@@ -17,6 +17,16 @@
       "id": "hoornnieuws",
       "label": "Hoornnieuws",
       "items": [
+        {
+          "title": "Hoorn houdt gratis informatieavond over het herkennen van dementie",
+          "link": "https://hoornnieuws.nl/2026/12/28/hoorn-alzheimer-cafe-herkennen-dementie-hoge-hop-20-januari-2027/",
+          "pubDate": "Mon, 28 Dec 2026 19:10:02 +0000",
+          "description": "Wie zich zorgen maakt over zijn geheugen of dat van een naaste, kan woensdagavond 20 januari terecht bij het Alzheimer Café in Hoorn. De bijeenkomst in Hoge Hop gaat over de eerste signalen van dementie en de manier waarop een diagnose wordt gesteld. Emma Coppen, arts in opleiding tot specialist ouderengeneeskunde, is uitgenodigd om uitleg te geven. Ook verschillende vormen van dementie komen ter sprake. Lilian Duijn begeleidt het gesprek. Het café is bedoeld voor mensen die zelf met geheugenproblemen of dementie te maken hebben, maar ook familieleden, mantelzorgers en andere belangstellenden zijn welkom. De bijeenkomst is aan de Roerdomp 2 in Hoorn. Vanaf 19.00 uur kunnen bezoekers binnenlo",
+          "categories": [
+            "Agenda / Evenementen",
+            "Hoorn"
+          ]
+        },
         {
           "title": "Hoorn: Feeling Fit Festival op 24 januari gaat niet door",
           "link": "https://hoornnieuws.nl/2026/12/28/hoorn-feeling-fit-festival-wintereditie-24-januari-2027-geannuleerd/",
@@ -105,16 +115,6 @@
           "categories": [
             "Hoorn",
             "Sport"
-          ]
-        },
-        {
-          "title": "Lutjebroek: Liander bereidt herstel straatverlichting Woidzicht voor",
-          "link": "https://hoornnieuws.nl/2026/12/27/lutjebroek-woidzicht-straatverlichting-liander-herstel-december-2026/",
-          "pubDate": "Sun, 27 Dec 2026 15:15:03 +0000",
-          "description": "LUTJEBROEK – Netbeheerder Liander bereidt werkzaamheden voor om de storing aan de straatverlichting op Woidzicht in Lutjebroek te verhelpen. Dat meldde de gemeente Stede Broec op 24 december. Om het probleem op te sporen zijn metingen aan het elektriciteitsnet nodig. Daarvoor moet de stroom mogelijk worden onderbroken. Omwonenden kunnen gedurende een dagdeel zonder elektriciteit komen te zitten. Volgens de gemeente ontvangen de betrokken bewoners vooraf een brief over de onderbreking. Een datum voor het herstel is nog niet bekendgemaakt. De storing zit in het deel van het netwerk dat Liander beheert. De gemeente heeft het probleem gemeld, maar kan het onderzoek en de reparatie niet zelf uitv",
-          "categories": [
-            "Gemeentenieuws",
-            "Hoorn"
           ]
         }
       ]
@@ -416,51 +416,6 @@
       "label": "Rodi Hoorn",
       "items": [
         {
-          "title": "Hart van Hoorn wil duidelijkheid over jongeren in de bijstand",
-          "link": "https://www.rodi.nl/hoorn/politiek/516892/hart-van-hoorn-wil-duidelijkheid-over-jongeren-in-de-bijstand",
-          "pubDate": "Mon, 28 Dec 2026 16:58:44 Z",
-          "description": "HOORN - Hoeveel jongeren in Hoorn ontvangen een bijstandsuitkering en wat wordt er gedaan om hen aan werk of een opleiding te helpen? Die vragen stelt Hart van Hoorn aan het college van b en w. De fractie maakt zich zorgen over het groeiende aantal jongeren dat landelijk afhankelijk is van de bijstand.",
-          "categories": [
-            "Politiek"
-          ]
-        },
-        {
-          "title": "Hoe herken je dementie? Alzheimer Café Hoorn geeft uitleg",
-          "link": "https://www.rodi.nl/hoorn/nieuws/516882/hoe-herken-je-dementie-alzheimer-cafe-hoorn-geeft-uitleg",
-          "pubDate": "Mon, 28 Dec 2026 16:05:33 Z",
-          "description": "HOORN - Wanneer is vergeetachtigheid onschuldig en wanneer kan er meer aan de hand zijn? Die vraag staat centraal tijdens een bijeenkomst van het Alzheimer Café Hoorn op woensdag 20 januari in Hoge Hop. Bezoekers krijgen uitleg over het herkennen van dementie en mogelijke voortekenen daarvan.",
-          "categories": [
-            "Nieuws"
-          ]
-        },
-        {
-          "title": "Na succesvolle eerste editie keert Hoornse Popdag groter terug: muzikanten en podia gezocht",
-          "link": "https://www.rodi.nl/hoorn/nieuws/516879/na-succesvolle-eerste-editie-keert-hoornse-popdag-groter-terug-muzikanten-en-podia-gezocht",
-          "pubDate": "Mon, 28 Dec 2026 15:36:51 Z",
-          "description": "HOORN - Na een succesvolle eerste editie keert de Hoornse Popdag terug. Zaterdag 17 april krijgen lokale en regionale muzikanten opnieuw de kans om hun eigen muziek aan het publiek te laten horen. De organisatie wil het evenement dit keer groter aanpakken en is daarom op zoek naar muzikanten, ondernemers die hun zaak als podium beschikbaar willen stellen en sponsoren.",
-          "categories": [
-            "Nieuws"
-          ]
-        },
-        {
-          "title": "Geen treinen tussen Heerhugowaard en Hoorn na aanrijding met persoon bij Obdam",
-          "link": "https://www.rodi.nl/hoorn/112-nieuws/516845/geen-treinen-tussen-heerhugowaard-en-hoorn-na-aanrijding-met-persoon-bij-obdam",
-          "pubDate": "Mon, 28 Dec 2026 13:06:51 Z",
-          "description": "OBDAM - Door een aanrijding tussen een trein en een persoon bij Obdam rijden er maandagmiddag geen treinen tussen Heerhugowaard en Hoorn. Volgens de NS duurt de verstoring naar verwachting tot 15.00 uur. Er worden stopbussen ingezet om reizigers te vervoeren.",
-          "categories": [
-            "112-nieuws"
-          ]
-        },
-        {
-          "title": "Nieuwe wadi’s in Geulweg Hoorn vangen hevige regenval op",
-          "link": "https://www.rodi.nl/hoorn/gemeentenieuws/516842/nieuwe-wadis-in-geulweg-hoorn-vangen-hevige-regenval-op",
-          "pubDate": "Mon, 28 Dec 2026 12:46:58 Z",
-          "description": "HOORN - Ruimte voor meer groen, een vernieuwde inrichting en slimme oplossingen voor regenwater. Dat is terug te zien in de eerste drie afgeronde fasen van de herinrichting Geulweg in Hoorn. De afgelopen maanden lieten meteen zien waarom die aanpassingen nodig zijn. Tijdens periodes met flinke regenval bleek dat de nieuw aangelegde wadi's doen waarvoor ze zijn ontworpen: regenwater opvangen en langzaam laten wegzakken in de bodem.",
-          "categories": [
-            "Gemeentenieuws"
-          ]
-        },
-        {
           "title": "Lezing in Hoorn over de droom van Martin Luther King",
           "link": "https://www.rodi.nl/hoorn/nieuws/516751/lezing-in-hoorn-over-de-droom-van-martin-luther-king",
           "pubDate": "Sun, 27 Dec 2026 18:14:47 Z",
@@ -636,6 +591,51 @@
           "link": "https://www.rodi.nl/hoorn/nieuws/516386/rituele-verbranding-post-uit-hemelbrievenbussen-in-de-weere-en-zwaag-qv5167",
           "pubDate": "Mon, 21 Dec 2026 16:44:29 Z",
           "description": "ZWAAG / DE WEERE - Sandra Boorsma Uitvaartbegeleiding en Monique Bankras Uitvaartbegeleiding legen maandag 29 december de hemelbrievenbussen in Zwaag en De Weere. Ze verbranden de inhoud ritueel tijdens twee bijeenkomsten. Iedereen is welkom.",
+          "categories": [
+            "Nieuws"
+          ]
+        },
+        {
+          "title": "Kamerkoor Voci d’Angeli zoekt zangers, vooral tenoren",
+          "link": "https://www.rodi.nl/hoorn/nieuws/516368/kamerkoor-voci-dangeli-zoekt-zangers-vooral-tenoren",
+          "pubDate": "Mon, 21 Dec 2026 15:47:04 Z",
+          "description": "BLOKKER - Kamerkoor Voci d'Angeli zoekt nieuwe zangers. Het kleine a capellakoor repeteert elke donderdagavond in het kerkje aan de Westerblokker 105 in Blokker. Iedereen is welkom, met name tenoren. Wie wil, kan eerst gratis meeluisteren.",
+          "categories": [
+            "Nieuws"
+          ]
+        },
+        {
+          "title": "Meer automobilisten in Hoorn beboet voor rijden onder invloed",
+          "link": "https://www.rodi.nl/hoorn/nieuws/516364/meer-automobilisten-in-hoorn-beboet-voor-rijden-onder-invloed",
+          "pubDate": "Mon, 21 Dec 2026 15:34:34 Z",
+          "description": "HOORN - In Hoorn zijn dit jaar al 144 bestuurders beboet voor rijden onder invloed van alcohol of drugs. Dat zijn vier bekeuringen meer dan in dezelfde periode vorig jaar. Ook in de rest van Noord-Holland is sprake van een stijging. Dat blijkt uit onderzoek van vergelijkingswebsite Independer op basis van politiecijfers.",
+          "categories": [
+            "Nieuws"
+          ]
+        },
+        {
+          "title": "Hoorn scoort matig in landelijk onderzoek naar openbaar vervoer",
+          "link": "https://www.rodi.nl/hoorn/nieuws/516362/hoorn-scoort-matig-in-landelijk-onderzoek-naar-openbaar-vervoer",
+          "pubDate": "Mon, 21 Dec 2026 15:20:03 Z",
+          "description": "HOORN - Hoe goed is het openbaar vervoer in Hoorn eigenlijk geregeld? Volgens een landelijk onderzoek van vakantieverhuurplatform Holidu valt er nog wel wat te verbeteren. Hoorn staat op de 29e plaats van 46 onderzochte steden als het gaat om frequent openbaar vervoer binnen loopafstand.",
+          "categories": [
+            "Nieuws"
+          ]
+        },
+        {
+          "title": "Scheepsramp uit 1778 centraal in nieuwe aflevering podcast Verhalen van Hoorn",
+          "link": "https://www.rodi.nl/hoorn/nieuws/516356/scheepsramp-uit-1778-centraal-in-nieuwe-aflevering-podcast-verhalen-van-hoorn",
+          "pubDate": "Mon, 21 Dec 2026 14:54:03 Z",
+          "description": "HOORN - In de nieuwe aflevering van de podcast 'Verhalen van Hoorn' van Vereniging Oud Hoorn duikt historicus Peter Swart van het Westfries Archief in een scheepsramp uit 1778. Twee eeuwenoude tekeningen vormen het startpunt van zijn onderzoek.",
+          "categories": [
+            "Nieuws"
+          ]
+        },
+        {
+          "title": "Gratis inspiratieavonden in Hoorn over terugkerende patronen",
+          "link": "https://www.rodi.nl/hoorn/nieuws/516355/gratis-inspiratieavonden-in-hoorn-over-terugkerende-patronen",
+          "pubDate": "Mon, 21 Dec 2026 14:47:57 Z",
+          "description": "HOORN - Kernova organiseert vanaf januari 2027 kleinschalige inspiratieavonden in Hoorn over persoonlijke groei en terugkerende patronen. De eerste avond is donderdag 14 januari. Deelname is gratis, per avond zijn er maximaal zes plaatsen.",
           "categories": [
             "Nieuws"
           ]
