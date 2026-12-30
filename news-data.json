@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T15:44:28.162Z",
+  "updated": "2026-12-30T00:31:55.476Z",
   "failedSources": [
     {
       "id": "hoornactueel",
@@ -17,6 +17,16 @@
       "id": "hoornnieuws",
       "label": "Hoornnieuws",
       "items": [
+        {
+          "title": "Zwaag: Westfriezen sluit voetbaljaar af met jeugdtoernooi in de zaal",
+          "link": "https://hoornnieuws.nl/2026/12/29/zwaag-westfriezen-moeijes-kerstzaalvoetbal-jeugd-28-december-2026/",
+          "pubDate": "Tue, 29 Dec 2026 21:05:03 +0000",
+          "description": "De jeugd van SV Westfriezen heeft maandag 28 december het voetbaljaar afgesloten in de sporthal in Zwaag. Bij het Moeijes Kerstzaalvoetbaltoernooi speelden kinderen uit verschillende teams met en tegen elkaar. In de ochtend kwamen de jongste voetballers uit de JO8, JO9 en JO10 in actie. De vaste teams werden voor deze gelegenheid door elkaar gemengd. Zo konden de kinderen kennismaken met clubgenoten die ze normaal niet in hun eigen ploeg tegenkomen. Na de middag was het de beurt aan de JO11, JO12 en MO13. De organisatie verdeelde de deelnemers over acht teams in twee poules van vier. Zij speelden om een plek in de finale. Martijn Swerissen hielp het toernooi organiseren als onderdeel van zij",
+          "categories": [
+            "Hoorn",
+            "Sport"
+          ]
+        },
         {
           "title": "Hoorn zoekt muzikanten en podia voor Popdag op 17 april",
           "link": "https://hoornnieuws.nl/2026/12/29/hoorn-popdag-17-april-2027-muzikanten-podia-aanmelden/",
@@ -110,16 +120,6 @@
             "Agenda / Evenementen",
             "Hoorn"
           ]
-        },
-        {
-          "title": "Hoorn houdt gratis informatieavond over het herkennen van dementie",
-          "link": "https://hoornnieuws.nl/2026/12/28/hoorn-alzheimer-cafe-herkennen-dementie-hoge-hop-20-januari-2027/",
-          "pubDate": "Mon, 28 Dec 2026 19:10:02 +0000",
-          "description": "Wie zich zorgen maakt over zijn geheugen of dat van een naaste, kan woensdagavond 20 januari terecht bij het Alzheimer Café in Hoorn. De bijeenkomst in Hoge Hop gaat over de eerste signalen van dementie en de manier waarop een diagnose wordt gesteld. Emma Coppen, arts in opleiding tot specialist ouderengeneeskunde, is uitgenodigd om uitleg te geven. Ook verschillende vormen van dementie komen ter sprake. Lilian Duijn begeleidt het gesprek. Het café is bedoeld voor mensen die zelf met geheugenproblemen of dementie te maken hebben, maar ook familieleden, mantelzorgers en andere belangstellenden zijn welkom. De bijeenkomst is aan de Roerdomp 2 in Hoorn. Vanaf 19.00 uur kunnen bezoekers binnenlo",
-          "categories": [
-            "Agenda / Evenementen",
-            "Hoorn"
-          ]
         }
       ]
     },
@@ -127,6 +127,20 @@
       "id": "hoornsdagblad",
       "label": "Hoornsdagblad",
       "items": [
+        {
+          "title": "Het nieuwe jaar beginnen met leuke vondsten en gezelligheid!",
+          "link": "https://www.hoornsdagblad.nl/regio/het-nieuwe-jaar-beginnen-met-leuke-vondsten-en-gezelligheid",
+          "pubDate": "Tue, 29 Dec 2026 22:13:09 +0100",
+          "description": "ZWAAG - Een nieuw jaar, nieuwe kansen én misschien wel een verrassende vondst! Wie houdt van gezellig snuffelen, leuke koopjes ontdekken en bijzondere spulletjes op de kop tikken, mag de Vlooienmarkt in Zwaag zeker niet missen. Op zondag 10 januari 2027 wordt sporthal De Kreek weer omgetoverd tot [...]",
+          "categories": []
+        },
+        {
+          "title": "Blues at the Bonifaciuskerk",
+          "link": "https://www.hoornsdagblad.nl/uitgaan/blues-at-the-bonifaciuskerk",
+          "pubDate": "Tue, 29 Dec 2026 17:13:25 +0100",
+          "description": "MEDEMBLIK - Wim Boon, de geliefde bluesmuzikant uit Wervershoof, staat op 10 januari 2027 in de schijnwerpers met een bijzonder concert dat zijn veelzijdigheid en warme podiumuitstraling onderstreept. Jarenlang weet hij publiek te raken met zijn karakteristieke stem, verfijnde gitaarspel.Als [...]",
+          "categories": []
+        },
         {
           "title": "Controleer je beschermingsmiddelen voordat je begint",
           "link": "https://www.hoornsdagblad.nl/algemeen/controleer-je-beschermingsmiddelen-voordat-je-begint",
@@ -251,20 +265,6 @@
           "link": "https://www.hoornsdagblad.nl/feestdagen/van-touch-me-tot-bohemian-rhapsody-28e-top-2000-begint-vannacht",
           "pubDate": "Thu, 24 Dec 2026 08:56:35 +0100",
           "description": "NEDERLAND – De 28e editie van de NPO Radio 2 Top 2000 begint van 24 op 25 december even na middernacht. Tim Op het Broek opent de lijst met 'Touch Me' van The Doors. In de laatste minuten van 2026 klinkt 'Bohemian Rhapsody' van Queen, dat voor de 23e keer op nummer één staat. Voor veel [...]",
-          "categories": []
-        },
-        {
-          "title": "€ 45.000 beschikbaar voor groene vrijwilligersprojecten - Betrekken bij Groen Fonds 2027",
-          "link": "https://www.hoornsdagblad.nl/regio/l-45000-beschikbaar-voor-groene-vrijwilligersprojecten-betrekken-bij-groen-fonds-2027",
-          "pubDate": "Thu, 24 Dec 2026 08:31:35 +0100",
-          "description": "NOORD-HOLLAND - De provincie maakt met het Betrekken bij Groen Fonds jaarlijks € 45.000 beschikbaar voor groene vrijwilligersprojecten. Van 4 januari tot 4 februari 2027 kan elk initiatief een plan insturen en in aanmerking komen voor subsidie.Dit fonds is een mooie kans voor vrijwilligersgroepen, [...]",
-          "categories": []
-        },
-        {
-          "title": "Deel gelovigen neemt af, bezoek kerk, moskee, synagoge en tempel stijgt",
-          "link": "https://www.hoornsdagblad.nl/algemeen/deel-gelovigen-neemt-af-bezoek-kerk-moskee-synagoge-en-tempel-stijgt",
-          "pubDate": "Thu, 24 Dec 2026 06:45:12 +0100",
-          "description": "NEDERLAND - Van de Nederlanders die in 2025 opgaven bij een levensbeschouwelijke groepering te horen gaat 33 procent minimaal maandelijks naar de kerk, moskee, synagoge, tempel of ander gebedshuis. Het totaal aandeel gelovigen in Nederland neemt af, maar het deel dat maandelijks een gebedshuis [...]",
           "categories": []
         }
       ]
@@ -420,6 +420,87 @@
       "label": "Rodi Hoorn",
       "items": [
         {
+          "title": "Rijschool West-Friesland uit Wognum failliet verklaard",
+          "link": "https://www.rodi.nl/hoorn/nieuws/517020/rijschool-west-friesland-uit-wognum-failliet-verklaard",
+          "pubDate": "Tue, 29 Dec 2026 16:41:00 Z",
+          "description": "WOGNUM - Rijschool West-Friesland is failliet. De rechtbank in Haarlem sprak dinsdagochtend het faillissement van de rijschool uit, volgens NH Nieuws.",
+          "categories": [
+            "Nieuws"
+          ]
+        },
+        {
+          "title": "Gemeente Hoorn kan tijdelijk geen betalingen doen door beveiligingsincident bij BNG bank",
+          "link": "https://www.rodi.nl/hoorn/nieuws/516989/gemeente-hoorn-kan-tijdelijk-geen-betalingen-doen-door-beveiligingsincident-bij-bng-bank",
+          "pubDate": "Tue, 29 Dec 2026 14:41:36 Z",
+          "description": "HOORN - Inwoners en organisaties die geld tegoed hebben van de gemeente Hoorn, moeten mogelijk langer op hun betaling wachten. Door een beveiligingsincident bij BNG Bank is het betalingsverkeer verstoord. De gemeente kan daardoor voorlopig geen geld overmaken. Wanneer de betalingen worden hervat, is nog niet bekend.",
+          "categories": [
+            "Nieuws"
+          ]
+        },
+        {
+          "title": "Gemeente erkent woekerende braamstruiken aan Saffier in Hoorn, maar wacht met ingrijpen",
+          "link": "https://www.rodi.nl/hoorn/politiek/516985/gemeente-erkent-woekerende-braamstruiken-aan-saffier-in-hoorn-maar-wacht-met-ingrijpen",
+          "pubDate": "Tue, 29 Dec 2026 14:31:27 Z",
+          "description": "HOORN - De woekerende braamstruiken achter woningen aan de Saffier in Hoorn worden naar verwachting in het eerste kwartaal van 2027 aangepakt. Dat laat wethouder Diana Dekker weten in een brief aan Sociaal Hoorn/Team Tonnaer. De fractie vindt dat de gemeente te lang wacht en dringt opnieuw aan op onmiddellijke verwijdering van de struiken.",
+          "categories": [
+            "Politiek"
+          ]
+        },
+        {
+          "title": "Heb je een IPhone of iPad? Update je apparaat snel, ernstig lek wordt misbruikt",
+          "link": "https://www.rodi.nl/hoorn/nieuws/516979/heb-je-een-iphone-of-ipad-update-je-apparaat-snel-ernstig-lek-wordt-misbruikt",
+          "pubDate": "Tue, 29 Dec 2026 14:03:20 Z",
+          "description": "REGIO - Het Nationaal Cyber Security Centrum (NCSC) roept gebruikers van een iPhone of iPad op hun toestel meteen bij te werken. Aanleiding is een beveiligingslek dat volgens het centrum al actief wordt misbruikt.",
+          "categories": [
+            "Nieuws"
+          ]
+        },
+        {
+          "title": "Gemeente Hoorn versnippert kerstbomen op 12 locaties, kinderen maken kans op prijzen",
+          "link": "https://www.rodi.nl/hoorn/gemeentenieuws/516961/gemeente-hoorn-versnippert-kerstbomen-op-12-locaties-kinderen-maken-kans-op-prijzen",
+          "pubDate": "Tue, 29 Dec 2026 13:18:17 Z",
+          "description": "HOORN - De gemeente versnippert zaterdag 9 januari kerstbomen op twaalf locaties. Kinderen die een boom inleveren, krijgen een lootje voor een loterij met prijzen. Iedereen krijgt bovendien iets lekkers.",
+          "categories": [
+            "Gemeentenieuws"
+          ]
+        },
+        {
+          "title": "Reanimatiecursus voor 10 euro: gemeente Hoorn stelt driehonderd plekken beschikbaar",
+          "link": "https://www.rodi.nl/hoorn/nieuws/516946/reanimatiecursus-voor-10-euro-gemeente-hoorn-stelt-driehonderd-plekken-beschikbaar",
+          "pubDate": "Tue, 29 Dec 2026 12:10:25 Z",
+          "description": "HOORN - Voor slechts 10 euro leren reanimeren of je kennis opfrissen? Inwoners van Hoorn, Blokker en Zwaag krijgen die mogelijkheid in 2027. De gemeente Hoorn subsidieert driehonderd cursusplaatsen bij Stichting BurgerAED Hoorn. Nieuw is dat ook inwoners die eerder een reanimatiecursus volgden, gebruik kunnen maken van de regeling.",
+          "categories": [
+            "Nieuws"
+          ]
+        },
+        {
+          "title": "Tientallen meldingen van oplichting door nep-elektriciens in Noord-Holland: rekeningen lopen op tot duizenden euro’s",
+          "link": "https://www.rodi.nl/hoorn/nieuws/516936/tientallen-meldingen-van-oplichting-door-nep-elektriciens-in-noord-holland-rekeningen-lopen-op-tot-duizenden-euros",
+          "pubDate": "Tue, 29 Dec 2026 11:24:04 Z",
+          "description": "REGIO - Het Meldpunt Malafide Elektriciens kreeg 124 meldingen binnen, samen goed voor ruim 160.000 euro aan rekeningen. Uit Noord-Holland komen de meeste klachten, onder meer uit Heerhugowaard, Santpoort-Zuid en Heemskerk.",
+          "categories": [
+            "Nieuws"
+          ]
+        },
+        {
+          "title": "Blockeniers presenteren nieuwe jeugdprins of prinses in Het Gouden Hoofd in Blokker",
+          "link": "https://www.rodi.nl/hoorn/nieuws/516886/blockeniers-presenteren-nieuwe-jeugdprins-of-prinses-in-het-gouden-hoofd-in-blokker",
+          "pubDate": "Tue, 29 Dec 2026 11:00:00 Z",
+          "description": "BLOKKER - Carnavalsvereniging de Blockeniers presenteert zondag 10 januari de nieuwe jeugdprins of -prinses, de jeugdadjudant of -adjudante en de hofdames of hofheren. De onthulling is om 14.00 uur in feestpaleis Het Gouden Hoofd.",
+          "categories": [
+            "Nieuws"
+          ]
+        },
+        {
+          "title": "Video | Top 2000-café gaat uit zijn dak op ‘Bloemkôle’ van Oôs Joôs",
+          "link": "https://www.rodi.nl/hoorn/nieuws/516917/video-top-2000-cafe-gaat-uit-zijn-dak-op-bloemkole-van-oos-joos",
+          "pubDate": "Tue, 29 Dec 2026 09:59:44 Z",
+          "description": "BERKHOUT - De Westfriese band Oôs Joôs was maandag kort voor twee uur te horen op NPO Radio 2. Het nummer Bloemkôle klonk tijdens de Top 2000 en de hele zaal ging los.",
+          "categories": [
+            "Nieuws"
+          ]
+        },
+        {
           "title": "Hart van Hoorn wil duidelijkheid over jongeren in de bijstand",
           "link": "https://www.rodi.nl/hoorn/politiek/516892/hart-van-hoorn-wil-duidelijkheid-over-jongeren-in-de-bijstand",
           "pubDate": "Mon, 28 Dec 2026 16:58:44 Z",
@@ -559,87 +640,6 @@
           "link": "https://www.rodi.nl/hoorn/nieuws/516445/hoornse-wethouder-diana-dekker-om-te-vergroenen-hebben-we-onze-inwoners-keihard-nodig",
           "pubDate": "Tue, 22 Dec 2026 14:00:00 Z",
           "description": "HOORN - Meer bomen, groenere wijken en meer ruimte voor biodiversiteit. De gemeente Hoorn heeft grote ambities als het gaat om vergroening. Maar hoe verhouden die zich tot het kappen van volwassen bomen voor bijvoorbeeld woningbouw? Volgens wethouder Diana Dekker is dat een ingewikkeld spanningsveld. Toch is ze ervan overtuigd dat Hoorn groener kan worden. \"Ik wil onze stad uiteindelijk groener doorgeven aan volgende generaties.\"",
-          "categories": [
-            "Nieuws"
-          ]
-        },
-        {
-          "title": "Brick City in Hoorn elke middag open tijdens kerstvakantie",
-          "link": "https://www.rodi.nl/hoorn/uit/516439/brick-city-in-hoorn-elke-middag-open-tijdens-kerstvakantie",
-          "pubDate": "Tue, 22 Dec 2026 13:00:00 Z",
-          "description": "HOORN - Brick City in station Hoorn is tijdens de kerstvakantie vaker open dan normaal. Bezoekers bouwen er een middag met miljoenen LEGO-steentjes, met eigen fantasie of met een bouwpakketje. Het is elke dag open, behalve met kerst en Nieuwjaar.",
-          "categories": [
-            "Uit"
-          ]
-        },
-        {
-          "title": "Hoorn Lokaal stelt vragen over transformatorhuisje naast speeltuin in Zwaag",
-          "link": "https://www.rodi.nl/hoorn/politiek/516436/hoorn-lokaal-stelt-vragen-over-transformatorhuisje-naast-speeltuin-in-zwaag",
-          "pubDate": "Tue, 22 Dec 2026 11:20:34 Z",
-          "description": "ZWAAG - De voorgenomen plaatsing van een transformatorhuisje bij een speeltuin aan de Hoge Weere in Zwaag roept vragen op bij Hoorn Lokaal. De politieke partij wil van het college weten of de gekozen locatie voldoet aan het gemeentelijke beleid. Ook vraagt de fractie aandacht voor de veiligheid van spelende kinderen en de betrokkenheid van omwonenden.",
-          "categories": [
-            "Politiek"
-          ]
-        },
-        {
-          "title": "Geen witte kerst, maar bijna 15 graden: wordt dit de warmste kerst ooit?",
-          "link": "https://www.rodi.nl/hoorn/nieuws/516418/geen-witte-kerst-maar-bijna-15-graden-wordt-dit-de-warmste-kerst-ooit-",
-          "pubDate": "Tue, 22 Dec 2026 11:17:36 Z",
-          "description": "REGIO - Eerder deze maand was er nog goede hoop op een witte kerst. Inmiddels lijkt die kans vrijwel verkeken. De weersverwachtingen laten namelijk een heel ander beeld zien: in plaats van sneeuw en winterse temperaturen krijgen we tijdens de kerstdagen te maken met opvallend zacht weer. Vooral Eerste Kerstdag kan bijzonder warm worden, met temperaturen die mogelijk oplopen tot 14 graden.",
-          "categories": [
-            "Nieuws"
-          ]
-        },
-        {
-          "title": "Natuurpark Blokweer gaat in 2027 op zoek naar duizend soorten, iedereen mag meedoen",
-          "link": "https://www.rodi.nl/hoorn/nieuws/516401/natuurpark-blokweer-gaat-in-2027-op-zoek-naar-duizend-soorten-iedereen-mag-meedoen",
-          "pubDate": "Tue, 22 Dec 2026 09:00:00 Z",
-          "description": "Natuurpark Blokweer gaat in 2027 op zoek naar duizend soorten, iedereen mag meedoen",
-          "categories": [
-            "Nieuws"
-          ]
-        },
-        {
-          "title": "Burgemeester Jan Nieuwenburg over vuurwerkverbod in Hoorn: ‘Een mooie jaarwisseling draait om veel meer dan vuurwerk’",
-          "link": "https://www.rodi.nl/hoorn/gemeentenieuws/516399/burgemeester-jan-nieuwenburg-over-vuurwerkverbod-in-hoorn-een-mooie-jaarwisseling-draait-om-veel-meer-dan-vuurwerk",
-          "pubDate": "Mon, 21 Dec 2026 18:03:08 Z",
-          "description": "HOORN - Oud en nieuw is voor veel mensen een bijzondere traditie. Een moment om samen het oude jaar af te sluiten en het nieuwe jaar feestelijk te beginnen. Voor wie gewend was zelf vuurwerk af te steken, ziet de jaarwisseling er dit jaar anders uit. Sinds 1 augustus 2026 geldt in heel Nederland een vuurwerkverbod. Alleen klein F1-vuurwerk blijft toegestaan.",
-          "categories": [
-            "Gemeentenieuws"
-          ]
-        },
-        {
-          "title": "Byzantijnse klanken én hedendaagse pop in Oosterkerk Hoorn",
-          "link": "https://www.rodi.nl/hoorn/uit/516397/byzantijnse-klanken-en-hedendaagse-pop-in-oosterkerk-hoorn",
-          "pubDate": "Mon, 21 Dec 2026 17:55:06 Z",
-          "description": "HOORN - Het Hoorns Byzantijns Mannenkoor geeft zondag 3 januari om 15.00 uur zijn jaarlijkse nieuwjaarsconcert in de Oosterkerk in Hoorn. Het koor werkt dit jaar samen met koor GrenzeNloos.",
-          "categories": [
-            "Uit"
-          ]
-        },
-        {
-          "title": "Kerst Samen in Hoorn: 120 gasten aan gratis kerstdiner in Oosterkerk",
-          "link": "https://www.rodi.nl/hoorn/nieuws/516396/kerst-samen-in-hoorn-120-gasten-aan-gratis-kerstdiner-in-oosterkerk",
-          "pubDate": "Mon, 21 Dec 2026 17:45:51 Z",
-          "description": "HOORN - In de Oosterkerk in Hoorn schoven zaterdagavond 19 december maar liefst 120 gasten aan voor Kerst Samen. De kerk zat vol voor een gratis kerstdiner met muziek en tijd om elkaar te ontmoeten.",
-          "categories": [
-            "Nieuws"
-          ]
-        },
-        {
-          "title": "Westfriezen krijgen gratis ansichtkaarten om contact met buren te leggen",
-          "link": "https://www.rodi.nl/hoorn/nieuws/516391/westfriezen-krijgen-gratis-ansichtkaarten-om-contact-met-buren-te-leggen",
-          "pubDate": "Mon, 21 Dec 2026 17:04:40 Z",
-          "description": "REGIO - BLOID! West-Friesland start deze winter de Beste Buur-actie. Inwoners van de zeven Westfriese gemeenten krijgen gratis ansichtkaarten om contact te leggen met mensen in hun buurt. Aandacht voor elkaar is juist in de donkere wintermaanden en feestdagen belangrijk.",
-          "categories": [
-            "Nieuws"
-          ]
-        },
-        {
-          "title": "Rituele verbranding post uit hemelbrievenbussen in De Weere en Zwaag",
-          "link": "https://www.rodi.nl/hoorn/nieuws/516386/rituele-verbranding-post-uit-hemelbrievenbussen-in-de-weere-en-zwaag-qv5167",
-          "pubDate": "Mon, 21 Dec 2026 16:44:29 Z",
-          "description": "ZWAAG / DE WEERE - Sandra Boorsma Uitvaartbegeleiding en Monique Bankras Uitvaartbegeleiding legen maandag 29 december de hemelbrievenbussen in Zwaag en De Weere. Ze verbranden de inhoud ritueel tijdens twee bijeenkomsten. Iedereen is welkom.",
           "categories": [
             "Nieuws"
           ]
