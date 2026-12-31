@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T21:17:52.323Z",
+  "updated": "2026-12-31T03:41:01.847Z",
   "failedSources": [
     {
       "id": "hoornactueel",
@@ -17,6 +17,28 @@
       "id": "hoornnieuws",
       "label": "Hoornnieuws",
       "items": [
+        {
+          "title": "Enkhuizen sluit Lichtjesdagen op 3 januari af met rondgang van Driekoningen",
+          "link": "https://hoornnieuws.nl/2026/12/31/enkhuizen-driekoningen-rondgang-t-suud-3-januari-2027/",
+          "pubDate": "Thu, 31 Dec 2026 03:10:04 +0000",
+          "description": "ENKHUIZEN – De Driekoningen trekken zondag 3 januari door de oude vissersbuurt ’t Suud. Met de rondgang komt er een einde aan de Enkhuizer Lichtjesdagen. Wie erbij wil zijn, kan volgens de organisatie vanaf 16.00 uur meelopen. Het vertrekpunt is de grote kerststal aan de Zuiderhavendijk. De drie koningen gaan met muziek en iets lekkers langs de mensen die hebben meegewerkt aan de versiering van de buurt. Zo worden de bewoners ook persoonlijk bedankt voor hun inzet. Wie de lichtjesavonden eerder in december heeft gemist, krijgt nog een laatste kans om door de versierde wijk te wandelen. Tijdens de Lichtjesdagen gaan de lichtjes rond 16.30 uur aan. Op verschillende plekken zijn ook beelden van",
+          "categories": [
+            "Agenda / Evenementen",
+            "Cultuur",
+            "Hoorn"
+          ]
+        },
+        {
+          "title": "Hoorn verhoogt pgb-tarieven voor hulp in huis per 1 januari",
+          "link": "https://hoornnieuws.nl/2026/12/31/hoorn-verhoogt-pgb-tarieven-huishoudelijke-hulp-2027/",
+          "pubDate": "Thu, 31 Dec 2026 01:10:03 +0000",
+          "description": "HOORN – Inwoners die met een persoonsgebonden budget (pgb) zelf ondersteuning inkopen via de Wet maatschappelijke ondersteuning (Wmo), krijgen vanaf 1 januari 2027 te maken met nieuwe tarieven. De gemeente Hoorn heeft de bedragen voor het nieuwe jaar vastgesteld. Voor huishoudelijke hulp van een professionele aanbieder stijgt het uurtarief van 42,36 euro naar 43,88 euro. Voor een zelfstandige zorgverlener gaat het tarief van 36,86 naar 38,18 euro. Bij niet-professionele hulp in het huishouden gaat het om 22,60 euro per uur, tegenover 21,82 euro in 2026. Ook andere vormen van ondersteuning worden aangepast. Zo stijgt het professionele uurtarief voor basisbegeleiding naar 79,46 euro. Met een p",
+          "categories": [
+            "Gemeentenieuws",
+            "Hoorn",
+            "Lokaal Nieuws"
+          ]
+        },
         {
           "title": "Hoorn: Hart van Hoorn wil weten hoeveel jongeren bijstand krijgen",
           "link": "https://hoornnieuws.nl/2026/12/30/hoorn-raadsvragen-jongeren-bijstand-december-2026/",
@@ -101,27 +123,6 @@
             "Hoorn",
             "Lokaal Nieuws"
           ]
-        },
-        {
-          "title": "Medemblik: bluesmuzikant Wim Boon speelt op 10 januari in de Bonifaciuskerk",
-          "link": "https://hoornnieuws.nl/2026/12/30/medemblik-wim-boon-blues-bonifaciuskerk-10-januari-2027/",
-          "pubDate": "Wed, 30 Dec 2026 03:15:03 +0000",
-          "description": "De Bonifaciuskerk in Medemblik staat zondagmiddag 10 januari in het teken van de blues. De Wervershoofse muzikant Wim Boon treedt op in de Bonfoyer. Het concert is van 14.30 tot 16.30 uur. Boon neemt bezoekers mee door verschillende stijlen uit de Amerikaanse bluesgeschiedenis. Hij speelt onder meer met de vingers op zijn gitaar en gebruikt ook een slide om de kenmerkende klanken van de blues te laten horen. Daarnaast zet hij een mondharmonica in. Op het programma staat muziek van onder anderen Muddy Waters, John Lee Hooker en Slim Harpo. De muziekcommissie van de Stichting Bonifaciuskerk organiseert het optreden. De kerk staat aan het Kerkplein 9 in Medemblik. Een toegangskaart kost 15 euro",
-          "categories": [
-            "Agenda / Evenementen",
-            "Cultuur",
-            "Hoorn"
-          ]
-        },
-        {
-          "title": "Blokker: voorleesfeest over insecten voor kinderen op 3 januari",
-          "link": "https://hoornnieuws.nl/2026/12/30/blokker-voorleesfeest-rot-beestjes-insecten-3-januari-2027/",
-          "pubDate": "Wed, 30 Dec 2026 01:15:04 +0000",
-          "description": "BLOKKER – Kinderen vanaf drie jaar kunnen zondag 3 januari bij MAK Blokweer ontdekken waarom insecten zo belangrijk zijn voor de natuur. Het centrum organiseert een voorleesochtend rond het prentenboek Rot Beestjes van Emily Gravett. In het verhaal raken bosdieren geïrriteerd door de insecten om hen heen. Als de beestjes verdwijnen, ontdekken ze hoeveel werk deze kleine dieren eigenlijk doen. Zo helpen insecten planten bij de bestuiving en dragen ze bij aan het opruimen van afval in de natuur. Na het verhaal gaan de kinderen volgens de organisator zelf aan de slag met een activiteit waarbij ook iets lekkers komt kijken. Het programma duurt van 10.30 tot 11.30 uur bij MAK Blokweer aan Klooste",
-          "categories": [
-            "Agenda / Evenementen",
-            "Hoorn"
-          ]
         }
       ]
     },
@@ -129,6 +130,13 @@
       "id": "hoornsdagblad",
       "label": "Hoornsdagblad",
       "items": [
+        {
+          "title": "Grote brand met forse rookontwikkeling in voormalig pand Sauna Suomi in Hoorn",
+          "link": "https://www.hoornsdagblad.nl/112-hoorn/grote-brand-met-forse-rookontwikkeling-in-voormalig-pand-sauna-suomi-in-hoorn",
+          "pubDate": "Thu, 31 Dec 2026 04:26:56 +0100",
+          "description": "​HOORN - In het voormalige pand van Sauna Suomi aan de Holenweg in Hoorn is donderdagnacht rond 02.00 uur brand uitgebroken.​De brandweer heeft inmiddels opgeschaald naar het sein 'grote brand'. Bij de brand komt forse rookontwikkeling vrij en de brandweer legt slangen af om het vuur te [...]",
+          "categories": []
+        },
         {
           "title": "Nieuws uitgelekt: 'Marco Borsato op 26 en 27 juni \"THUIS\" in AFAS-Stadion'",
           "link": "https://www.hoornsdagblad.nl/uitgaan/nieuws-uitgelekt-marco-borsato-op-26-en-27-juni-thuis-in-afas-stadion",
@@ -260,13 +268,6 @@
           "link": "https://www.hoornsdagblad.nl/algemeen/l25-jaar-euro-bbp-per-inwoner-143-duizend-gulden-in-2025",
           "pubDate": "Mon, 28 Dec 2026 06:41:59 +0100",
           "description": "NEDERLAND - Op 1 januari 2027 is het 25 jaar geleden dat de euro werd ingevoerd. In deze periode is het bruto binnenlands product meer dan verdubbeld en stegen de prijzen met ruim 70 procent. De oorspronkelijke eurolanden zijn de bestemming van ruim de helft van de Nederlandse goederenuitvoer, maar [...]",
-          "categories": []
-        },
-        {
-          "title": "Westfriezen en trainer Stephan Kaaij na dit seizoen uit elkaar",
-          "link": "https://www.hoornsdagblad.nl/sport/westfriezen-en-trainer-stephan-kaaij-na-dit-seizoen-uit-elkaar",
-          "pubDate": "Sun, 27 Dec 2026 15:48:53 +0100",
-          "description": "ZWAAG – Stephan Kaaij vertrekt aan het einde van het seizoen als hoofdtrainer van Westfriezen. Hij is op sportpark 't Krijt bezig aan zijn tweede seizoen bij de club uit Zwaag, die momenteel derde staat in de tweede klasse A.Volgens voetbalvoorzitter Nico Bennis is de club tevreden over de [...]",
           "categories": []
         }
       ]
