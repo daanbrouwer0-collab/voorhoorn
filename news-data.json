@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T15:14:37.951Z",
+  "updated": "2026-12-31T21:24:32.350Z",
   "failedSources": [
     {
       "id": "hoornactueel",
@@ -17,6 +17,16 @@
       "id": "hoornnieuws",
       "label": "Hoornnieuws",
       "items": [
+        {
+          "title": "Hoorn: aansluiting 96 huurwoningen Kersenboogerd op warmtenet gepland voor januari",
+          "link": "https://hoornnieuws.nl/2026/12/31/hoorn-kersenboogerd-warmtenet-winkelcentrum-96-woningen-januari-2027/",
+          "pubDate": "Thu, 31 Dec 2026 21:05:04 +0000",
+          "description": "In de Hoornse wijk Kersenboogerd moeten vanaf januari 2027 opnieuw huurwoningen op het warmtenet worden aangesloten. Volgens het huidige schema gaat het om 96 woningen van Intermaris rond het winkelcentrum. De leidingen in deze buurt liggen er al. Het gebied omvat onder andere de Aletta Jacobsstraat, Marquettegracht en Mina Krusemanstraat, maar ook delen van het Betje Wolffplein en het Aagje Dekenplein. Bij de woningen aan de Aletta Jacobsstraat en omliggende straten vervangt Intermaris de gasaansluiting door een warmte-unit. De keukens worden bovendien voorbereid op elektrisch koken. Bewoners krijgen per fase bericht over de werkzaamheden. De projectplanning is voor het laatst bijgewerkt op",
+          "categories": [
+            "Gemeentenieuws",
+            "Hoorn"
+          ]
+        },
         {
           "title": "Medemblik: Robin Visser en band spelen De Helden op 9 januari",
           "link": "https://hoornnieuws.nl/2026/12/31/medemblik-robin-visser-de-helden-bon-theater-9-januari-2027/",
@@ -107,17 +117,6 @@
           "link": "https://hoornnieuws.nl/2026/12/30/hoorn-verleiders-zoek-dekking-6-januari-2027/",
           "pubDate": "Wed, 30 Dec 2026 13:15:03 +0000",
           "description": "Hoorn – Toneelgroep De Verleiders staat woensdag 6 januari op de planken in Schouwburg Het Park. In de voorstelling Zoek Dekking! nemen de acteurs de wereld van pensioenen en verzekeringen onder de loep. Het gezelschap gebruikt humor en herkenbare situaties om ingewikkelde financiële onderwerpen dichter bij het publiek te brengen. Wie draagt de risico’s en wie verdient eraan? Die vragen staan centraal in de voorstelling, die ook aandacht besteedt aan de veranderingen in het Nederlandse pensioenstelsel. Het gaat om een satirische theateravond, niet om financieel advies. George van Houts, Tom de Ket, Victor Löw, Peter Blok en Dick van den Toorn vormen de bezetting van deze productie. De voorst",
-          "categories": [
-            "Agenda / Evenementen",
-            "Cultuur",
-            "Hoorn"
-          ]
-        },
-        {
-          "title": "Hoorn: Släpstick speelt op 2 en 3 januari een komische kerstshow in Het Park",
-          "link": "https://hoornnieuws.nl/2026/12/30/hoorn-slapstick-ho-ho-kerstshow-2-3-januari-2027/",
-          "pubDate": "Wed, 30 Dec 2026 11:05:03 +0000",
-          "description": "HOORN – Ook na de jaarwisseling is er nog kersttheater in Hoorn. Het muziek- en comedygezelschap Släpstick staat op zaterdag 2 en zondag 3 januari in de grote zaal van Schouwburg Het Park met de voorstelling Ho Ho Kerstshow. De vijf muzikanten combineren bekende kerstmelodieën met fysieke humor, jongleerkunst en onverwachte muzikale acts. Zo belanden de kerstman en Sinterklaas in de meest onwaarschijnlijke situaties en staat er zelfs een sneeuwballengevecht op het programma. De voorstelling is bedoeld voor het hele gezin. De zaterdagvoorstelling begint om 20.15 uur, de zondagvoorstelling om 15.00 uur. Een regulier kaartje kost € 32,50. Met een Culturele Jongeren Pas bedraagt de prijs € 30,50",
           "categories": [
             "Agenda / Evenementen",
             "Cultuur",
@@ -423,6 +422,51 @@
       "label": "Rodi Hoorn",
       "items": [
         {
+          "title": "Waar googelden we in 2026 het meest op in Hoorn?",
+          "link": "https://www.rodi.nl/hoorn/nieuws/517237/waar-googelden-we-in-2026-het-meest-op-in-hoorn-",
+          "pubDate": "Thu, 31 Dec 2026 15:55:48 Z",
+          "description": "HOORN - 'Het weer in Hoorn' is dit jaar de meest gegoogelde zoekterm over de stad. Digital PR-bureau Tijd voor Publiciteit zocht uit waar inwoners en andere Nederlanders in 2026 het vaakst naar zochten.",
+          "categories": [
+            "Nieuws"
+          ]
+        },
+        {
+          "title": "Museum van de 20e Eeuw in Hoorn trekt 65.000 bezoekers in 2026",
+          "link": "https://www.rodi.nl/hoorn/nieuws/517236/museum-van-de-20e-eeuw-in-hoorn-trekt-65-000-bezoekers-in-2026",
+          "pubDate": "Thu, 31 Dec 2026 15:33:03 Z",
+          "description": "HOORN - Het Museum van de 20e Eeuw in Hoorn trok in 2026 ruim 65.000 bezoekers, ongeveer evenveel als in 2025. De hoofdvestiging op het Oostereiland telde er 61.000. In Brick City kwamen 4.100 liefhebbers bouwen.",
+          "categories": [
+            "Nieuws"
+          ]
+        },
+        {
+          "title": "Scootmobielgroep trakteert bewoners Betsy Perk in Hoorn op oliebollen",
+          "link": "https://www.rodi.nl/hoorn/nieuws/517230/scootmobielgroep-trakteert-bewoners-betsy-perk-in-hoorn-op-oliebollen",
+          "pubDate": "Thu, 31 Dec 2026 14:27:42 Z",
+          "description": "HOORN - Een smakelijke verrassing voor de bewoners van Betsy Perk in de Kersenboogerd. De Scootmobielgroep Hoorn e.o. bracht woensdag 30 december oliebollen langs om de bewoners alvast een fijne jaarwisseling te wensen.",
+          "categories": [
+            "Nieuws"
+          ]
+        },
+        {
+          "title": "Openbaar vervoer stopt grotendeels op oudejaarsavond: bekijk de aangepaste dienstregeling rond jaarwisseling",
+          "link": "https://www.rodi.nl/hoorn/nieuws/517228/openbaar-vervoer-stopt-grotendeels-op-oudejaarsavond-bekijk-de-aangepaste-dienstregeling-rond-jaarwisseling",
+          "pubDate": "Thu, 31 Dec 2026 14:11:07 Z",
+          "description": "NOORD-HOLLAND - Wie tijdens de jaarwisseling met het openbaar vervoer reist, moet rekening houden met een aangepaste dienstregeling. Op donderdag 31 december rijden de meeste treinen en bussen tot ongeveer 20.00 uur. Op nieuwjaarsdag komt het openbaar vervoer geleidelijk weer op gang.",
+          "categories": [
+            "Nieuws"
+          ]
+        },
+        {
+          "title": "Grote brand bij leegstaand saunacomplex aan Holenweg in Hoorn",
+          "link": "https://www.rodi.nl/hoorn/112-nieuws/517181/grote-brand-bij-leegstaand-saunacomplex-aan-holenweg-in-hoorn",
+          "pubDate": "Thu, 31 Dec 2026 09:16:54 Z",
+          "description": "HOORN - In het leegstaande pand van de voormalige Sauna Suomi aan de Holenweg in Hoorn is in de nacht van woensdag op donderdag 31 december een grote brand uitgebroken. Bij de brand komt veel rook vrij. De brandweer was met meerdere eenheden aanwezig om het vuur te bestrijden.",
+          "categories": [
+            "112-nieuws"
+          ]
+        },
+        {
           "title": "Nieuwjaarsduik, borrels en concert: dit is er te doen in Hoorn in het éérste weekend van 2027 (1 januari t/m 3 januari)",
           "link": "https://www.rodi.nl/hoorn/uit/517097/nieuwjaarsduik-borrels-en-concert-dit-is-er-te-doen-in-hoorn-in-het-eerste-weekend-1-januari-t-m-3-januari-",
           "pubDate": "Wed, 30 Dec 2026 20:03:00 Z",
@@ -601,51 +645,6 @@
           "categories": [
             "Nieuws"
           ]
-        },
-        {
-          "title": "Automobiliste komt zelf uit auto na botsing tegen boom op N194: rechterrijstrook afgesloten voor verkeer",
-          "link": "https://www.rodi.nl/hoorn/112-nieuws/516659/automobiliste-komt-zelf-uit-auto-na-botsing-tegen-boom-op-n194-rechterrijstrook-afgesloten-voor-verkeer",
-          "pubDate": "Thu, 24 Dec 2026 08:36:15 Z",
-          "description": "AVENHORN - Een automobiliste is donderdagochtend met haar auto tegen een boom gebotst langs de N194 bij Avenhorn. Het ongeval gebeurde rond 07.45 uur op de rijbaan richting Heerhugowaard.",
-          "categories": [
-            "112-nieuws"
-          ]
-        },
-        {
-          "title": "Scrooge, LEGO en winterwandeling: dit is er tijdens het kerstweekend te doen in Hoorn (25 t/m 27 december)",
-          "link": "https://www.rodi.nl/hoorn/uit/516580/scrooge-lego-en-winterwandeling-dit-is-er-tijdens-het-kerstweekend-te-doen-in-hoorn-25-t-m-27-december-",
-          "pubDate": "Wed, 23 Dec 2026 19:57:00 Z",
-          "description": "HOORN - Ook tijdens de kerstdagen en het weekend daarna is er in Hoorn genoeg te beleven. Op Eerste Kerstdag is het op veel plekken rustig en zijn verschillende locaties gesloten, maar op Tweede Kerstdag en zondag 27 december staan er verschillende activiteiten op het programma. Van een bijzondere kerstvoorstelling en een middag vol LEGO tot een historische winterwandeling en een familiemusical. Dit is er van vrijdag 25 tot en met zondag 27 december te doen in Hoorn!",
-          "categories": [
-            "Uit"
-          ]
-        },
-        {
-          "title": "Zouthelden in Hoorn, Blokker en Zwaag beheren 22 zoutbakken tegen gladheid",
-          "link": "https://www.rodi.nl/hoorn/gemeentenieuws/516619/zouthelden-in-hoorn-blokker-en-zwaag-beheren-22-zoutbakken-tegen-gladheid",
-          "pubDate": "Wed, 23 Dec 2026 13:44:14 Z",
-          "description": "HOORN - De gemeente Hoorn heeft 22 inwoners gekozen als zoutheld. Zij beheren een gele zoutbak in hun buurt en strooien bij gladheid de stoepen. De oproep in oktober leverde meer aanmeldingen op dan de gemeente verwachtte.",
-          "categories": [
-            "Gemeentenieuws"
-          ]
-        },
-        {
-          "title": "Nieuwjaarsduik op Hoorns stadsstrand krijgt vervolg na succesvolle eerste editie",
-          "link": "https://www.rodi.nl/hoorn/nieuws/516612/nieuwjaarsduik-op-hoorns-stadsstrand-krijgt-vervolg-na-succesvolle-eerste-editie",
-          "pubDate": "Wed, 23 Dec 2026 13:20:32 Z",
-          "description": "HOORN - Na een succesvolle eerste editie keert de nieuwjaarsduik op het Hoornse stadsstrand terug. Vrijdag 1 januari 2027 kunnen inwoners opnieuw het nieuwe jaar inluiden met een frisse duik in het Markermeer. Om 14.00 uur gaan de deelnemers gezamenlijk het water in.",
-          "categories": [
-            "Nieuws"
-          ]
-        },
-        {
-          "title": "Mediaminister Rianne Letschert: ‘We willen een pluriform lokaal medialandschap behouden’",
-          "link": "https://www.rodi.nl/hoorn/nieuws/516507/mediaminister-rianne-letschert-we-willen-een-pluriform-lokaal-medialandschap-behouden",
-          "pubDate": "Tue, 22 Dec 2026 15:16:58 Z",
-          "description": "REGIO - Minister Rianne Letschert (D66) van Onderwijs, Cultuur en Wetenschap (OCW) vindt lokale nieuwsmedia onmisbaar voor een gezonde democratie. Zowel private lokale uitgevers als publieke omroepen spelen daarin volgens haar een belangrijke rol. 'Een pluriform stelsel houdt niet alleen het bestuur scherp, maar ook de media zelf', stelt de minister in een interview met NNP Nieuws dat vandaag ook in deze krant verschijnt.",
-          "categories": [
-            "Nieuws"
-          ]
         }
       ]
     },
@@ -653,6 +652,15 @@
       "id": "streekomroep",
       "label": "Streekomroep",
       "items": [
+        {
+          "title": "Geen vuurwerk, maar wel knallen: wordt carbid de nieuwe traditie op oudjaarsdag?",
+          "link": "https://www.streekomroepwestfriesland.nl/geen-vuurwerk-maar-wel-knallen-wordt-carbid-de-nieuwe-traditie-op-oudjaarsdag/",
+          "pubDate": "Thu, 31 Dec 2026 16:30:04 +0000",
+          "description": "Hoewel het afsteken van vuurwerk dit jaar landelijk verboden is, blijft een andere oudejaarstraditie in Medemblik gewoon bestaan. Daar staan op oudejaarsdag de melkbussen weer klaar voor het jaarlijkse carbidschieten. Voor Peter Bruyns en zijn vaste ploeg is dit inmiddels al bijna 22 jaar vaste prik op de laatste dag van het jaar. Wat ooit begon als een uitdaging tijdens een feestje, groeide uit tot een jaarlijkse traditie. Samen met zijn maat Remco Koerten, buurman Sil Kuin, zoon Sam en enkele anderen organiseert Bruyns ieder jaar deze middag. Het carbid schieten vond vroeger plaats in een woonwijk bij de Oosterhaven in Medemblik. Dat leverde echter klachten op vanwege geluidsoverlast. Op s",
+          "categories": [
+            "Kunst & cultuur"
+          ]
+        },
         {
           "title": "Liberté: Bergen – In de voetsporen van Napoleon",
           "link": "https://www.streekomroepwestfriesland.nl/liberte-bergen-in-de-voetsporen-van-napoleon/",
@@ -735,15 +743,6 @@
           "description": "Na weken van onzekerheid is er eindelijk duidelijkheid voor de medewerkers van Rijschool West-Friesland. De rechtbank in Haarlem heeft de rijschool vandaag definitief failliet verklaard. Bij het personeel overheerst de opluchting, al is er ook verdriet over het plotselinge einde van hun werkplek. Een groep van zes medewerkers van Rijschool West-Friesland is vanmorgen aanwezig in de rechtbank in Haarlem. Binnen tien minuten staan ze weer buiten. \"De rechter gaat een curator benoemen en daarmee is het faillissement definitief\", vertelt een instructeur. Daarmee is de eerste rijschool van eigenaar Yilgör Mavru definitief failliet verklaard. Eind november ging het helemaal mis met de groep rijsch",
           "categories": [
             "Werk & economie"
-          ]
-        },
-        {
-          "title": "Bovenkarspelse Noor Cor Dekker klaar voor strijd tegen Littler op WK Darts: \"Als ik mijn kansen pak is alles mogelijk\"",
-          "link": "https://www.streekomroepwestfriesland.nl/bovenkarspelse-cor-dekker-klaar-voor-strijd-tegen-littler-op-wk-darts-als-ik-mijn-kansen-pak-is-alles-mogelijk/",
-          "pubDate": "Tue, 29 Dec 2026 11:56:26 +0000",
-          "description": "Cor Dekker gooit het toernooi van zijn leven op het WK Darts in Engeland, en heeft zich geplaatst voor de laatste zestien. De 39-jarige darter werd geboren in Bovenkarspel. Hij komt echter uit voor Noorwegen, waar hij voor de liefde naartoe verhuisde. Vanavond neemt hij het op tegen wereldkampioen Luke Littler. \"Ik wil goed presteren, en dan zien we wel waar het schip strandt.\" 'The Sheriff', zoals zijn bijnaam luidt, maakte vorig jaar zijn debuut op het WK Darts in Londen. Toen strandde hij in de openingsronde tegen Rob Cross. Bij het huidige toernooi verbaast hij de hele wereld. Chris Dobey werd in de eerste ronde met 3-2 in sets verslagen. Hierna volgde een 3-1 overwinning op Ian White en",
-          "categories": [
-            "Sport"
           ]
         }
       ]
