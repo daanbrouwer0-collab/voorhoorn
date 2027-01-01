@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T03:45:38.534Z",
+  "updated": "2027-01-01T15:47:02.181Z",
   "failedSources": [
     {
       "id": "hoornactueel",
@@ -17,6 +17,39 @@
       "id": "hoornnieuws",
       "label": "Hoornnieuws",
       "items": [
+        {
+          "title": "Hoorns Museum van de 20e Eeuw trekt 65.000 bezoekers en verhoogt entreeprijs",
+          "link": "https://hoornnieuws.nl/2027/01/01/hoorn-museum-20e-eeuw-65000-bezoekers-entreeprijs-2027/",
+          "pubDate": "Fri, 01 Jan 2027 13:05:04 +0000",
+          "description": "HOORN – Het Museum van de 20e Eeuw in Hoorn heeft in 2026 ongeveer 65.000 bezoekers ontvangen. Wie het museum in 2027 bezoekt, betaalt als volwassene iets meer voor een kaartje. De entreeprijs gaat vanwege gestegen kosten van 11 naar 12,50 euro. Voor kinderen van 4 tot en met 16 jaar blijft de prijs 6 euro. Met een Museumkaart of een VIP-kaart van de VriendenLoterij is de toegang gratis. Ook de HoornPas wordt geaccepteerd. De hoofdlocatie op het Oostereiland trok ongeveer 61.000 bezoekers. Bij Brick City Station kwamen er zo'n 4.100 over de vloer. Het totale bezoekersaantal is vergelijkbaar met 2025 en ligt ongeveer een kwart hoger dan vóór de coronaperiode. Bezoekers van het museum kunnen g",
+          "categories": [
+            "Cultuur",
+            "Hoorn",
+            "Lokaal Nieuws"
+          ]
+        },
+        {
+          "title": "Hoorn houdt training voor taalvrijwilligers op 6 en 13 januari",
+          "link": "https://hoornnieuws.nl/2027/01/01/hoorn-basistraining-taalvrijwilligers-6-13-januari-2027/",
+          "pubDate": "Fri, 01 Jan 2027 11:05:03 +0000",
+          "description": "HOORN – Vrijwilligers die mensen helpen om Nederlands te leren, kunnen op woensdag 6 en 13 januari terecht bij Vrijwilligerspunt Westfriesland. De organisatie houdt een tweedelige basistraining aan de Maelsonstraat 12 in Hoorn. Tijdens de eerste bijeenkomst leren vrijwilligers hoe ze samen met hun taalmaatje doelen kunnen stellen en de woordenschat kunnen uitbreiden. Een week later gaat het onder andere over cultuurverschillen, taalniveaus en de manier waarop je iemand positief kunt helpen bij het spreken. Ook krijgen deelnemers ideeën voor oefeningen, materialen en de opbouw van hun eigen bijeenkomsten. De training is bedoeld om taalvrijwilligers meer houvast te geven bij hun begeleiding. B",
+          "categories": [
+            "Agenda / Evenementen",
+            "Hoorn",
+            "Lokaal Nieuws"
+          ]
+        },
+        {
+          "title": "Hoorn: Oosterkerk opent op 16 januari met boekenmarkt en rondleidingen",
+          "link": "https://hoornnieuws.nl/2027/01/01/hoorn-oosterkerk-boekenmarkt-rondleiding-16-januari-2027/",
+          "pubDate": "Fri, 01 Jan 2027 05:05:03 +0000",
+          "description": "De Oosterkerk in Hoorn zet zaterdag 16 januari de deuren open voor de eerste open dag van het nieuwe jaar. Bezoekers kunnen van 11.00 tot 16.30 uur gratis naar binnen om het monument te bekijken en tussen de boeken te snuffelen. Wie meer wil weten over de kerk, kan zich laten rondleiden. Je kunt ook op eigen gelegenheid rondkijken. In het gebouw zijn onder meer glas-in-loodramen, een opvallende houten wenteltrap, oude grafstenen en het historische Bätzorgel te zien. Ook vindt die zaterdag de eerste boekenmarkt van 2027 plaats. Volgens de organisatie wordt de collectie boeken regelmatig aangevuld, zodat er ook voor eerdere bezoekers weer wat nieuws te vinden is. De Oosterkerk staat aan het Gr",
+          "categories": [
+            "Agenda / Evenementen",
+            "Cultuur",
+            "Hoorn"
+          ]
+        },
         {
           "title": "Wognum: Peter Vermaat spreekt op 3 januari bij de Westfriese Ekklesia",
           "link": "https://hoornnieuws.nl/2027/01/01/wognum-peter-vermaat-westfriese-ekklesia-3-januari-2027/",
@@ -91,38 +124,6 @@
             "Cultuur",
             "Hoorn"
           ]
-        },
-        {
-          "title": "Hoorn verhoogt pgb-tarieven voor hulp in huis per 1 januari",
-          "link": "https://hoornnieuws.nl/2026/12/31/hoorn-verhoogt-pgb-tarieven-huishoudelijke-hulp-2027/",
-          "pubDate": "Thu, 31 Dec 2026 01:10:03 +0000",
-          "description": "HOORN – Inwoners die met een persoonsgebonden budget (pgb) zelf ondersteuning inkopen via de Wet maatschappelijke ondersteuning (Wmo), krijgen vanaf 1 januari 2027 te maken met nieuwe tarieven. De gemeente Hoorn heeft de bedragen voor het nieuwe jaar vastgesteld. Voor huishoudelijke hulp van een professionele aanbieder stijgt het uurtarief van 42,36 euro naar 43,88 euro. Voor een zelfstandige zorgverlener gaat het tarief van 36,86 naar 38,18 euro. Bij niet-professionele hulp in het huishouden gaat het om 22,60 euro per uur, tegenover 21,82 euro in 2026. Ook andere vormen van ondersteuning worden aangepast. Zo stijgt het professionele uurtarief voor basisbegeleiding naar 79,46 euro. Met een p",
-          "categories": [
-            "Gemeentenieuws",
-            "Hoorn",
-            "Lokaal Nieuws"
-          ]
-        },
-        {
-          "title": "Hoorn: Hart van Hoorn wil weten hoeveel jongeren bijstand krijgen",
-          "link": "https://hoornnieuws.nl/2026/12/30/hoorn-raadsvragen-jongeren-bijstand-december-2026/",
-          "pubDate": "Wed, 30 Dec 2026 21:10:04 +0000",
-          "description": "Hoeveel jongeren in Hoorn leven van een bijstandsuitkering en lukt het om hen aan een baan of opleiding te helpen? De raadsfractie Hart van Hoorn heeft hierover schriftelijke vragen gesteld aan het college van burgemeester en wethouders, meldt Rodi. De partij wil over de jaren 2022 tot en met 2026 weten hoe de situatie zich heeft ontwikkeld. Ook vraagt de fractie waarom jongeren bijstand nodig hebben en wat de begeleiding naar werk of onderwijs in de praktijk oplevert. Daarnaast wil Hart van Hoorn met rekenvoorbeelden inzicht krijgen in wat jongeren overhouden als zij aan de slag gaan. Daarbij moet ook worden gekeken naar toeslagen en gemeentelijke ondersteuning. De fractie vraagt verder of ",
-          "categories": [
-            "Gemeentenieuws",
-            "Hoorn"
-          ]
-        },
-        {
-          "title": "Wognum wacht langer op duidelijkheid over aansluiting A7-West",
-          "link": "https://hoornnieuws.nl/2026/12/30/wognum-aansluiting-a7-west-onderzoek-vertraagd-december-2026/",
-          "pubDate": "Wed, 30 Dec 2026 19:15:03 +0000",
-          "description": "WOGNUM – Ondernemers en weggebruikers bij bedrijventerrein A7-West moeten langer wachten op duidelijkheid over een directe aansluiting op de A7. De gemeente Medemblik heeft het onderzoek naar mogelijke oplossingen nog niet afgerond. De gemeenteraad wilde de resultaten uiterlijk op 1 juli 2026 ontvangen. Die datum is verstreken zonder dat er een keuze is gemaakt. Dat blijkt uit een informatienota van het college van 15 december, waarover Rodi en Medemblik247 berichten. Medemblik heeft met de provincie en Rijkswaterstaat gesproken over de mogelijkheden. Er zijn nog geen afspraken over het vervolg en de financiering. Ook ontbreken actuele kostenramingen. Rijkswaterstaat ziet op korte termijn we",
-          "categories": [
-            "Gemeentenieuws",
-            "Hoorn",
-            "Verkeer"
-          ]
         }
       ]
     },
@@ -130,6 +131,27 @@
       "id": "hoornsdagblad",
       "label": "Hoornsdagblad",
       "items": [
+        {
+          "title": "Camperbus volledig vernield aan Schellinkhouterdijk in Hoorn",
+          "link": "https://www.hoornsdagblad.nl/112-hoorn/camperbus-volledig-vernield-aan-schellinkhouterdijk-in-hoorn",
+          "pubDate": "Fri, 01 Jan 2027 15:53:01 +0100",
+          "description": "HOORN - Een geparkeerde camperbus aan de Schellinkhouterdijk in Hoorn is tijdens de oudejaarsnacht zwaar beschadigd geraakt door vernielingen.Alle ramen van het voertuig zijn vernield, de koplampen zijn eruit getrokken en de bestuurdersdeur is zwaar beschadigd. Op de camperbus zijn bovendien [...]",
+          "categories": []
+        },
+        {
+          "title": "Auto door brand verwoest op parkeerplaats aan De Ekster in Hoorn",
+          "link": "https://www.hoornsdagblad.nl/112-hoorn/auto-door-brand-verwoest-op-parkeerplaats-aan-de-ekster-in-hoorn",
+          "pubDate": "Fri, 01 Jan 2027 07:45:05 +0100",
+          "description": "​HOORN - Op een parkeerplaats aan De Ekster in Hoorn heeft tijdens nieuwjaarsnacht een auto volledig in lichterlaaie gestaan. De melding kwam omstreeks 03.20 uur binnen.​Een buurtbewoner hoorde een explosie en ontdekte vervolgens het brandende voertuig.​De brandweer kwam ter plaatse en heeft de [...]",
+          "categories": []
+        },
+        {
+          "title": "Pokerkalender van de maand Januari bij ONK Poker",
+          "link": "https://www.hoornsdagblad.nl/regio/pokerkalender-van-de-maand-januari-bij-onk-poker",
+          "pubDate": "Fri, 01 Jan 2027 07:00:00 +0100",
+          "description": "In deze pokerkalender vind je alle live toernooien van de maand januari. Het ONK Poker gaat het hele land door. Naast de live toernooien, kun je ook dagelijks online poker spelen bij het ONK Poker. Je eerste online deelname is gratis en kan een goede oefening zijn voordat jij je eerste live [...]",
+          "categories": []
+        },
         {
           "title": "Elektrische auto vat vlam op De Nok in Hoorn",
           "link": "https://www.hoornsdagblad.nl/112-hoorn/elektrische-auto-vat-vlam-op-de-nok-in-hoorn",
@@ -247,27 +269,6 @@
           "link": "https://www.hoornsdagblad.nl/112-hoorn/auto-belandt-in-tuin-na-botsing-in-oosterblokker",
           "pubDate": "Tue, 29 Dec 2026 13:50:58 +0100",
           "description": "OOSTERBLOKKER - Op de Oosterblokker in Oosterblokker zijn dinsdagmiddag omstreeks 13.10 uur twee personenauto's met elkaar in botsing gekomen.Het ongeval ontstond toen een automobilist vanuit een uitrit de doorgaande weg wilde oprijden en daarbij een passerende auto over het hoofd zag. Door de [...]",
-          "categories": []
-        },
-        {
-          "title": "Fietser gewond bij aanrijding met auto op rotonde Venneweg in Hoorn",
-          "link": "https://www.hoornsdagblad.nl/112-hoorn/fietser-gewond-bij-aanrijding-met-auto-op-rotonde-venneweg-in-hoorn",
-          "pubDate": "Tue, 29 Dec 2026 12:12:02 +0100",
-          "description": "HOORN - Op een rotonde aan de Venneweg in Hoorn is dinsdagochtend rond 10.45 uur een fietser gewond geraakt bij een aanrijding met een personenauto. Politie en ambulancedienst waren snel ter plaatse.De bestuurder van de auto zag de fietser vermoedelijk over het hoofd, met de botsing tot gevolg. De [...]",
-          "categories": []
-        },
-        {
-          "title": "Auto in brand op parkeerplaats bij Basic-Fit in Zwaag",
-          "link": "https://www.hoornsdagblad.nl/112-hoorn/auto-in-brand-op-parkeerplaats-bij-basic-fit-in-zwaag",
-          "pubDate": "Tue, 29 Dec 2026 06:30:00 +0100",
-          "description": "ZWAAG - Op de parkeerplaats bij de Basic-Fit aan de Wogmergouw in Zwaag heeft in de nacht van maandag op dinsdag brand gewoed in een personenauto. De melding kwam omstreeks 00.10 uur binnen bij de hulpdiensten.​Bij het incident stond de voorkant van het voertuig al volledig in lichterlaaie toen de [...]",
-          "categories": []
-        },
-        {
-          "title": "OM waarschuwt: zwaardere sancties voor feestverstoorders tijdens de jaarwisseling",
-          "link": "https://www.hoornsdagblad.nl/112-hoorn/om-waarschuwt-zwaardere-sancties-voor-feestverstoorders-tijdens-de-jaarwisseling",
-          "pubDate": "Mon, 28 Dec 2026 15:10:35 +0100",
-          "description": "NEDERLAND - Het Openbaar Ministerie treedt tijdens de komende jaarwisseling hard op tegen vernieling, agressie en geweld tegen functionarissen met een publieke taak. Afhankelijk van het soort zaken doet het OM deze zelf af met een boete of taakstraf, of brengt het OM verdachten voor de rechter. [...]",
           "categories": []
         }
       ]
@@ -422,6 +423,60 @@
       "id": "rodi",
       "label": "Rodi Hoorn",
       "items": [
+        {
+          "title": "Waar googelden we in 2026 het meest op in Hoorn?",
+          "link": "https://www.rodi.nl/hoorn/nieuws/517237/waar-googelden-we-in-2026-het-meest-op-in-hoorn-",
+          "pubDate": "Thu, 31 Dec 2026 15:55:48 Z",
+          "description": "HOORN - 'Het weer in Hoorn' is dit jaar de meest gegoogelde zoekterm over de stad. Digital PR-bureau Tijd voor Publiciteit zocht uit waar inwoners en andere Nederlanders in 2026 het vaakst naar zochten.",
+          "categories": [
+            "Nieuws"
+          ]
+        },
+        {
+          "title": "Museum van de 20e Eeuw in Hoorn trekt 65.000 bezoekers in 2026",
+          "link": "https://www.rodi.nl/hoorn/nieuws/517236/museum-van-de-20e-eeuw-in-hoorn-trekt-65-000-bezoekers-in-2026",
+          "pubDate": "Thu, 31 Dec 2026 15:33:03 Z",
+          "description": "HOORN - Het Museum van de 20e Eeuw in Hoorn trok in 2026 ruim 65.000 bezoekers, ongeveer evenveel als in 2025. De hoofdvestiging op het Oostereiland telde er 61.000. In Brick City kwamen 4.100 liefhebbers bouwen.",
+          "categories": [
+            "Nieuws"
+          ]
+        },
+        {
+          "title": "Scootmobielgroep trakteert bewoners Betsy Perk in Hoorn op oliebollen",
+          "link": "https://www.rodi.nl/hoorn/nieuws/517230/scootmobielgroep-trakteert-bewoners-betsy-perk-in-hoorn-op-oliebollen",
+          "pubDate": "Thu, 31 Dec 2026 14:27:42 Z",
+          "description": "HOORN - Een smakelijke verrassing voor de bewoners van Betsy Perk in de Kersenboogerd. De Scootmobielgroep Hoorn e.o. bracht woensdag 30 december oliebollen langs om de bewoners alvast een fijne jaarwisseling te wensen.",
+          "categories": [
+            "Nieuws"
+          ]
+        },
+        {
+          "title": "Openbaar vervoer stopt grotendeels op oudejaarsavond: bekijk de aangepaste dienstregeling rond jaarwisseling",
+          "link": "https://www.rodi.nl/hoorn/nieuws/517228/openbaar-vervoer-stopt-grotendeels-op-oudejaarsavond-bekijk-de-aangepaste-dienstregeling-rond-jaarwisseling",
+          "pubDate": "Thu, 31 Dec 2026 14:11:07 Z",
+          "description": "NOORD-HOLLAND - Wie tijdens de jaarwisseling met het openbaar vervoer reist, moet rekening houden met een aangepaste dienstregeling. Op donderdag 31 december rijden de meeste treinen en bussen tot ongeveer 20.00 uur. Op nieuwjaarsdag komt het openbaar vervoer geleidelijk weer op gang.",
+          "categories": [
+            "Nieuws"
+          ]
+        },
+        {
+          "title": "Grote brand bij leegstaand saunacomplex aan Holenweg in Hoorn",
+          "link": "https://www.rodi.nl/hoorn/112-nieuws/517181/grote-brand-bij-leegstaand-saunacomplex-aan-holenweg-in-hoorn",
+          "pubDate": "Thu, 31 Dec 2026 09:16:54 Z",
+          "description": "HOORN - In het leegstaande pand van de voormalige Sauna Suomi aan de Holenweg in Hoorn is in de nacht van woensdag op donderdag 31 december een grote brand uitgebroken. Bij de brand komt veel rook vrij. De brandweer was met meerdere eenheden aanwezig om het vuur te bestrijden.",
+          "categories": [
+            "112-nieuws"
+          ]
+        },
+        {
+          "title": "Nieuwjaarsduik, borrels en concert: dit is er te doen in Hoorn in het éérste weekend van 2027 (1 januari t/m 3 januari)",
+          "link": "https://www.rodi.nl/hoorn/uit/517097/nieuwjaarsduik-borrels-en-concert-dit-is-er-te-doen-in-hoorn-in-het-eerste-weekend-1-januari-t-m-3-januari-",
+          "pubDate": "Wed, 30 Dec 2026 20:03:00 Z",
+          "description": "HOORN - Het nieuwe jaar feestelijk beginnen? In Hoorn is er van donderdag 1 januari tot en met zaterdag 3 januari genoeg te beleven. Neem een frisse duik in zee tijdens de nieuwjaarsduik bij Strandpaviljoen Reuring, proost met vrienden op 2027 tijdens een van de nieuwjaarsborrels of geniet zondagmiddag van een bijzonder nieuwjaarsconcert in de Oosterkerk. Ook kun je de stad op een andere manier ontdekken met de aquarellen van kunstenaar Cees Sombroek. Dit is er dit weekend te doen in Hoorn!",
+          "categories": [
+            "Uit"
+          ]
+        },
         {
           "title": "Sporthulpmiddel gratis lenen en uitproberen in Westfriesland",
           "link": "https://www.rodi.nl/hoorn/nieuws/516939/sporthulpmiddel-gratis-lenen-en-uitproberen-in-westfriesland",
@@ -592,60 +647,6 @@
           "categories": [
             "Nieuws"
           ]
-        },
-        {
-          "title": "Automobiliste komt zelf uit auto na botsing tegen boom op N194: rechterrijstrook afgesloten voor verkeer",
-          "link": "https://www.rodi.nl/hoorn/112-nieuws/516659/automobiliste-komt-zelf-uit-auto-na-botsing-tegen-boom-op-n194-rechterrijstrook-afgesloten-voor-verkeer",
-          "pubDate": "Thu, 24 Dec 2026 08:36:15 Z",
-          "description": "AVENHORN - Een automobiliste is donderdagochtend met haar auto tegen een boom gebotst langs de N194 bij Avenhorn. Het ongeval gebeurde rond 07.45 uur op de rijbaan richting Heerhugowaard.",
-          "categories": [
-            "112-nieuws"
-          ]
-        },
-        {
-          "title": "Scrooge, LEGO en winterwandeling: dit is er tijdens het kerstweekend te doen in Hoorn (25 t/m 27 december)",
-          "link": "https://www.rodi.nl/hoorn/uit/516580/scrooge-lego-en-winterwandeling-dit-is-er-tijdens-het-kerstweekend-te-doen-in-hoorn-25-t-m-27-december-",
-          "pubDate": "Wed, 23 Dec 2026 19:57:00 Z",
-          "description": "HOORN - Ook tijdens de kerstdagen en het weekend daarna is er in Hoorn genoeg te beleven. Op Eerste Kerstdag is het op veel plekken rustig en zijn verschillende locaties gesloten, maar op Tweede Kerstdag en zondag 27 december staan er verschillende activiteiten op het programma. Van een bijzondere kerstvoorstelling en een middag vol LEGO tot een historische winterwandeling en een familiemusical. Dit is er van vrijdag 25 tot en met zondag 27 december te doen in Hoorn!",
-          "categories": [
-            "Uit"
-          ]
-        },
-        {
-          "title": "Zouthelden in Hoorn, Blokker en Zwaag beheren 22 zoutbakken tegen gladheid",
-          "link": "https://www.rodi.nl/hoorn/gemeentenieuws/516619/zouthelden-in-hoorn-blokker-en-zwaag-beheren-22-zoutbakken-tegen-gladheid",
-          "pubDate": "Wed, 23 Dec 2026 13:44:14 Z",
-          "description": "HOORN - De gemeente Hoorn heeft 22 inwoners gekozen als zoutheld. Zij beheren een gele zoutbak in hun buurt en strooien bij gladheid de stoepen. De oproep in oktober leverde meer aanmeldingen op dan de gemeente verwachtte.",
-          "categories": [
-            "Gemeentenieuws"
-          ]
-        },
-        {
-          "title": "Nieuwjaarsduik op Hoorns stadsstrand krijgt vervolg na succesvolle eerste editie",
-          "link": "https://www.rodi.nl/hoorn/nieuws/516612/nieuwjaarsduik-op-hoorns-stadsstrand-krijgt-vervolg-na-succesvolle-eerste-editie",
-          "pubDate": "Wed, 23 Dec 2026 13:20:32 Z",
-          "description": "HOORN - Na een succesvolle eerste editie keert de nieuwjaarsduik op het Hoornse stadsstrand terug. Vrijdag 1 januari 2027 kunnen inwoners opnieuw het nieuwe jaar inluiden met een frisse duik in het Markermeer. Om 14.00 uur gaan de deelnemers gezamenlijk het water in.",
-          "categories": [
-            "Nieuws"
-          ]
-        },
-        {
-          "title": "Mediaminister Rianne Letschert: ‘We willen een pluriform lokaal medialandschap behouden’",
-          "link": "https://www.rodi.nl/hoorn/nieuws/516507/mediaminister-rianne-letschert-we-willen-een-pluriform-lokaal-medialandschap-behouden",
-          "pubDate": "Tue, 22 Dec 2026 15:16:58 Z",
-          "description": "REGIO - Minister Rianne Letschert (D66) van Onderwijs, Cultuur en Wetenschap (OCW) vindt lokale nieuwsmedia onmisbaar voor een gezonde democratie. Zowel private lokale uitgevers als publieke omroepen spelen daarin volgens haar een belangrijke rol. 'Een pluriform stelsel houdt niet alleen het bestuur scherp, maar ook de media zelf', stelt de minister in een interview met NNP Nieuws dat vandaag ook in deze krant verschijnt.",
-          "categories": [
-            "Nieuws"
-          ]
-        },
-        {
-          "title": "In Hoorn werden dit jaar 555 baby’s geboren: geboortecijfer boven provinciaal gemiddelde",
-          "link": "https://www.rodi.nl/hoorn/nieuws/516485/in-hoorn-werden-dit-jaar-555-babys-geboren-geboortecijfer-boven-provinciaal-gemiddelde",
-          "pubDate": "Tue, 22 Dec 2026 14:22:16 Z",
-          "description": "HOORN - In Hoorn zijn in de eerste negen maanden van 2026 in totaal 555 baby's geboren. Dat zijn er tien meer dan in dezelfde periode vorig jaar. Daarmee ligt het geboortecijfer in Hoorn boven het Noord-Hollandse gemiddelde. Dat blijkt uit onderzoek van Independer op basis van cijfers van onder meer het Centraal Bureau voor de Statistiek (CBS).",
-          "categories": [
-            "Nieuws"
-          ]
         }
       ]
     },
@@ -653,6 +654,33 @@
       "id": "streekomroep",
       "label": "Streekomroep",
       "items": [
+        {
+          "title": "Hoe Cor Dekker vanuit Bovenkarspel en Noorwegen doorbrak tot de laatste 16 van het WK Darts",
+          "link": "https://www.streekomroepwestfriesland.nl/hoe-cor-dekker-vanuit-bovenkarspel-en-noorwegen-doorbrak-tot-de-laatste-16-van-het-wk-darts/",
+          "pubDate": "Fri, 01 Jan 2027 11:00:00 +0000",
+          "description": "De hele (darts)wereld maakte afgelopen maand kennis met Cor Dekker. De 39-jarige darter werd geboren in Bovenkarspel en verhuisde bijna vijftien jaar geleden voor de liefde naar Noorwegen. Inmiddels komt hij voor dat land uit, en was hij een van de sensaties op het Wereldkampioenschap Darts in Engeland. Maar hoe bouwde Cor zijn carrière op? Dekker groeide op in de Hertog Albrechtstraat in Bovenkarspel. Zijn eerste stappen in de dartsport zette hij bij café De Engel in Grootebroek, waar hij begon met softtip: darten met plastic pijlpunten op een elektronisch dartbord. Hij was toen geen tiener meer. \"Tot mijn 22ste speelde ik basketbal\", legt hij uit. \"Ik ben vrij laat begonnen met deze carriè",
+          "categories": [
+            "Sport"
+          ]
+        },
+        {
+          "title": "Wat zijn de trends voor 2027 in West-Friesland?",
+          "link": "https://www.streekomroepwestfriesland.nl/wat-zijn-de-trends-voor-2027-in-west-friesland/",
+          "pubDate": "Fri, 01 Jan 2027 08:00:00 +0000",
+          "description": "De toekomst is moeilijk te voorspellen. En zeker voor een regio. Maar samen met Jeanneke Scholtens en haar team proberen we toch te kijken wat voor trends er nu al te zien zijn die zichtbaar worden in 2027. Daar pakken we drie thema’s uit die op West-Friesland van toepassing zijn. En samen met Jeanneke gingen we op straat in Medemblik kijken of die trends al leven onder de mensen. Samen met Buro Zorro onderzocht Jeanneke Scholtens wat de trends gaan zijn voor het komende jaar. Voor West-Friesland pakken we er drie uit. Over vriendschap, voorbereid zijn op hacks of andere noodsituaties, en de trend die gaat over verlangen naar vroeger en teruggaan in de tijd. Op straat in Medemblik spreken we",
+          "categories": [
+            "Kunst & cultuur"
+          ]
+        },
+        {
+          "title": "Duizenden Noord-Hollanders houden tot september hun hart vast: waar komt de hoogspanningslijn?",
+          "link": "https://www.streekomroepwestfriesland.nl/duizenden-noord-hollanders-houden-tot-september-hun-hart-vast-waar-komt-de-hoogspanningslijn/",
+          "pubDate": "Fri, 01 Jan 2027 06:30:00 +0000",
+          "description": "Voor duizenden Noord-Hollanders begint het nieuwe jaar vol onzekerheid. Nog zeker tot september blijft de precieze route van een nieuw geplande hoogspanningslijn dwars door de provincie onbekend. Tot die tijd blijven omwonenden in het ongewisse. \"Het is ons thuis dat we kwijt kunnen raken.\" \"Die onzekerheid is best heftig\", zegt de 68-jarige Ilonka. Samen met haar man Ron woont ze op het Holland Chalet Park in Hensbroek. Het park ligt binnen de ingetekende voorkeursroute voor de nieuwe hoogspanningslijn. Volgens de landelijke netbeheerder Tennet is het een knelpunt, omdat er op deze plek weinig ruimte is om de lijn aan te leggen. Ook hun zoon, die nog geen veertig is, woont op het park. \"Hij",
+          "categories": [
+            "Verkeer & wonen"
+          ]
+        },
         {
           "title": "Geen vuurwerk, maar wel knallen: wordt carbid de nieuwe traditie op oudjaarsdag?",
           "link": "https://www.streekomroepwestfriesland.nl/geen-vuurwerk-maar-wel-knallen-wordt-carbid-de-nieuwe-traditie-op-oudjaarsdag/",
@@ -716,34 +744,6 @@
           "description": "Traditioneel kijken we rond de jaarwisseling terug op het afgelopen jaar. Naarmate je ouder wordt, je verleden groter en je toekomst kleiner, kijk je verder achterom. Deze keer belandde ik in 1975, toen wij in Hoorn kwamen wonen. We waren nog niet lang getrouwd, hadden een dochter van twee, verwachtten ons tweede kind en hadden een kat. Vanuit de Bijlmer verhuisden we naar een nieuw, voor ons nét betaalbaar rijtjeshuis in Risdam II. Tegenwoordig heet dat Risdam-Zuid. We wonen er nog steeds. Wij waren overlopers. Zo heetten mensen die het volle Amsterdam verlieten om elders woonruimte te vinden. Vanuit de Bijlmer voelde Hoorn als landelijk wonen. Rust, ruimte en een omgeving waar onze kindere",
           "categories": [
             "Kunst & cultuur"
-          ]
-        },
-        {
-          "title": "Nog geen deal tussen Dijklander Ziekenhuis en Zilveren Kruis: 'Onwenselijk'",
-          "link": "https://www.streekomroepwestfriesland.nl/nog-geen-deal-tussen-dijklander-ziekenhuis-en-zilveren-kruis-onwenselijk/",
-          "pubDate": "Wed, 30 Dec 2026 11:22:00 +0000",
-          "description": "Het Dijklander Ziekenhuis heeft het contract met Zilveren Kruis nog steeds niet rond. Dat meldt het ziekenhuis, dat vestigingen heeft in Hoorn, Purmerend, Volendam en Enkhuizen. De onderhandelingen gaan in het nieuwe jaar door. Dat is niet ongebruikelijk, maar wel erg onwenselijk, zegt Xander Snijders van consumentenadviescentrum Zorgkiezer. Hoewel de zorgverzekeraar de zorg van patiënten garandeert, is er nog geen handtekening gezet. \"Alle zorg uit het basispakket wordt gewoon vergoed\", bevestigt een woordvoerder van Zilveren Kruis. \"We gaan ervan uit dat het contract met Dijklander ook dit jaar weer rond komt.\" Daarnaast worden facturen van een ziekenhuisbehandeling altijd pas later naar e",
-          "categories": [
-            "Gezondheid"
-          ]
-        },
-        {
-          "title": "Droom van Cor Dekker spat uiteen, maar in Bovenkarspel overheerst de trots",
-          "link": "https://www.streekomroepwestfriesland.nl/droom-van-cor-dekker-spat-uiteen-maar-in-bovenkarspel-overheerst-de-trots/",
-          "pubDate": "Wed, 30 Dec 2026 04:11:34 +0000",
-          "description": "Een goedgevulde kroeg in Bovenkarspel leefde intens mee gisteravond met dartssensatie Cor Dekker. Uit het niets deed de in Bovenkarspel geboren darter namelijk goed mee op het WK Darts in Londen door grote namen te verslaan. In de vierde ronde bleek de huidige nummer één van de wereld, Luke Littler, wel een maatje te groot. Zus Lena kijkt samen met partner Sven gespannen toe. In het begin van de wedstrijd kan Cor goed meekomen, maar al vrij snel wordt duidelijk dat hij niet opgewassen is tegen de sterk scorende Littler. Het wordt 4-1, maar dat maakt Lena niet minder trots. \"Hij heeft zich kranig geweerd.\" De boomlange darter – bijgenaamd 'The Sheriff' – woont al een tijdlang niet meer in Bov",
-          "categories": [
-            "Kunst & cultuur",
-            "Sport"
-          ]
-        },
-        {
-          "title": "Rijschool West-Friesland definitief failliet verklaard: medewerkers reageren opgelucht",
-          "link": "https://www.streekomroepwestfriesland.nl/rijschool-west-friesland-definitief-failliet-verklaard-medewerkers-reageren-opgelucht/",
-          "pubDate": "Tue, 29 Dec 2026 13:48:00 +0000",
-          "description": "Na weken van onzekerheid is er eindelijk duidelijkheid voor de medewerkers van Rijschool West-Friesland. De rechtbank in Haarlem heeft de rijschool vandaag definitief failliet verklaard. Bij het personeel overheerst de opluchting, al is er ook verdriet over het plotselinge einde van hun werkplek. Een groep van zes medewerkers van Rijschool West-Friesland is vanmorgen aanwezig in de rechtbank in Haarlem. Binnen tien minuten staan ze weer buiten. \"De rechter gaat een curator benoemen en daarmee is het faillissement definitief\", vertelt een instructeur. Daarmee is de eerste rijschool van eigenaar Yilgör Mavru definitief failliet verklaard. Eind november ging het helemaal mis met de groep rijsch",
-          "categories": [
-            "Werk & economie"
           ]
         }
       ]
