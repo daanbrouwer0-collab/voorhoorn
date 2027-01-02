@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T14:58:10.838Z",
+  "updated": "2027-01-02T13:43:02.959Z",
   "failedSources": [
     {
       "id": "swaf",
@@ -12,241 +12,17 @@
       "error": "Bron gaf 403"
     }
   ],
-  "count": 557,
+  "count": 542,
   "lagen": {
-    "Onbekend": 59,
-    "Verzameling": 53,
-    "Reeks": 142,
-    "Optreden": 269,
+    "Verzameling": 49,
+    "Onbekend": 50,
+    "Optreden": 267,
     "Optreden, Verzameling": 14,
+    "Reeks": 142,
     "Festival": 3,
     "Vergadering": 17
   },
   "events": [
-    {
-      "datum": "2027-01-01",
-      "tijd": "18:20–21:21",
-      "titel": "Avengers: Doomsday",
-      "beschrijving": "In Avengers: Doomsday komen geliefde helden uit drie verschillende universums op een dodelijke ramkoers terecht. Zaal 7 INFINITY VISION, Flitsende beelden, GEEN PAUZE, D-Box, Dolby Atmos",
-      "categorie": "Film",
-      "locatie": "Vue Hoorn, Westfriese Parkweg 3",
-      "leeftijd": "Jongere",
-      "prijs": "€12",
-      "interval": "Onbekend",
-      "laag": "Onbekend",
-      "bron": "Vue Hoorn",
-      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000205/6310"
-    },
-    {
-      "datum": "2027-01-01",
-      "tijd": "21:00",
-      "titel": "Billy Preston: That’s The Way God Planned It",
-      "beschrijving": "De man die bekendstond als de vijfde Beatle krijgt eindelijk zijn eigen documentaire. Billy Preston: That’s the Way God Planned It vertelt het bijzondere verhaal van de legendarische toetsenist die samenwerkte met The Beatles, The Rolling Stones en Eric Clapton, maar ook als soloartiest grote successen boekte. Billy Preston was pas vijf jaar oud toen hij gospellegende Mahalia Jackson begeleidde. In de decennia die vo",
-      "categorie": "Film",
-      "locatie": "Cinema Oostereiland",
-      "leeftijd": "Onbekend",
-      "prijs": "Onbekend",
-      "interval": "Onbekend",
-      "laag": "Verzameling",
-      "bron": "inHoorn, Uitagenda",
-      "link": "https://www.inhoorn.nl/agenda-item/billy-preston-that-s-the-way-god-planned-it/"
-    },
-    {
-      "datum": "2027-01-01",
-      "tijd": "19:00–23:00",
-      "titel": "Café Maroc",
-      "beschrijving": "Gezellige avonden met mannen uit de wijk. Iedereen is welkom om elkaar te ontmoeten, praten, kaarten en thee drinken.",
-      "categorie": "Creatief",
-      "locatie": "Wijkcentrum De Zaagtand",
-      "leeftijd": "Senior",
-      "prijs": "Gratis",
-      "interval": "Wekelijks",
-      "laag": "Reeks",
-      "bron": "Stichting Netwerk",
-      "link": "https://netwerkhoorn.nl/activiteit/cafe-maroc-1"
-    },
-    {
-      "datum": "2027-01-01",
-      "tijd": "13:00",
-      "titel": "De Beiaard nieuwjaarsborrel (Met DJ’s MiCaDo)",
-      "beschrijving": "Gratis optreden.",
-      "categorie": "Concert",
-      "locatie": "De Beiaard",
-      "leeftijd": "Onbekend",
-      "prijs": "Gratis",
-      "interval": "Onbekend",
-      "laag": "Verzameling",
-      "bron": "POPstation",
-      "link": "https://popstationhoorn.nl/showagenda"
-    },
-    {
-      "datum": "2027-01-01",
-      "tijd": "15:40–17:54",
-      "titel": "Disney's Hexed (NL)",
-      "beschrijving": "In Disney's Hexed ontdekt de impulsieve en eigenzinnige tiener Billie dat ze over geheime magische krachten beschikt. Zaal 1 Donald Duck, GEEN PAUZE, NL",
-      "categorie": "Film",
-      "locatie": "Vue Hoorn, Westfriese Parkweg 3",
-      "leeftijd": "Kind",
-      "prijs": "€10",
-      "interval": "Onbekend",
-      "laag": "Onbekend",
-      "bron": "Vue Hoorn",
-      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000591/6303"
-    },
-    {
-      "datum": "2027-01-01",
-      "tijd": "18:40–21:40",
-      "titel": "Dune: Part Three",
-      "beschrijving": "Met Dune: Part Three, van Warner Bros. Pictures en Legendary Pictures, komt er een adembenemend einde aan de spectaculaire trilogie van regisseur Denis Villeneuve. Zaal 6 GEEN PAUZE",
-      "categorie": "Film",
-      "locatie": "Vue Hoorn, Westfriese Parkweg 3",
-      "leeftijd": "Jongere",
-      "prijs": "€12",
-      "interval": "Onbekend",
-      "laag": "Onbekend",
-      "bron": "Vue Hoorn",
-      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000302/6314"
-    },
-    {
-      "datum": "2027-01-01",
-      "tijd": "16:30–18:15",
-      "titel": "Juf Braaksel en het Meesterbrein",
-      "beschrijving": "Juf Braaksel is terug en ze is... lief?! Dit klopt niet. Milou, Lotte, Lucas en Thijs geloven er niets van. Zaal 6 Donald Duck, GEEN PAUZE, NL",
-      "categorie": "Film",
-      "locatie": "Vue Hoorn, Westfriese Parkweg 3",
-      "leeftijd": "Alle leeftijden",
-      "prijs": "€10",
-      "interval": "Onbekend",
-      "laag": "Onbekend",
-      "bron": "Vue Hoorn",
-      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000496/6317"
-    },
-    {
-      "datum": "2027-01-01",
-      "tijd": "17:05–19:36",
-      "titel": "Jumanji: Open World",
-      "beschrijving": "Rond kerst keren Dwayne Johnson, Kevin Hart, Jack Black en Karen Gillan terug in Jumanji: Open World, het hilarische nieuwste deel in de wereldwijd enorm succesvolle actie-avonturenfranchise. Zaal 7 GEEN PAUZE, D-Box, Dolby Atmos",
-      "categorie": "Film",
-      "locatie": "Vue Hoorn, Westfriese Parkweg 3",
-      "leeftijd": "Jongere",
-      "prijs": "€12",
-      "interval": "Onbekend",
-      "laag": "Onbekend",
-      "bron": "Vue Hoorn",
-      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000321/6324"
-    },
-    {
-      "datum": "2027-01-01",
-      "tijd": "17:00–20:30",
-      "titel": "Live Cooking diner op Nieuwjaarsdag",
-      "beschrijving": "Onbekend",
-      "categorie": "Eten",
-      "locatie": "Van der Valk Hotel",
-      "leeftijd": "Onbekend",
-      "prijs": "€17,50",
-      "interval": "Eenmalig",
-      "laag": "Optreden",
-      "bron": "Van der Valk",
-      "link": "https://www.hotelhoorn.com/evenementen/qmusic-the-party-4-uur-fout"
-    },
-    {
-      "datum": "2027-01-01",
-      "tijd": "10:00–12:00",
-      "titel": "Naai inloop Grote Waal vrij.",
-      "beschrijving": "Iedere maandag en vrijdag van 10.00-12.00 uur is er een naai-inloop in lokaal 4. Tijdens deze ochtenden komen vrouwen uit de Grote Waal bij elkaar. Zij ond",
-      "categorie": "Creatief",
-      "locatie": "Wijkcentrum De Grote Waal",
-      "leeftijd": "Senior",
-      "prijs": "Gratis",
-      "interval": "Wekelijks",
-      "laag": "Reeks",
-      "bron": "Stichting Netwerk",
-      "link": "https://netwerkhoorn.nl/activiteit/naai-inloop-grote-waal-vrij"
-    },
-    {
-      "datum": "2027-01-01",
-      "tijd": "15:00–23:00",
-      "titel": "Nieuwjaars Receptie 2027",
-      "beschrijving": "Op 1 januari geven we een knal van een Vrijmibo ! In collab met Het Huis Verloren en thesaintsocialclub. Live bands, DJ’s, winter BBQ. Vanaf 15.00 staan de (gratis) bubbels klaar 🤎! VRIJ ENTREE! Band Random & DJ DNS met live zangers en drummer! dan kan je niet meer stil blijven staan.",
-      "categorie": "Concert",
-      "locatie": "Huisverloren",
-      "leeftijd": "Onbekend",
-      "prijs": "Gratis",
-      "interval": "Eenmalig",
-      "laag": "Optreden",
-      "bron": "Huisverloren",
-      "link": "https://huisverloren.stager.co/shop/default/events/111723853"
-    },
-    {
-      "datum": "2027-01-01",
-      "tijd": "14:00–15:00",
-      "titel": "Nieuwjaarsduik",
-      "beschrijving": "Duik samen het nieuwe jaar in! Met de nieuwjaarsduik van Reuring.",
-      "categorie": "Onbekend",
-      "locatie": "Strandpaviljoen Reuring",
-      "leeftijd": "Onbekend",
-      "prijs": "Onbekend",
-      "interval": "Onbekend",
-      "laag": "Verzameling",
-      "bron": "Kom naar Hoorn",
-      "link": "https://komnaarhoorn.nl/agenda/nieuwjaarsduik/"
-    },
-    {
-      "datum": "2027-01-01",
-      "tijd": "18:10–21:19",
-      "titel": "The Hunger Games: Sunrise on the Reaping",
-      "beschrijving": "The Hunger Games: Sunrise on the Reaping volgt een 16-jarige Haymitch uit District 12 de arena in voor wat de grootste Spelen ooit moeten worden. Zaal 4 GEEN PAUZE",
-      "categorie": "Film",
-      "locatie": "Vue Hoorn, Westfriese Parkweg 3",
-      "leeftijd": "Jongere",
-      "prijs": "€12",
-      "interval": "Onbekend",
-      "laag": "Onbekend",
-      "bron": "Vue Hoorn",
-      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000174/6305"
-    },
-    {
-      "datum": "2027-01-01",
-      "tijd": "15:00",
-      "titel": "VrijMiBo Hoorn Nieuwjaarsborrel (met Rand0m & DJ DNS)",
-      "beschrijving": "Gratis optreden.",
-      "categorie": "Concert",
-      "locatie": "Huisverloren",
-      "leeftijd": "Onbekend",
-      "prijs": "Gratis",
-      "interval": "Onbekend",
-      "laag": "Verzameling",
-      "bron": "POPstation",
-      "link": "https://popstationhoorn.nl/showagenda"
-    },
-    {
-      "datum": "2027-01-01",
-      "tijd": "16:00–20:00",
-      "titel": "Wereld koken",
-      "beschrijving": "10x gezellig werelds koken met buurtbewoners. We wachten nog op de renovatie van de keuken in de Cogge. zodra deze voltooid is gaan we van start. De data volgt",
-      "categorie": "Creatief",
-      "locatie": "Wijkcentrum De Cogge",
-      "leeftijd": "Senior",
-      "prijs": "€20 per keer",
-      "interval": "Onbekend",
-      "laag": "Reeks",
-      "bron": "Stichting Netwerk",
-      "link": "https://netwerkhoorn.nl/activiteit/wereld-koken"
-    },
-    {
-      "datum": "2027-01-01",
-      "tijd": "22:05–00:35",
-      "titel": "Werwulf",
-      "beschrijving": "Bereid je voor op Robert Eggers' meest intense en angstaanjagende film tot nu toe. Zaal 6 Voorpremière, GEEN PAUZE",
-      "categorie": "Film",
-      "locatie": "Vue Hoorn, Westfriese Parkweg 3",
-      "leeftijd": "Volwassene",
-      "prijs": "€12",
-      "interval": "Onbekend",
-      "laag": "Onbekend",
-      "bron": "Vue Hoorn",
-      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000548/6551"
-    },
     {
       "datum": "2027-01-02",
       "tijd": "20:45",
@@ -277,37 +53,23 @@
     },
     {
       "datum": "2027-01-02",
-      "tijd": "08:20–11:21",
+      "tijd": "15:00–18:01",
       "titel": "Avengers: Doomsday",
       "beschrijving": "In Avengers: Doomsday komen geliefde helden uit drie verschillende universums op een dodelijke ramkoers terecht. Zaal 7 INFINITY VISION, Flitsende beelden, GEEN PAUZE, D-Box, Dolby Atmos",
       "categorie": "Film",
       "locatie": "Vue Hoorn, Westfriese Parkweg 3",
       "leeftijd": "Jongere",
-      "prijs": "€6",
+      "prijs": "€13,25",
       "interval": "Onbekend",
       "laag": "Onbekend",
       "bron": "Vue Hoorn",
-      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000205/6336"
+      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000205/6340"
     },
     {
       "datum": "2027-01-02",
-      "tijd": "08:00–09:26",
-      "titel": "Dikkie Dik 3: Dikkie Dik krijgt bezoek",
-      "beschrijving": "Tijdens een stormachtige herfstavond vinden Mamma Eekhoorn en haar Kleine Eekhoorn onderdak bij Dikkie Dik. Zaal 5 ​Actieprijs, Donald Duck, GEEN PAUZE, NL",
-      "categorie": "Film",
-      "locatie": "Vue Hoorn, Westfriese Parkweg 3",
-      "leeftijd": "Alle leeftijden",
-      "prijs": "€6",
-      "interval": "Onbekend",
-      "laag": "Onbekend",
-      "bron": "Vue Hoorn",
-      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000497/6328"
-    },
-    {
-      "datum": "2027-01-02",
-      "tijd": "09:50–12:04",
+      "tijd": "15:40–17:54",
       "titel": "Disney's Hexed (NL)",
-      "beschrijving": "In Disney's Hexed ontdekt de impulsieve en eigenzinnige tiener Billie dat ze over geheime magische krachten beschikt. Zaal 5 Donald Duck, GEEN PAUZE, NL",
+      "beschrijving": "In Disney's Hexed ontdekt de impulsieve en eigenzinnige tiener Billie dat ze over geheime magische krachten beschikt. Zaal 1 Donald Duck, GEEN PAUZE, NL",
       "categorie": "Film",
       "locatie": "Vue Hoorn, Westfriese Parkweg 3",
       "leeftijd": "Kind",
@@ -315,63 +77,35 @@
       "interval": "Onbekend",
       "laag": "Onbekend",
       "bron": "Vue Hoorn",
-      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000591/6550"
+      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000591/6327"
     },
     {
       "datum": "2027-01-02",
-      "tijd": "08:30–11:30",
+      "tijd": "14:45–17:45",
       "titel": "Dune: Part Three",
-      "beschrijving": "Met Dune: Part Three, van Warner Bros. Pictures en Legendary Pictures, komt er een adembenemend einde aan de spectaculaire trilogie van regisseur Denis Villeneuve. Zaal 7 ​Actieprijs, GEEN PAUZE, D-Box, Dolby Atmos",
+      "beschrijving": "Met Dune: Part Three, van Warner Bros. Pictures en Legendary Pictures, komt er een adembenemend einde aan de spectaculaire trilogie van regisseur Denis Villeneuve. Zaal 4 GEEN PAUZE",
       "categorie": "Film",
       "locatie": "Vue Hoorn, Westfriese Parkweg 3",
       "leeftijd": "Jongere",
-      "prijs": "€6",
+      "prijs": "€12",
       "interval": "Onbekend",
       "laag": "Onbekend",
       "bron": "Vue Hoorn",
-      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000302/6333"
+      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000302/6335"
     },
     {
       "datum": "2027-01-02",
-      "tijd": "08:10–09:55",
-      "titel": "Juf Braaksel en het Meesterbrein",
-      "beschrijving": "Juf Braaksel is terug en ze is... lief?! Dit klopt niet. Milou, Lotte, Lucas en Thijs geloven er niets van. Zaal 1 ​Actieprijs, Donald Duck, GEEN PAUZE, NL",
-      "categorie": "Film",
-      "locatie": "Vue Hoorn, Westfriese Parkweg 3",
-      "leeftijd": "Alle leeftijden",
-      "prijs": "€6",
-      "interval": "Onbekend",
-      "laag": "Onbekend",
-      "bron": "Vue Hoorn",
-      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000496/6472"
-    },
-    {
-      "datum": "2027-01-02",
-      "tijd": "08:15–10:46",
+      "tijd": "17:15–19:46",
       "titel": "Jumanji: Open World",
       "beschrijving": "Rond kerst keren Dwayne Johnson, Kevin Hart, Jack Black en Karen Gillan terug in Jumanji: Open World, het hilarische nieuwste deel in de wereldwijd enorm succesvolle actie-avonturenfranchise. Zaal 7 GEEN PAUZE, D-Box, Dolby Atmos",
       "categorie": "Film",
       "locatie": "Vue Hoorn, Westfriese Parkweg 3",
       "leeftijd": "Jongere",
-      "prijs": "€6",
+      "prijs": "€12",
       "interval": "Onbekend",
       "laag": "Onbekend",
       "bron": "Vue Hoorn",
-      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000321/6348"
-    },
-    {
-      "datum": "2027-01-02",
-      "tijd": "11:00",
-      "titel": "Missie Muizenjacht",
-      "beschrijving": "Een hartverwarmend kerstavontuur voor jong en oud over een muizenfamilie die hun huis moet verdedigen tegen onverwachte menselijke bezoekers. Een gezin trekt naar het verlaten huis van een tante om samen kerst te vieren op het platteland. Wat ze niet weten, is dat het huis al bewoond wordt door een eigenzinnige muizenfamilie die zich eveneens opmaakt voor de feestdagen. Geen van beide families is van plan te vertrekk",
-      "categorie": "Film",
-      "locatie": "Cinema Oostereiland",
-      "leeftijd": "Alle leeftijden",
-      "prijs": "Onbekend",
-      "interval": "Onbekend",
-      "laag": "Verzameling",
-      "bron": "inHoorn, Uitagenda",
-      "link": "https://www.inhoorn.nl/agenda-item/missie-muizenjacht-6/"
+      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000321/6344"
     },
     {
       "datum": "2027-01-02",
@@ -403,7 +137,7 @@
     },
     {
       "datum": "2027-01-02",
-      "tijd": "11:10–14:19",
+      "tijd": "18:10–21:19",
       "titel": "The Hunger Games: Sunrise on the Reaping",
       "beschrijving": "The Hunger Games: Sunrise on the Reaping volgt een 16-jarige Haymitch uit District 12 de arena in voor wat de grootste Spelen ooit moeten worden. Zaal 4 GEEN PAUZE",
       "categorie": "Film",
@@ -413,7 +147,7 @@
       "interval": "Onbekend",
       "laag": "Onbekend",
       "bron": "Vue Hoorn",
-      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000174/6473"
+      "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000174/6342"
     },
     {
       "datum": "2027-01-03",
@@ -515,20 +249,6 @@
     },
     {
       "datum": "2027-01-03",
-      "tijd": "15:00",
-      "titel": "Hoorns Byzantijns Mannenkoor i.s.m. koor GrenzeNloos",
-      "beschrijving": "Het jaarlijks concert van het Hoorns Byzantijns Mannenkoor, dit keer in samenwerking met het koor GrenzeNloos. Het Hoorns Byzantijns Mannenkoor (HBM) is eind 1985 opgericht als een niet-kerkelijk gebonden koor. Het staat onder artistieke leiding van Grigori S. Sarolea met als doel de Slavisch-Byzantijnse gezangen zo authentiek mogelijk te vertolken. Naast het religieuze repertoire van de Slavisch-orthodoxe kerk zingt",
-      "categorie": "Klassiek",
-      "locatie": "Oosterkerk, Grote Oost 58",
-      "leeftijd": "Onbekend",
-      "prijs": "Onbekend",
-      "interval": "Onbekend",
-      "laag": "Optreden, Verzameling",
-      "bron": "inHoorn, Uitagenda, Oosterkerk, POPstation",
-      "link": "https://popstationhoorn.nl/showagenda"
-    },
-    {
-      "datum": "2027-01-03",
       "tijd": "10:30–12:15",
       "titel": "Juf Braaksel en het Meesterbrein",
       "beschrijving": "Juf Braaksel is terug en ze is... lief?! Dit klopt niet. Milou, Lotte, Lucas en Thijs geloven er niets van. Zaal 6 Donald Duck, GEEN PAUZE, NL",
@@ -554,6 +274,20 @@
       "laag": "Onbekend",
       "bron": "Vue Hoorn",
       "link": "https://www.vuecinemas.nl/kopen/overzicht/1023/HO00000321/6537"
+    },
+    {
+      "datum": "2027-01-03",
+      "tijd": "15:00–17:00",
+      "titel": "Nieuwjaarsconcert Hoorns Byzantijns Mannenkoor en GrenzeNloos",
+      "beschrijving": "Het jaarlijks concert van het Hoorns Byzantijns Mannenkoor, dit keer in samenwerking met het koor GrenzeNloos. Het Hoorns Byzantijns Mannenkoor (HBM) is eind 1985 opgericht als een niet-kerkelijk gebonden koor. Het staat onder artistieke leiding van Grigori S. Sarolea met als doel de Slavisch-Byzantijnse gezangen zo authentiek mogelijk te vertolken. Naast het religieuze repertoire van de Slavisch-orthodoxe kerk zingt",
+      "categorie": "Klassiek",
+      "locatie": "Oosterkerk, Grote Oost 58",
+      "leeftijd": "Onbekend",
+      "prijs": "Onbekend",
+      "interval": "Onbekend",
+      "laag": "Optreden, Verzameling",
+      "bron": "Kom naar Hoorn, inHoorn, Uitagenda, Oosterkerk, POPstation",
+      "link": "https://komnaarhoorn.nl/agenda/nieuwjaarsconcert-hoorns-byzantijns-mannenkoor-en-grenzenloos/"
     },
     {
       "datum": "2027-01-03",
@@ -2654,6 +2388,20 @@
     },
     {
       "datum": "2027-01-08",
+      "tijd": "13:00–16:45",
+      "titel": "klaverjas, rummikub, sjoelen KRS",
+      "beschrijving": "Wekelijks gezellig samen een spelletje doen en andere mensen ontmoeten.",
+      "categorie": "Creatief",
+      "locatie": "Wijkcentrum Kersenboogerd",
+      "leeftijd": "Senior",
+      "prijs": "€10",
+      "interval": "Wekelijks",
+      "laag": "Reeks",
+      "bron": "Stichting Netwerk",
+      "link": "https://netwerkhoorn.nl/activiteit/klaverjas-rummikub-sjoelen-krs"
+    },
+    {
+      "datum": "2027-01-08",
       "tijd": "20:30–21:40",
       "titel": "Marlijn Weerdenburg",
       "beschrijving": "Marlijn Weerdenburg gaat op zoek naar thuis. Wat is thuis eigenlijk? De plek waar je geboren bent? Waar je kinderen opgroeien? Daar waar je je echt thuis voelt? Marlijn Weerdenburg verhuisde in haar leven ontelbare keren. Net als haar vader, d...",
@@ -2665,6 +2413,20 @@
       "laag": "Optreden",
       "bron": "Het Park",
       "link": "https://hetpark.nl/agenda/marlijn-weerdenburg-10353037/"
+    },
+    {
+      "datum": "2027-01-08",
+      "tijd": "10:00–12:00",
+      "titel": "Naai inloop Grote Waal vrij.",
+      "beschrijving": "Iedere maandag en vrijdag van 10.00-12.00 uur is er een naai-inloop in lokaal 4. Tijdens deze ochtenden komen vrouwen uit de Grote Waal bij elkaar. Zij ond",
+      "categorie": "Creatief",
+      "locatie": "Wijkcentrum De Grote Waal",
+      "leeftijd": "Senior",
+      "prijs": "Gratis",
+      "interval": "Wekelijks",
+      "laag": "Reeks",
+      "bron": "Stichting Netwerk",
+      "link": "https://netwerkhoorn.nl/activiteit/naai-inloop-grote-waal-vrij"
     },
     {
       "datum": "2027-01-08",
@@ -2707,6 +2469,20 @@
       "laag": "Reeks",
       "bron": "Bibliotheek",
       "link": "https://www.bibliotheekhoorn.nl/doen/Agenda/Taalcafecentralevrijdag.08012027.html"
+    },
+    {
+      "datum": "2027-01-08",
+      "tijd": "19:00–23:00",
+      "titel": "Uitgaansavond \"De Soos\"",
+      "beschrijving": "Leuke (spel)activiteiten en een gezellige uitgaansavond voor en door mensen met een licht verstandelijke beperking.",
+      "categorie": "Creatief",
+      "locatie": "Wijkcentrum De Zaagtand",
+      "leeftijd": "Senior",
+      "prijs": "Gratis",
+      "interval": "Onbekend",
+      "laag": "Reeks",
+      "bron": "Stichting Netwerk",
+      "link": "https://netwerkhoorn.nl/activiteit/uitgaansavond-de-soos"
     },
     {
       "datum": "2027-01-09",
@@ -3810,8 +3586,8 @@
       "prijs": "Onbekend",
       "interval": "Onbekend",
       "laag": "Optreden, Verzameling",
-      "bron": "Uitagenda, Oosterkerk",
-      "link": "https://westfrieseuitagenda.nl/agenda/24-01-2027-eric-vloeimans-en-aart-bergwerff-canto-ostinato/"
+      "bron": "inHoorn, Uitagenda, Oosterkerk",
+      "link": "https://www.inhoorn.nl/agenda-item/eric-vloeimans-en-aart-bergwerff-canto-ostinato/"
     },
     {
       "datum": "2027-01-24",
@@ -3880,8 +3656,8 @@
       "prijs": "Onbekend",
       "interval": "Onbekend",
       "laag": "Verzameling",
-      "bron": "Uitagenda",
-      "link": "https://westfrieseuitagenda.nl/agenda/26-01-2027-onwards-and-sideways-voorpremiere/"
+      "bron": "inHoorn, Uitagenda",
+      "link": "https://www.inhoorn.nl/agenda-item/onwards-and-sideways-voorpremi-re/"
     },
     {
       "datum": "2027-01-26",
@@ -4224,6 +4000,20 @@
         "2027-03-28",
         "2027-04-25"
       ]
+    },
+    {
+      "datum": "2027-01-31",
+      "tijd": "20:00",
+      "titel": "Rehearsals for a Revolution",
+      "beschrijving": "Een meeslepende documentaire waarin de Iraanse filmmaker Pegah Ahangarani haar persoonlijke levensverhaal verweeft met vijftig jaar geschiedenis van Iran. Bekroond met de prijs voor Beste Documentaire op het Filmfestival van Cannes. Voordat Pegah Ahangarani Iran ontvlucht, verzamelt ze een omvangrijk persoonlijk archief van foto's, video's en cassettebandjes. Zes jaar lang werkt ze aan haar film, die begint bij het v",
+      "categorie": "Film",
+      "locatie": "Cinema Oostereiland",
+      "leeftijd": "Onbekend",
+      "prijs": "Onbekend",
+      "interval": "Onbekend",
+      "laag": "Verzameling",
+      "bron": "Uitagenda",
+      "link": "https://westfrieseuitagenda.nl/agenda/31-01-2027-rehearsals-for-a-revolution/"
     },
     {
       "datum": "2027-01-31",
