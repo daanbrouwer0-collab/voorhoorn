@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T14:25:45.962Z",
+  "updated": "2027-01-02T19:57:58.243Z",
   "failedSources": [
     {
       "id": "hoornactueel",
@@ -17,6 +17,27 @@
       "id": "hoornnieuws",
       "label": "Hoornnieuws",
       "items": [
+        {
+          "title": "Hoorn wil aanpak jeugdcriminaliteit en ondermijning voorrang geven",
+          "link": "https://hoornnieuws.nl/2027/01/02/hoorn-veiligheidsambitie-2030-raadscommissie-12-januari-2027/",
+          "pubDate": "Sat, 02 Jan 2027 19:05:03 +0000",
+          "description": "HOORN – De gemeente wil de komende jaren extra aandacht besteden aan jeugdcriminaliteit, ondermijning en de invloed van internationale ontwikkelingen op de veiligheid in Hoorn. Het nieuwe gemeentelijke veiligheidsplan staat dinsdag 12 januari om 19.45 uur op de agenda van de raadscommissie. De gemeenteraad bepaalt elke vier jaar welke veiligheidsproblemen voorrang krijgen. Voor het nieuwe plan is gekeken naar cijfers, signalen van inwoners en gesprekken met organisaties waarmee de gemeente samenwerkt. Hoorn wil mensen en middelen vooral inzetten waar de problemen het dringendst zijn. In de werkversie van de begroting voor 2027 staat bijvoorbeeld dat Hoorn het programma Preventie met Gezag wi",
+          "categories": [
+            "Gemeentenieuws",
+            "Hoorn"
+          ]
+        },
+        {
+          "title": "Blokker: Blockeniers maken nieuwe jeugdprins of jeugdprinses bekend",
+          "link": "https://hoornnieuws.nl/2027/01/02/blokker-blockeniers-onthullen-nieuwe-jeugdprins-of-prinses-10-januari-2027/",
+          "pubDate": "Sat, 02 Jan 2027 17:10:04 +0000",
+          "description": "BLOKKER – Wie mag dit jaar vooropgaan tijdens het jeugdcarnaval in Blokker? Carnavalsvereniging De Blockeniers maakt het zondag 10 januari bekend. De presentatie begint om 14.00 uur in Het Gouden Hoofd. Naast de nieuwe jeugdprins of jeugdprinses worden ook de andere leden van het jeugdgezelschap voorgesteld. Daar horen de adjudant, de hofdames of hofheren en de jeugdraad van elf bij. Het carnavalsseizoen staat dit jaar in het teken van sprookjes. De middag vormt de aanloop naar een reeks activiteiten in Blokker en Oosterblokker. Op 22 en 23 januari houdt de vereniging haar gebruikelijke rondgangen. In februari volgen de kindermiddagen in de Harmonie. Volgens de aankondiging in Rodi zijn tijd",
+          "categories": [
+            "Agenda / Evenementen",
+            "Cultuur",
+            "Hoorn"
+          ]
+        },
         {
           "title": "Hoorn: schoolbands kunnen zich nog aanmelden tot 10 januari",
           "link": "https://hoornnieuws.nl/2027/01/02/hoorn-battle-of-the-schoolbands-aanmelden-10-januari-2027/",
@@ -102,28 +123,6 @@
             "Agenda / Evenementen",
             "Cultuur",
             "Hoorn"
-          ]
-        },
-        {
-          "title": "Wognum: Peter Vermaat spreekt op 3 januari bij de Westfriese Ekklesia",
-          "link": "https://hoornnieuws.nl/2027/01/01/wognum-peter-vermaat-westfriese-ekklesia-3-januari-2027/",
-          "pubDate": "Fri, 01 Jan 2027 03:10:03 +0000",
-          "description": "WOGNUM – De Westfriese Ekklesia begint het nieuwe jaar zondag 3 januari met een bijeenkomst in de Protestantse Kerk in Wognum. De viering start om 11.00 uur in de kerk aan de Raadhuisstraat 15. Peter Vermaat is deze ochtend de voorganger. Zijn onderwerp is ‘Verwondering (en niet-weten) over de Eeuwige’. Vermaat is naast theoloog ook dichter en theatermaker. De bijeenkomst sluit aan bij het seizoensthema van de Ekklesia, waarin verwondering centraal staat. Tijdens de viering is er ook muziek. Het koor van de Westfriese Ekklesia staat onder leiding van Jerry Korsmit. Dick Grasman speelt piano. Roos Konijn-Kapteijn verzorgt de liturgie. De Ekklesia organiseert haar reguliere vieringen op de eer",
-          "categories": [
-            "Agenda / Evenementen",
-            "Cultuur",
-            "Hoorn"
-          ]
-        },
-        {
-          "title": "Hoorn: gratis hulp bij formulieren in de bibliotheek op 4 januari",
-          "link": "https://hoornnieuws.nl/2026/12/31/hoorn-formulierenbrigade-bibliotheek-4-januari-2027/",
-          "pubDate": "Thu, 31 Dec 2026 23:10:03 +0000",
-          "description": "HOORN – Wie vastloopt bij het invullen van formulieren of het regelen van een aanvraag, kan maandag 4 januari in Bibliotheek Centrum terecht. De Formulierenbrigade houdt daar van 14.00 tot 16.00 uur een gratis inloopspreekuur. Vrijwilligers helpen inwoners op weg met aanvragen en brieven van instanties. De hulp is bedoeld voor iedereen uit de gemeente Hoorn. Vooral ouderen, mensen die de Nederlandse taal nog niet goed beheersen en inwoners die moeite hebben met digitale communicatie kunnen er baat bij hebben. Neem de documenten mee waarover je vragen hebt. Zo kunnen de vrijwilligers gerichter uitleg geven. Houd je persoonlijke inloggegevens voor jezelf. Het spreekuur vindt iedere week plaats",
-          "categories": [
-            "Agenda / Evenementen",
-            "Hoorn",
-            "Lokaal Nieuws"
           ]
         }
       ]
