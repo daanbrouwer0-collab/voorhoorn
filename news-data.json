@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T15:47:02.181Z",
+  "updated": "2027-01-02T00:39:57.838Z",
   "failedSources": [
     {
       "id": "hoornactueel",
@@ -17,6 +17,38 @@
       "id": "hoornnieuws",
       "label": "Hoornnieuws",
       "items": [
+        {
+          "title": "Hoorn: publiek welkom bij opname van De Tafel van Knook op 9 januari",
+          "link": "https://hoornnieuws.nl/2027/01/01/hoorn-tafel-van-knook-opname-bibliotheek-9-januari-2027/",
+          "pubDate": "Fri, 01 Jan 2027 21:10:03 +0000",
+          "description": "HOORN – Wie wil zien hoe een regionale talkshow wordt opgenomen, kan zaterdag 9 januari terecht in de centrale bibliotheek van Hoorn. Daar neemt presentator Robert-Jan Knook een nieuwe aflevering op van De Tafel van Knook . Publiek kan gratis meekijken. De opname begint om 11.00 uur in het Leescafé aan de Wisselstraat 8. Knook ontvangt gasten die iets te vertellen hebben over wat er speelt in West-Friesland. De bibliotheek heeft op haar website nog niet bekendgemaakt wie er deze keer aanschuiven. Het is niet de eerste keer dat de talkshow in de Hoornse bibliotheek wordt opgenomen. Ook op 12 december kon het publiek daar bij een opname aanwezig zijn. De nieuwe aflevering biedt opnieuw de gele",
+          "categories": [
+            "Agenda / Evenementen",
+            "Cultuur",
+            "Hoorn"
+          ]
+        },
+        {
+          "title": "Hoorn: Roode Steen krijgt vanaf 11 januari nieuwe bestrating",
+          "link": "https://hoornnieuws.nl/2027/01/01/hoorn-roode-steen-herinrichting-vanaf-11-januari-2027/",
+          "pubDate": "Fri, 01 Jan 2027 21:10:03 +0000",
+          "description": "HOORN – De gemeente begint maandag 11 januari met de herinrichting van de Roode Steen. Het historische plein krijgt nieuwe bestrating en wordt beter toegankelijk voor mensen die minder goed ter been zijn. Ook de verbinding met de Kerkstraat wordt aangepakt. De gemeente vervangt de bestaande stenen door Portugese kasseien. Langs de gebouwen komen gebakken klinkers. Vanaf naar verwachting half maart is ook het West aan de beurt, tussen de Roode Steen en de Wijdesteeg. Daar ontstaat meer ruimte voor voetgangers en groen, met mogelijkheden voor de horeca. Het werk gebeurt in fases. Woningen blijven te voet bereikbaar en de gemeente verwacht dat de Roode Steen voor het horecaseizoen in april klaa",
+          "categories": [
+            "Gemeentenieuws",
+            "Hoorn",
+            "Verkeer"
+          ]
+        },
+        {
+          "title": "Hoorn: opruimgroep helpt inwoners weer overzicht te krijgen",
+          "link": "https://hoornnieuws.nl/2027/01/01/hoorn-opruimgroep-de-hoofdzaak-4-januari-2027/",
+          "pubDate": "Fri, 01 Jan 2027 17:10:03 +0000",
+          "description": "Wie het nieuwe jaar wil beginnen met meer overzicht in huis, kan maandag 4 januari terecht bij De Hoofdzaak in Hoorn. De organisatie houdt van 10.00 tot 12.00 uur een bijeenkomst van de groep ‘Opgeruimd huis, opgeruimd hoofd’ aan de Wilhelminalaan 2. De groep is bedoeld voor mensen die wel willen opruimen, maar niet goed weten waar ze moeten beginnen. Tijdens het gesprek gaat het onder andere over welke spullen je echt nodig hebt en waarom het soms zo lastig is om iets weg te doen. Ook is er aandacht voor wat je kan helpen om thuis weer ruimte te maken. De groep komt om de twee weken op maandag bij elkaar. Wie mee wil doen, kan zich aanmelden via het formulier van De Hoofdzaak . Kijk op de a",
+          "categories": [
+            "Agenda / Evenementen",
+            "Hoorn"
+          ]
+        },
         {
           "title": "Hoorns Museum van de 20e Eeuw trekt 65.000 bezoekers en verhoogt entreeprijs",
           "link": "https://hoornnieuws.nl/2027/01/01/hoorn-museum-20e-eeuw-65000-bezoekers-entreeprijs-2027/",
@@ -92,38 +124,6 @@
             "Cultuur",
             "Hoorn"
           ]
-        },
-        {
-          "title": "Hauwert: The Explosion Rockets spelen op 3 januari in De Werf",
-          "link": "https://hoornnieuws.nl/2026/12/31/hauwert-explosion-rockets-de-werf-3-januari-2027/",
-          "pubDate": "Thu, 31 Dec 2026 13:15:03 +0000",
-          "description": "In Hauwert begint het nieuwe jaar zondag 3 januari met een dansmiddag vol rock-’n-roll. De Brabantse band The Explosion Rockets treedt op in café De Werf aan de Heemraad Witweg 2. Het is niet alleen een concert: ook liefhebbers die graag zelf de dansvloer op gaan, zijn welkom. De groep bestaat in zijn huidige vorm sinds de heroprichting in 1985 en houdt de muziek uit de jaren vijftig en zestig levend. Het repertoire bevat nummers van onder anderen Elvis Presley, Chuck Berry en Buddy Holly. De muzikanten traden eerder ook in Hauwert op. De zaal gaat volgens Weekblad Zondag om 13.30 uur open. De actuele agenda van de band vermeldt 15.00 uur als aanvang; een eerder bericht noemde 14.30 uur. Kij",
-          "categories": [
-            "Cultuur",
-            "Hoorn"
-          ]
-        },
-        {
-          "title": "Hoorn: hulp bij hoge energierekening, Noodfonds opent op 4 januari",
-          "link": "https://hoornnieuws.nl/2026/12/31/hoorn-hulp-hoge-energierekening-noodfonds-4-januari-2027/",
-          "pubDate": "Thu, 31 Dec 2026 07:10:04 +0000",
-          "description": "HOORN – Inwoners die hun energierekening moeilijk kunnen betalen, kunnen vanaf maandag 4 januari een aanvraag doen bij het landelijke Noodfonds Energie. Wie nu al geldzorgen heeft, kan in Hoorn terecht bij 1.Hoorn. De gemeente verwijst inwoners ook naar hulp bij administratie en betalingsproblemen. Het fonds is bedoeld voor huishoudens met een laag of middeninkomen die een groot deel van hun inkomen kwijt zijn aan energie. Aanvragen kan online of op papier tot en met 7 mei 2027. De Rijksoverheid benadrukt dat het fonds niet voortijdig sluit als het beschikbare bedrag op is. Via noodfondsenergie.nl kunnen inwoners controleren of ze mogelijk in aanmerking komen. Voor vragen is het landelijke k",
-          "categories": [
-            "Gemeentenieuws",
-            "Hoorn",
-            "Lokaal Nieuws"
-          ]
-        },
-        {
-          "title": "Enkhuizen sluit Lichtjesdagen op 3 januari af met rondgang van Driekoningen",
-          "link": "https://hoornnieuws.nl/2026/12/31/enkhuizen-driekoningen-rondgang-t-suud-3-januari-2027/",
-          "pubDate": "Thu, 31 Dec 2026 03:10:04 +0000",
-          "description": "ENKHUIZEN – De Driekoningen trekken zondag 3 januari door de oude vissersbuurt ’t Suud. Met de rondgang komt er een einde aan de Enkhuizer Lichtjesdagen. Wie erbij wil zijn, kan volgens de organisatie vanaf 16.00 uur meelopen. Het vertrekpunt is de grote kerststal aan de Zuiderhavendijk. De drie koningen gaan met muziek en iets lekkers langs de mensen die hebben meegewerkt aan de versiering van de buurt. Zo worden de bewoners ook persoonlijk bedankt voor hun inzet. Wie de lichtjesavonden eerder in december heeft gemist, krijgt nog een laatste kans om door de versierde wijk te wandelen. Tijdens de Lichtjesdagen gaan de lichtjes rond 16.30 uur aan. Op verschillende plekken zijn ook beelden van",
-          "categories": [
-            "Agenda / Evenementen",
-            "Cultuur",
-            "Hoorn"
-          ]
         }
       ]
     },
@@ -131,6 +131,13 @@
       "id": "hoornsdagblad",
       "label": "Hoornsdagblad",
       "items": [
+        {
+          "title": "Politie: Heftige incidenten, minder 112-meldingen",
+          "link": "https://www.hoornsdagblad.nl/112-hoorn/politie-heftige-incidenten-minder-112-meldingen",
+          "pubDate": "Fri, 01 Jan 2027 18:16:41 +0100",
+          "description": "NEDERLAND - De eerste jaarwisseling met een vuurwerkverbod kent twee gezichten. Het aantal meldingen en incidenten is beduidend lager dan vorig jaar. Toch waren er ook heftige incidenten. In vrijwel alle eenheden werden politiemensen en andere hulpverleners bewust belaagd met zwaar vuurwerk. De [...]",
+          "categories": []
+        },
         {
           "title": "Camperbus volledig vernield aan Schellinkhouterdijk in Hoorn",
           "link": "https://www.hoornsdagblad.nl/112-hoorn/camperbus-volledig-vernield-aan-schellinkhouterdijk-in-hoorn",
@@ -262,13 +269,6 @@
           "link": "https://www.hoornsdagblad.nl/algemeen/controleer-je-beschermingsmiddelen-voordat-je-begint",
           "pubDate": "Tue, 29 Dec 2026 16:03:48 +0100",
           "description": "Een helm met een haarscheurtje, handschoenen met een gat in de vingertop of een stofmasker dat al dagen in de bus ligt. Op bouwplaatsen en in werkplaatsen in West-Friesland worden persoonlijke beschermingsmiddelen dagelijks gebruikt, maar lang niet altijd gecontroleerd. Toch beschermt een [...]",
-          "categories": []
-        },
-        {
-          "title": "Auto belandt in tuin na botsing in Oosterblokker",
-          "link": "https://www.hoornsdagblad.nl/112-hoorn/auto-belandt-in-tuin-na-botsing-in-oosterblokker",
-          "pubDate": "Tue, 29 Dec 2026 13:50:58 +0100",
-          "description": "OOSTERBLOKKER - Op de Oosterblokker in Oosterblokker zijn dinsdagmiddag omstreeks 13.10 uur twee personenauto's met elkaar in botsing gekomen.Het ongeval ontstond toen een automobilist vanuit een uitrit de doorgaande weg wilde oprijden en daarbij een passerende auto over het hoofd zag. Door de [...]",
           "categories": []
         }
       ]
@@ -423,6 +423,42 @@
       "id": "rodi",
       "label": "Rodi Hoorn",
       "items": [
+        {
+          "title": "De nieuwjaarsduik 2027 op het Hoornse stadsstrand in beeld",
+          "link": "https://www.rodi.nl/hoorn/nieuws/517263/-fotos-de-nieuwjaarsduik-2027-op-het-hoornse-stadsstrand-in-beeld",
+          "pubDate": "Fri, 01 Jan 2027 17:50:37 Z",
+          "description": "HOORN - Een frisse start van 2027! Op nieuwjaarsdag namen enthousiaste deelnemers een duik in het koude Markermeer. Ondanks de regen, de stevige wind en de lage temperaturen lieten de deelnemers zich niet uit het veld slaan. Gewapend met een flinke dosis doorzettingsvermogen waagden zij zich aan een verfrissende duik in het ijskoude water. Onze fotograaf Jan Siebring was erbij op het stadsstrand en legde de duik vast in een uitgebreide fotoserie.",
+          "categories": [
+            "Nieuws"
+          ]
+        },
+        {
+          "title": "Burgemeester Jan Nieuwenburg over jaarwisseling in Hoorn: ‘Grotendeels goed verlopen’",
+          "link": "https://www.rodi.nl/hoorn/gemeentenieuws/517260/burgemeester-jan-nieuwenburg-over-jaarwisseling-in-hoorn-grotendeels-goed-verlopen",
+          "pubDate": "Fri, 01 Jan 2027 15:30:12 Z",
+          "description": "HOORN - \"De jaarwisseling is in Hoorn, Blokker en Zwaag grotendeels goed verlopen. Veel inwoners hebben het nieuwe jaar op een gezellige en feestelijke manier ingeluid. Dat is mooi om te zien. Ik wens alle inwoners een gezond en gelukkig 2027.",
+          "categories": [
+            "Gemeentenieuws"
+          ]
+        },
+        {
+          "title": "Rabobank treft maatregelen tegen cyberdreiging",
+          "link": "https://www.rodi.nl/hoorn/nieuws/517254/rabobank-treft-maatregelen-tegen-cyberdreiging",
+          "pubDate": "Fri, 01 Jan 2027 12:49:14 Z",
+          "description": "REGIO - Klanten van de Rabobank kunnen tijdelijk geen spaarrekening openen, aanpassen of sluiten. De bank neemt deze maatregel vanwege een aanhoudende cyberdreiging. Dat meldt de bank vrijdag 1 januari.",
+          "categories": [
+            "Nieuws"
+          ]
+        },
+        {
+          "title": "Video | Reeks autobranden in Hoorn tijdens oud en nieuw, mogelijk brandstichting in het spel",
+          "link": "https://www.rodi.nl/hoorn/112-nieuws/517241/video-reeks-autobranden-in-hoorn-tijdens-oud-en-nieuw-mogelijk-brandstichting-in-het-spel",
+          "pubDate": "Fri, 01 Jan 2027 09:56:25 Z",
+          "description": "HOORN - In de nieuwjaarsnacht van donderdag 31 december op vrijdag 1 januari zijn meerdere auto's in Hoorn uitgebrand. Brandstichting wordt niet uitgesloten.",
+          "categories": [
+            "112-nieuws"
+          ]
+        },
         {
           "title": "Waar googelden we in 2026 het meest op in Hoorn?",
           "link": "https://www.rodi.nl/hoorn/nieuws/517237/waar-googelden-we-in-2026-het-meest-op-in-hoorn-",
@@ -611,42 +647,6 @@
           "categories": [
             "Gemeentenieuws"
           ]
-        },
-        {
-          "title": "Lezing in Hoorn over de droom van Martin Luther King",
-          "link": "https://www.rodi.nl/hoorn/nieuws/516751/lezing-in-hoorn-over-de-droom-van-martin-luther-king",
-          "pubDate": "Sun, 27 Dec 2026 18:14:47 Z",
-          "description": "HOORN - Historische vereniging Oud Hoorn organiseert woensdag 13 januari in het Foreestehuis aan het Grote Oost de lezing 'Droom onder druk' over Martin Luther King. Journalist en historicus Peter Sierksma spreekt ter ere van de nationale feestdag van King in de VS.",
-          "categories": [
-            "Nieuws"
-          ]
-        },
-        {
-          "title": "Brandweer rukt in Hoorn vaker uit voor woningbranden in wintermaanden",
-          "link": "https://www.rodi.nl/hoorn/nieuws/516750/brandweer-rukt-in-hoorn-vaker-uit-voor-woningbranden-in-wintermaanden",
-          "pubDate": "Sun, 27 Dec 2026 17:59:41 Z",
-          "description": "HOORN - De brandweer moet in Hoorn tijdens de koude maanden vaker uitrukken voor woningbranden dan in de zomer. In de zeven stookseizoenen sinds 2019 gebeurde dat 86 keer, tegenover 72 keer in de zeven zomerhalfjaren. Dat blijkt uit onderzoek van Warmteservice naar woningbranden in Nederlandse gemeenten. Vooral december en januari zijn landelijk risicovolle maanden.",
-          "categories": [
-            "Nieuws"
-          ]
-        },
-        {
-          "title": "Burgemeester sluit drugspand aan het Noorderlicht in Hoorn voor een maand",
-          "link": "https://www.rodi.nl/hoorn/gemeentenieuws/516748/burgemeester-sluit-drugspand-aan-het-noorderlicht-in-hoorn-voor-een-maand",
-          "pubDate": "Sun, 27 Dec 2026 17:29:45 Z",
-          "description": "HOORN - Burgemeester Jan Nieuwenburg heeft een woning aan het Noorderlicht in Hoorn voor een maand gesloten. De politie vond er een handelshoeveelheid harddrugs en verpakkingsmateriaal. De sluiting ging donderdag 24 december om 15.00 uur in.",
-          "categories": [
-            "Gemeentenieuws"
-          ]
-        },
-        {
-          "title": "Zo (on)gelovig is Noord-Holland: bijna nergens in Nederland geloven minder mensen",
-          "link": "https://www.rodi.nl/hoorn/nieuws/516694/zo-on-gelovig-is-noord-holland-bijna-nergens-in-nederland-geloven-minder-mensen",
-          "pubDate": "Thu, 24 Dec 2026 11:06:36 Z",
-          "description": "NOORD-HOLLAND - Weinig provincies hebben minder gelovigen en minder kerkgangers dan Noord-Holland. Dat blijkt uit cijfers van het Centraal Bureau voor de Statistiek (CBS), gebaseerd op de enquête Sociale samenhang en welzijn.",
-          "categories": [
-            "Nieuws"
-          ]
         }
       ]
     },
@@ -654,6 +654,15 @@
       "id": "streekomroep",
       "label": "Streekomroep",
       "items": [
+        {
+          "title": "Single 'Dans in het donker' van VALERIE uitgeroepen tot nieuwe West-Friese Top Favoriet",
+          "link": "https://www.streekomroepwestfriesland.nl/single-dans-in-het-donker-van-valerie-uitgeroepen-tot-nieuwe-west-friese-top-favoriet/",
+          "pubDate": "Fri, 01 Jan 2027 18:46:00 +0000",
+          "description": "De single 'Dans in het donker' van zangeres VALERIE is uitgeroepen tot West-Friese Top Favoriet. De onderscheiding draagt vanaf 2027 een nieuwe naam. Door de fusie van de radiozenders verdwijnt de eerdere benaming WEEFF Top Favoriet. VALERIE, artiestennaam van Valerie Louise, wist zich in 2025 in de kijker te spelen met covers van bekende nummers op TikTok. Met haar zang en begeleiding op gitaar en piano bouwde ze een publiek op. Inmiddels heeft ze de stap gezet naar eigen muziek. Haar eerste grote aandacht kreeg ze met 'Jij Brak Mij Eerst', een Nederlandstalige versie van 'You Broke Me First' van de Canadese zangeres Tate McRae. Dat leverde haar onder meer een optreden op tijdens het festiv",
+          "categories": [
+            "Kunst & cultuur"
+          ]
+        },
         {
           "title": "Hoe Cor Dekker vanuit Bovenkarspel en Noorwegen doorbrak tot de laatste 16 van het WK Darts",
           "link": "https://www.streekomroepwestfriesland.nl/hoe-cor-dekker-vanuit-bovenkarspel-en-noorwegen-doorbrak-tot-de-laatste-16-van-het-wk-darts/",
@@ -735,15 +744,6 @@
           "categories": [
             "Kunst & cultuur",
             "Politiek"
-          ]
-        },
-        {
-          "title": "Column: Eenmaal Amsterdammer",
-          "link": "https://www.streekomroepwestfriesland.nl/column-eenmaal-amsterdammer/",
-          "pubDate": "Wed, 30 Dec 2026 12:07:00 +0000",
-          "description": "Traditioneel kijken we rond de jaarwisseling terug op het afgelopen jaar. Naarmate je ouder wordt, je verleden groter en je toekomst kleiner, kijk je verder achterom. Deze keer belandde ik in 1975, toen wij in Hoorn kwamen wonen. We waren nog niet lang getrouwd, hadden een dochter van twee, verwachtten ons tweede kind en hadden een kat. Vanuit de Bijlmer verhuisden we naar een nieuw, voor ons nét betaalbaar rijtjeshuis in Risdam II. Tegenwoordig heet dat Risdam-Zuid. We wonen er nog steeds. Wij waren overlopers. Zo heetten mensen die het volle Amsterdam verlieten om elders woonruimte te vinden. Vanuit de Bijlmer voelde Hoorn als landelijk wonen. Rust, ruimte en een omgeving waar onze kindere",
-          "categories": [
-            "Kunst & cultuur"
           ]
         }
       ]
